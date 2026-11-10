@@ -1,3 +1,6 @@
 # Local History (VS Code / Cursor) — not project source
 .history/
 **/.history/
+
+# KiCad lock files
+~*.lck
