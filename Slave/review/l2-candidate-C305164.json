@@ -1,0 +1,39 @@
+{
+  "componentCode": "C305164",
+  "componentModelEn": "SSL6D28SF-220M",
+  "componentBrandEn": "TAI-TECH",
+  "componentSpecificationEn": "SMD",
+  "componentLibraryType": "expand",
+  "stockCount": 1005,
+  "assemblyMode": "smtWeld",
+  "assemblyModeBatch": "smtWeld",
+  "describe": "1.2A 128mΩ 22uH ±20% SMD Power Inductors ROHS",
+  "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2009171412_TAI-TECH-SSL6D28SF-220M_C305164.pdf",
+  "attributes": [
+    {
+      "attribute_name_en": "Inductance",
+      "component_code": "C305164",
+      "attribute_value_name": "22uH"
+    },
+    {
+      "attribute_name_en": "Tolerance",
+      "component_code": "C305164",
+      "attribute_value_name": "±20%"
+    },
+    {
+      "attribute_name_en": "Current Rating",
+      "component_code": "C305164",
+      "attribute_value_name": "1.2A"
+    },
+    {
+      "attribute_name_en": "Application Grade",
+      "component_code": "C305164",
+      "attribute_value_name": "Consumer grade"
+    },
+    {
+      "attribute_name_en": "DC Resistance(DCR)",
+      "component_code": "C305164",
+      "attribute_value_name": "128mΩ"
+    }
+  ]
+}

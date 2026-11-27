@@ -1,0 +1,29 @@
+{
+  "body_mm": [
+    61.8,
+    61.8,
+    36.4
+  ],
+  "overall_with_ears_mm": [
+    85.8,
+    61.8,
+    36.4
+  ],
+  "board_mm": [
+    50,
+    50,
+    1.6
+  ],
+  "PCB_origin_mm": [
+    5.9,
+    5.9,
+    7.4
+  ],
+  "mount_pitch_mm": 43,
+  "gland": "PROVISIONAL M16, panel hole16.3, cable OD9.4, locknut22AF",
+  "USB": "stepped opening14x9 outer,10.4x4.4 throat; supplied PCB footprint/model mismatch requires physical check",
+  "gasket": "0.8wide x1high free TPU; groove1.2wide x0.8deep; 20% nominal compression",
+  "hardware": "4 M3x30 bolts and washers; 4 provisional M3 inserts; 2 M4 mounting holes with9mmOD washers",
+  "materials": "black PETG base/lid, clear PETG TRIAC logo/collector, separate TPU gasket",
+  "J2": "8 direct solder leads, no JST housing"
+}

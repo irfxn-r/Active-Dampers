@@ -1,0 +1,29 @@
+{
+  "componentCode": "C913904",
+  "componentModelEn": "CL10A225KB8NNNC",
+  "componentBrandEn": "Samsung Electro-Mechanics",
+  "componentSpecificationEn": "0603",
+  "componentLibraryType": "expand",
+  "preferredComponentFlag": false,
+  "stockCount": 412059,
+  "urlSuffix": "984470-CL10A225KB8NNNC/C913904",
+  "describe": "2.2uF 50V X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+  "attributes": [
+    {
+      "attribute_name_en": "Voltage Rating",
+      "attribute_value_name": "50V"
+    },
+    {
+      "attribute_name_en": "Tolerance",
+      "attribute_value_name": "±10%"
+    },
+    {
+      "attribute_name_en": "Capacitance",
+      "attribute_value_name": "2.2uF"
+    },
+    {
+      "attribute_name_en": "Temperature Coefficient",
+      "attribute_value_name": "X5R"
+    }
+  ]
+}

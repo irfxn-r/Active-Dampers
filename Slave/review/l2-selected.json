@@ -1,0 +1,42 @@
+{
+  "reference": "L2",
+  "mpn": "SFEK4020A-220M-HF",
+  "lcsc": "C22464397",
+  "inductance_uH": 22,
+  "saturation_A_typical": 2.5,
+  "saturation_A_lower_datasheet_figure": 2.1,
+  "thermal_A_typical": 1.5,
+  "thermal_A_lower_datasheet_figure": 1.2,
+  "DCR_ohm_typical": 0.505,
+  "DCR_ohm_max": 0.6,
+  "pcba_type": "Economic and Standard",
+  "class": "Extended (not promotional)",
+  "stock_snapshot": 2004,
+  "source": "https://jlcpcb.com/partdetail/DDY-SFEK4020A_220MHF/C22464397",
+  "drawing_check": {
+    "body_mm": [
+      4.0,
+      4.0,
+      2.0
+    ],
+    "terminal_width_mm_typical": 1.0,
+    "terminal_length_mm_nominal": 3.3,
+    "existing_pad_size_mm": [
+      1.2,
+      3.7
+    ],
+    "existing_pad_centres_x_mm": [
+      -1.399999,
+      1.399999
+    ],
+    "existing_gap_mm": 1.6,
+    "recommended_gap_mm": 1.8,
+    "recommended_pad_size_mm": [
+      1.2,
+      3.5
+    ],
+    "assessment": "Nominal terminal overlap confirmed. Existing pad centres are 0.1mm inward per side vs recommendation; existing lands are 0.2mm longer. Not an exact manufacturer-recommended land pattern. Retained pads/routing as requested; assembly inspection remains necessary."
+  },
+  "voltage_limit_note": "Manufacturer specifies 25V DC absolute maximum across component; this selection is for the present nominal 12V to 3.3V application, not an unrestricted 65V input operating range.",
+  "validation": "PCB geometry, tracks, vias and net assignments byte-equivalent after removal of property blocks; SQLite integrity check and BOM/LCSC matching passed. No assembly, thermal or vehicle test performed."
+}

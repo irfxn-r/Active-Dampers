@@ -1,0 +1,434 @@
+{
+  "C115962": {
+    "componentCode": "C115962",
+    "componentModelEn": "X50328MSB2GI",
+    "componentSpecificationEn": "SMD5032-2P",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 501924,
+    "urlSuffix": "YXC_CrystalOscillators-X50328MSB2GI/C115962",
+    "describe": "-40℃~+85℃ 20pF 80Ω 8MHz Crystal Oscillator ±10ppm ±20ppm SMD5032-2P Crystals ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/YXC_CrystalOscillators-X50328MSB2GI/C115962"
+  },
+  "C12530": {
+    "componentCode": "C12530",
+    "componentModelEn": "CL05A225MQ5NSNC",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 3270999,
+    "urlSuffix": "13164-CL05A225MQ5NSNC/C12530",
+    "describe": "2.2uF 6.3V X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/13164-CL05A225MQ5NSNC/C12530"
+  },
+  "C14663": {
+    "componentCode": "C14663",
+    "componentModelEn": "CC0603KRX7R9BB104",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 33305146,
+    "urlSuffix": "YAGEO-CC0603KRX7R9BB104/C14663",
+    "describe": "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663"
+  },
+  "C1525": {
+    "componentCode": "C1525",
+    "componentModelEn": "CL05B104KO5NNNC",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 37374306,
+    "urlSuffix": "1877-CL05B104KO5NNNC/C1525",
+    "describe": "100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
+  },
+  "C1546": {
+    "componentCode": "C1546",
+    "componentModelEn": "0402CG101J500NT",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 3245802,
+    "urlSuffix": "1898-0402CG101J500NT/C1546",
+    "describe": "100pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/1898-0402CG101J500NT/C1546"
+  },
+  "C15525": {
+    "componentCode": "C15525",
+    "componentModelEn": "CL05A106MQ5NUNC",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 8385860,
+    "urlSuffix": "16204-CL05A106MQ5NUNC/C15525",
+    "describe": "10uF 6.3V X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525"
+  },
+  "C1555": {
+    "componentCode": "C1555",
+    "componentModelEn": "0402CG220J500NT",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 2343398,
+    "urlSuffix": "1907-0402CG220J500NT/C1555",
+    "describe": "22pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/1907-0402CG220J500NT/C1555"
+  },
+  "C165948": {
+    "componentCode": "C165948",
+    "componentModelEn": "TYPE-C-31-M-12",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 521790,
+    "urlSuffix": "Korean_HropartsElec-TYPE_C_31_M12/C165948",
+    "describe": "-30℃~+80℃ 1 10,000 cycles 16P 20V 5A 7.35mm Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS",
+    "classification": "Extended",
+    "source": "https://jlcpcb.com/partdetail/Korean_HropartsElec-TYPE_C_31_M12/C165948"
+  },
+  "C21122": {
+    "componentCode": "C21122",
+    "componentModelEn": "CL10B223KB8NNNC",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 1056521,
+    "urlSuffix": "21834-CL10B223KB8NNNC/C21122",
+    "describe": "22nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/21834-CL10B223KB8NNNC/C21122"
+  },
+  "C2150710": {
+    "componentCode": "C2150710",
+    "componentModelEn": "TMC2209-LA-T",
+    "componentSpecificationEn": "QFN-28-EP(5x5)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 17344,
+    "urlSuffix": "2242757-TMC2209_LAT/C2150710",
+    "describe": "-40℃~+125℃ 2 256、8、16、32、64 2A 340mΩ 4.75V~29V 4.75V~29V Bipolar Driver Overcurrent Protection、Short-Circuit  Protection、Over temperature protection、Under-voltage lockout、Motor step-out prevention function、Built-in charge pump、Thermal warning STEP/DIR、UART Yes QFN-28-EP(5x5) Stepper Motor Driver ROHS",
+    "classification": "Extended",
+    "source": "https://jlcpcb.com/partdetail/2242757-TMC2209_LAT/C2150710"
+  },
+  "C22445415": {
+    "componentCode": "C22445415",
+    "componentModelEn": "TCAN3413DRBR",
+    "componentSpecificationEn": "SON-8-EP(3x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 12536,
+    "urlSuffix": "TexasInstruments-TCAN3413DRBR/C22445415",
+    "describe": "-40℃~+125℃ 1 13uA 3V~3.6V 55mA 8Mbps CAN Transceiver SON-8-EP(3x3) CAN Transceivers ROHS",
+    "classification": "Extended",
+    "source": "https://jlcpcb.com/partdetail/TexasInstruments-TCAN3413DRBR/C22445415"
+  },
+  "C22843": {
+    "componentCode": "C22843",
+    "componentModelEn": "0603WAF1501T5E",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 2867347,
+    "urlSuffix": "23570-0603WAF1501T5E/C22843",
+    "describe": "-55℃~+155℃ 1.5kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/23570-0603WAF1501T5E/C22843"
+  },
+  "C23186": {
+    "componentCode": "C23186",
+    "componentModelEn": "0603WAF5101T5E",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 19106446,
+    "urlSuffix": "23913-0603WAF5101T5E/C23186",
+    "describe": "-55℃~+155℃ 100mW 5.1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/23913-0603WAF5101T5E/C23186"
+  },
+  "C23242": {
+    "componentCode": "C23242",
+    "componentModelEn": "0603WAF7502T5E",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 692096,
+    "urlSuffix": "23969-0603WAF7502T5E/C23242",
+    "describe": "-55℃~+155℃ 100mW 75V 75kΩ Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/23969-0603WAF7502T5E/C23242"
+  },
+  "C23352": {
+    "componentCode": "C23352",
+    "componentModelEn": "0603WAF2402T5E",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 498227,
+    "urlSuffix": "24085-0603WAF2402T5E/C23352",
+    "describe": "-55℃~+155℃ 100mW 24kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/24085-0603WAF2402T5E/C23352"
+  },
+  "C25741": {
+    "componentCode": "C25741",
+    "componentModelEn": "0402WGF1003TCE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 10022954,
+    "urlSuffix": "26484-0402WGF1003TCE/C25741",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/26484-0402WGF1003TCE/C25741"
+  },
+  "C25744": {
+    "componentCode": "C25744",
+    "componentModelEn": "0402WGF1002TCE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 20664071,
+    "urlSuffix": "26487-0402WGF1002TCE/C25744",
+    "describe": "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744"
+  },
+  "C25900": {
+    "componentCode": "C25900",
+    "componentModelEn": "0402WGF4701TCE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 13949066,
+    "urlSuffix": "26643-0402WGF4701TCE/C25900",
+    "describe": "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/26643-0402WGF4701TCE/C25900"
+  },
+  "C41707191": {
+    "componentCode": "C41707191",
+    "componentModelEn": "LMR51610XFQDBVRQ1",
+    "componentSpecificationEn": "SOT-23-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 130,
+    "urlSuffix": "43576958-LMR51610XFQDBVRQ1/C41707191",
+    "describe": "SOT-23-6 DC-DC Converters ROHS",
+    "classification": "Extended",
+    "source": "https://jlcpcb.com/partdetail/43576958-LMR51610XFQDBVRQ1/C41707191"
+  },
+  "C52923": {
+    "componentCode": "C52923",
+    "componentModelEn": "CL05A105KA5NQNC",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 9646066,
+    "urlSuffix": "53938-CL05A105KA5NQNC/C52923",
+    "describe": "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/53938-CL05A105KA5NQNC/C52923"
+  },
+  "C59461": {
+    "componentCode": "C59461",
+    "componentModelEn": "CL10A226MQ8NRNC",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 6146925,
+    "urlSuffix": "60514-CL10A226MQ8NRNC/C59461",
+    "describe": "22uF 6.3V X5R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/60514-CL10A226MQ8NRNC/C59461"
+  },
+  "C64886": {
+    "componentCode": "C64886",
+    "componentModelEn": "B5819WS",
+    "componentSpecificationEn": "SOD-323",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": true,
+    "stockCount": 496236,
+    "urlSuffix": "MDD_Microdiode_Semiconductor-B5819WS/C64886",
+    "describe": "-55℃~+125℃ 1A 1mA@40V 25A 40V 900mV@3A Independent SOD-323 Schottky Diodes ROHS",
+    "classification": "Promotional Extended",
+    "source": "https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-B5819WS/C64886"
+  },
+  "C720477": {
+    "componentCode": "C720477",
+    "componentModelEn": "TS-1088-AR02016",
+    "componentSpecificationEn": "SMD,4x3mm",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 883328,
+    "urlSuffix": "XUNPU-TS_1088AR02016/C720477",
+    "describe": "-30℃~+80℃ 1.6N 100,000 cycles 12V 2mm 3.9mm 3mm 50mA Black Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD,4x3mm Tactile Switches ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/XUNPU-TS_1088AR02016/C720477"
+  },
+  "C79815": {
+    "componentCode": "C79815",
+    "componentModelEn": "AS5600-ASOM",
+    "componentSpecificationEn": "SOIC-8",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 2,
+    "urlSuffix": "AMS-AS5600ASOM/C79815",
+    "describe": "-40℃~+125℃ 0°~360° 1.75mm 3.3V、5V 3.9mm 4.9mm 6.5mA Magnetic rotary position sensor No PWM、I2C SOIC-8 Position Sensors ROHS",
+    "classification": "Extended",
+    "source": "https://jlcpcb.com/partdetail/AMS-AS5600ASOM/C79815"
+  },
+  "C840607": {
+    "componentCode": "C840607",
+    "componentModelEn": "CRM2010-FX-R100ELF",
+    "componentSpecificationEn": "2010",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 2229,
+    "urlSuffix": "BOURNS-CRM2010_FXR100ELF/C840607",
+    "describe": "-55℃~+155℃ 100mΩ 1W Thick Film Resistor ±1% ±100ppm/℃ 2010 Chip Resistor - Surface Mount ROHS",
+    "classification": "Extended",
+    "source": "https://jlcpcb.com/partdetail/BOURNS-CRM2010_FXR100ELF/C840607"
+  },
+  "C8598": {
+    "componentCode": "C8598",
+    "componentModelEn": "B5819W SL",
+    "componentSpecificationEn": "SOD-123",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 734188,
+    "urlSuffix": "9093-B5819WSL/C8598",
+    "describe": "1A 40V 600mV@1A 9A Independent SOD-123 Schottky Diodes ROHS",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/9093-B5819WSL/C8598"
+  },
+  "C8734": {
+    "componentCode": "C8734",
+    "componentModelEn": "STM32F103C8T6",
+    "componentSpecificationEn": "LQFP-48(7x7)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": true,
+    "stockCount": 216079,
+    "urlSuffix": "STMicroelectronics-STM32F103C8T6/C8734",
+    "describe": "-40℃~+85℃ 12bit 20KB 2V~3.6V 32 Bit 37 64KB 72MHz ARM Cortex-M3 Built-in FLASH LQFP-48(7x7) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "classification": "Promotional Extended",
+    "source": "https://jlcpcb.com/partdetail/STMicroelectronics-STM32F103C8T6/C8734"
+  },
+  "C23197": {
+    "componentCode": "C23197",
+    "componentModelEn": "0603WAF510JT5E",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 1792526,
+    "urlSuffix": "23924-0603WAF510JT5E/C23197",
+    "describe": "-55℃~+155℃ 100mW 51Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "firstSortName": "Chip Resistor - Surface Mount",
+    "secondSortName": "Resistors",
+    "attributes": [
+      {
+        "attribute_name_en": "Resistance",
+        "attribute_value_name": "51Ω"
+      },
+      {
+        "attribute_name_en": "Operating Temperature",
+        "attribute_value_name": "-55℃~+155℃"
+      },
+      {
+        "attribute_name_en": "Power(Watts)",
+        "attribute_value_name": "100mW"
+      },
+      {
+        "attribute_name_en": "Type",
+        "attribute_value_name": "Thick Film Resistor"
+      },
+      {
+        "attribute_name_en": "Voltage-Supply(Max)",
+        "attribute_value_name": "75V"
+      },
+      {
+        "attribute_name_en": "Tolerance",
+        "attribute_value_name": "±1%"
+      },
+      {
+        "attribute_name_en": "Temperature Coefficient",
+        "attribute_value_name": "±100ppm/℃"
+      }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF510JT5E_C23197.pdf",
+    "classification": "Basic",
+    "source": "https://jlcpcb.com/partdetail/23924-0603WAF510JT5E/C23197"
+  },
+  "C27592": {
+    "componentCode": "C27592",
+    "componentModelEn": "0603WAF680JT5E",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": true,
+    "stockCount": 1646166,
+    "urlSuffix": "28341-0603WAF680JT5E/C27592",
+    "describe": "-55℃~+155℃ 100mW 68Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "firstSortName": "Chip Resistor - Surface Mount",
+    "secondSortName": "Resistors",
+    "attributes": [
+      {
+        "attribute_name_en": "Resistance",
+        "attribute_value_name": "68Ω"
+      },
+      {
+        "attribute_name_en": "Operating Temperature",
+        "attribute_value_name": "-55℃~+155℃"
+      },
+      {
+        "attribute_name_en": "Power(Watts)",
+        "attribute_value_name": "100mW"
+      },
+      {
+        "attribute_name_en": "Type",
+        "attribute_value_name": "Thick Film Resistor"
+      },
+      {
+        "attribute_name_en": "Voltage-Supply(Max)",
+        "attribute_value_name": "75V"
+      },
+      {
+        "attribute_name_en": "Tolerance",
+        "attribute_value_name": "±1%"
+      },
+      {
+        "attribute_name_en": "Temperature Coefficient",
+        "attribute_value_name": "±100ppm/℃"
+      }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010030_UNI-ROYAL-Uniroyal-Elec-0603WAF680JT5E_C27592.pdf",
+    "classification": "Promotional Extended",
+    "source": "https://jlcpcb.com/partdetail/28341-0603WAF680JT5E/C27592"
+  },
+  "C17496470": {
+    "componentCode": "C17496470",
+    "componentModelEn": "LSM6DSVQTR",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 12454,
+    "urlSuffix": "STMicroelectronics-LSM6DSVQTR/C17496470",
+    "describe": "- Accelerometers ROHS",
+    "dataManualUrl": "",
+    "assemblyMode": null,
+    "assemblyModeBatch": null,
+    "assemblyComponentFlag": false,
+    "attributes": null,
+    "classification": "Extended",
+    "pcba_type": "Economic and Standard",
+    "source": "https://jlcpcb.com/partdetail/STMicroelectronics-LSM6DSVQTR/C17496470"
+  }
+}

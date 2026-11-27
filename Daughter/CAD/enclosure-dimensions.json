@@ -1,0 +1,56 @@
+{
+  "body_mm": [
+    54,
+    37.4,
+    31
+  ],
+  "PCB_mm": [
+    38.5,
+    21.025,
+    1.6
+  ],
+  "PCB_origin_mm": [
+    7.75,
+    8.1875,
+    5.8
+  ],
+  "gland": "PROVISIONAL M12; 12.3mm opening; 18AF nut; 7mm bore; verify purchased part and cable OD",
+  "gasket": {
+    "free_width_mm": 0.8,
+    "free_height_mm": 1,
+    "groove_width_mm": 1.2,
+    "groove_depth_mm": 0.8,
+    "nominal_compression_percent": 20
+  },
+  "hardware": "4 M3x25 socket cap bolts, 4 provisional OD4.6 x4 M3 inserts; two M4 mounting holes and 9mm OD washers",
+  "missing_source_models": [
+    "J1 solder wire",
+    "J2 header - 12x5x6 envelope included",
+    "IC1 CAN IC",
+    "C16 - 7.4x4.8x3 envelope included",
+    "U3 buck IC",
+    "L1 - 4x4x4 envelope included"
+  ],
+  "note": "PCB and schematic unchanged. Header/capacitor/inductor envelopes are provisional clearance geometry, not manufacturer CAD.",
+  "overall_with_ears_mm": [
+    54,
+    58.4,
+    31
+  ],
+  "base_height_mm": 26.6,
+  "lid_thickness_mm": 4.4,
+  "wall_and_floor_mm": 2.4,
+  "mount_hole_centres_mm": [
+    [
+      27,
+      -5
+    ],
+    [
+      27,
+      42.4
+    ]
+  ],
+  "PCB_retention": "Four rigid edge support ledges and matching lid fingers, 0.5mm edge overlap; lateral locators with 0.15mm gap. Nominal PCB thickness 1.6mm.",
+  "final_assembly": "AD-Daughter-Complete-v4.SLDASM",
+  "fit_review": "AD-Daughter-Fit-v4.SLDASM"
+}

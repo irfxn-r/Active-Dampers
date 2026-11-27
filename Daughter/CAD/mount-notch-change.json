@@ -1,0 +1,38 @@
+{
+  "backup": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Daughter\\CAD\\Backups\\before-M2-notches-20261127-032808.kicad_pcb",
+  "notches": [
+    {
+      "center_mm": [
+        210.5,
+        55.475
+      ],
+      "radius_mm": 1.1
+    },
+    {
+      "center_mm": [
+        249.0,
+        55.475
+      ],
+      "radius_mm": 1.1
+    },
+    {
+      "center_mm": [
+        249.0,
+        76.5
+      ],
+      "radius_mm": 1.1
+    },
+    {
+      "center_mm": [
+        210.5,
+        76.5
+      ],
+      "radius_mm": 1.1
+    }
+  ],
+  "copper_keepout_radius_mm": 2.1,
+  "routing_unchanged": true,
+  "track_fingerprint": "4ea8caa84d5ec526bb0a0f29c2e6def5ec7e8e8a3d138399b3e8a66727f41d5b",
+  "additional_backup": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Daughter\\CAD\\Backups\\before-four-M2-notches-20261127-032935.kicad_pcb",
+  "note": "Four corner M2 notches; plastic retaining plate isolates screw heads. SW1-adjacent corner keepout radius1.8mm to preserve its GND pad; other corners2.1mm."
+}

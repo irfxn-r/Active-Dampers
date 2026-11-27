@@ -1,0 +1,22 @@
+{
+  "C9864": {
+    "componentCode": "C9864",
+    "componentModelEn": "TPS5430DDAR",
+    "componentSpecificationEn": "SOIC-8-EP",
+    "componentLibraryType": "base",
+    "preferredComponentFlag": false,
+    "stockCount": 316762,
+    "urlSuffix": "TexasInstruments-TPS5430DDAR/C9864",
+    "describe": "-40℃~+125℃@(TJ) 1 1.221V~32.04V 3A 4.4mA 5.5V~36V 500kHz Adjustable Buck Buck Built-in No SOIC-8-EP DC-DC Converters ROHS"
+  },
+  "C9865": {
+    "componentCode": "C9865",
+    "componentModelEn": "TPS54331DR",
+    "componentSpecificationEn": "SOIC-8",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": true,
+    "stockCount": 355534,
+    "urlSuffix": "TexasInstruments-TPS54331DR/C9865",
+    "describe": "-40℃~+150℃@(TJ) 1 110uA 3.5V~28V 3A 570kHz 800mV~25V Adjustable Buck Buck Built-in No SOIC-8 DC-DC Converters ROHS"
+  }
+}

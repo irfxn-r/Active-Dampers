@@ -1,0 +1,33 @@
+{
+  "label": "ADCU-M",
+  "font": "Michroma Regular",
+  "width_mm": 40,
+  "height_mm": 5.2372473028176385,
+  "insert_part": "Master-Michroma-Rear-Glue",
+  "transform": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.028,
+    0.0541,
+    0.018,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "wall_mm": 2.4,
+  "backing_mm": 0.6,
+  "side": "+Y",
+  "assembly_method": "Separate clear insert glued from inside",
+  "letter_clearance_per_side_mm": 0.12,
+  "plate_edge_clearance_mm": 0.2,
+  "adhesive_bed_mm": 0.2,
+  "stencil_bridges": 2
+}

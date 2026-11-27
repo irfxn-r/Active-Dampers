@@ -1,0 +1,286 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-16T22:50:19",
+    "ignored_checks": [
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.0",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/83957d1b-0e70-457c-94d0-78837b27910a",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 1 [VTref, Power input, Line]",
+                            "pos": {
+                                "x": 0.9271,
+                                "y": 0.4953
+                            },
+                            "uuid": "f7780a37-b62d-40eb-b127-d44b8ce2dc7b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol H5 Pin 1 [1, Input, Line]",
+                            "pos": {
+                                "x": 0.2032,
+                                "y": 1.5748
+                            },
+                            "uuid": "6fd88a04-8256-45c5-a839-a0e031614217"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 22 [VS, Power input, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.7874
+                            },
+                            "uuid": "005492be-0376-4769-831e-d9899ffc42fd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pins of type Output and Output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 11 [DIAG, Output, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.2192
+                            },
+                            "uuid": "5e8c92c7-8f49-4d79-ac0b-0a06bfaba7c9"
+                        },
+                        {
+                            "description": "Symbol U5 Pin 12 [INDEX, Output, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.2446
+                            },
+                            "uuid": "7f502c83-9681-4ec5-aeee-a413ffd87060"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SamacSys_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol IC2 [AS5600-ASOM]",
+                            "pos": {
+                                "x": 0.2159,
+                                "y": 0.3048
+                            },
+                            "uuid": "d735fdd7-151a-4c0c-81f3-e631388f5954"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The symbol library 'SamacSys_Parts' was not found at 'G:/My Drive/KiCad Libraries/SamacSys_Parts.kicad_sym'",
+                    "items": [
+                        {
+                            "description": "Symbol IC2 [AS5600-ASOM]",
+                            "pos": {
+                                "x": 0.2159,
+                                "y": 0.3048
+                            },
+                            "uuid": "d735fdd7-151a-4c0c-81f3-e631388f5954"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SamacSys_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [SHF-105-01-F-D-TH]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 0.2667
+                            },
+                            "uuid": "612504e4-89d6-4147-8e7f-cacb9d4b5b91"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The symbol library 'SamacSys_Parts' was not found at 'G:/My Drive/KiCad Libraries/SamacSys_Parts.kicad_sym'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [SHF-105-01-F-D-TH]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 0.2667
+                            },
+                            "uuid": "612504e4-89d6-4147-8e7f-cacb9d4b5b91"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SamacSys_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Conn_ARM_JTAG_SWD_10]",
+                            "pos": {
+                                "x": 0.9271,
+                                "y": 0.6477
+                            },
+                            "uuid": "1bd7cd6a-29aa-422d-8f7e-d223dfd8d1f8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SamacSys_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol IC3 [TCAN3413DRBR]",
+                            "pos": {
+                                "x": 1.4478,
+                                "y": 0.3048
+                            },
+                            "uuid": "d00bc065-2ef6-4e52-b68a-9c6e42a0130e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The symbol library 'SamacSys_Parts' was not found at 'G:/My Drive/KiCad Libraries/SamacSys_Parts.kicad_sym'",
+                    "items": [
+                        {
+                            "description": "Symbol IC3 [TCAN3413DRBR]",
+                            "pos": {
+                                "x": 1.4478,
+                                "y": 0.3048
+                            },
+                            "uuid": "d00bc065-2ef6-4e52-b68a-9c6e42a0130e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'INT1'",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 1.6891
+                            },
+                            "uuid": "79e63b2e-eed2-49c8-9c2a-05f8dc4f9502"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'INT2'",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 1.7145
+                            },
+                            "uuid": "fdb8c1e0-8aed-494e-8849-aac3d193f547"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'PCM_JLCPCB-Crystals'",
+                    "items": [
+                        {
+                            "description": "Symbol ye1 [Crystal, 8MHz, 20pF, ±10ppm]",
+                            "pos": {
+                                "x": 2.3495,
+                                "y": 0.6731
+                            },
+                            "uuid": "a78e1c76-1d74-49a4-a6f0-e5751282af86"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library ''",
+                    "items": [
+                        {
+                            "description": "Symbol IC1 [LMR51610XFQDBVRQ1]",
+                            "pos": {
+                                "x": 1.3462,
+                                "y": 0.6223
+                            },
+                            "uuid": "246dfcaf-04bd-40d7-ba34-d8d00324571e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The symbol library 'SamacSys_Parts' was not found at 'G:/My Drive/KiCad Libraries/SamacSys_Parts.kicad_sym'",
+                    "items": [
+                        {
+                            "description": "Symbol IC1 [LMR51610XFQDBVRQ1]",
+                            "pos": {
+                                "x": 1.3462,
+                                "y": 0.6223
+                            },
+                            "uuid": "246dfcaf-04bd-40d7-ba34-d8d00324571e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        },
+        {
+            "path": "/Input Filtering/",
+            "uuid_path": "/83957d1b-0e70-457c-94d0-78837b27910a/fdaff25b-724e-4dc0-9fbb-2712836d5cab",
+            "violations": []
+        }
+    ],
+    "source": "Active-Damper-Slave.kicad_sch"
+}

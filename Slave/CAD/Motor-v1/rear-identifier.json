@@ -1,0 +1,33 @@
+{
+  "label": "ADCU-S",
+  "font": "Michroma Regular",
+  "width_mm": 30,
+  "height_mm": 4.128364617162988,
+  "insert_part": "Slave-Michroma-Rear-Glue",
+  "transform": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0399,
+    0.02115,
+    0.014,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "wall_mm": 2.4,
+  "backing_mm": 0.6,
+  "side": "+X",
+  "assembly_method": "Separate clear insert glued from inside",
+  "letter_clearance_per_side_mm": 0.12,
+  "plate_edge_clearance_mm": 0.2,
+  "adhesive_bed_mm": 0.2,
+  "stencil_bridges": 2
+}

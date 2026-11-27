@@ -1,0 +1,37 @@
+{
+  "interferences": [
+    {
+      "components": [
+        "ADS1-Bolt-1",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.263550353094642,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-Bolt-2",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.263550353094642,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-Bolt-4",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.263550353094618,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-Bolt-3",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.263550353094618,
+      "expected": true
+    }
+  ],
+  "unexpected": []
+}

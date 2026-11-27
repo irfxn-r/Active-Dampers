@@ -1,0 +1,22 @@
+[
+  {
+    "file": "01-Base-PETG.stl",
+    "nonmanifold_edges": 0,
+    "signed_volume_mm3": 16015.604434703122
+  },
+  {
+    "file": "02-Lid-black-PETG.stl",
+    "nonmanifold_edges": 0,
+    "signed_volume_mm3": 9895.034868978213
+  },
+  {
+    "file": "02-Logo-clear-PETG.stl",
+    "nonmanifold_edges": 0,
+    "signed_volume_mm3": 719.5258374624595
+  },
+  {
+    "file": "03-Gasket-TPU.stl",
+    "nonmanifold_edges": 0,
+    "signed_volume_mm3": 135.68011534537172
+  }
+]

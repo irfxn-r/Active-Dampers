@@ -1,0 +1,2053 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-27T03:42:10",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.0",
+    "schematic_parity": [],
+    "source": "imu_daughter_board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(U2-SDO/SA0)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 215.25,
+                        "y": 59.8375
+                    },
+                    "uuid": "7e81a8fb-70ee-47e1-9e6b-7de88aa7cf8e"
+                },
+                {
+                    "description": "Pad 2 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 214.75,
+                        "y": 59.8375
+                    },
+                    "uuid": "108b41ef-227c-4508-8193-2e232f8724ad"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(U2-SDO/SA0)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 215.25,
+                        "y": 59.8375
+                    },
+                    "uuid": "7e81a8fb-70ee-47e1-9e6b-7de88aa7cf8e"
+                },
+                {
+                    "description": "Pad 14 [/SDA] of U2 on F.Cu",
+                    "pos": {
+                        "x": 215.4125,
+                        "y": 60.5
+                    },
+                    "uuid": "d152feae-a785-4c92-a5cf-c742f2d3d0dc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3.3V] of J2",
+                    "pos": {
+                        "x": 228.5,
+                        "y": 58.25
+                    },
+                    "uuid": "d47dd97e-9933-4d4b-bd73-4aa66e3e4041"
+                },
+                {
+                    "description": "PTH pad 2 [/SWDIO] of J2",
+                    "pos": {
+                        "x": 228.5,
+                        "y": 59.52
+                    },
+                    "uuid": "f8d2a70e-c91c-443e-a8db-308887d8c882"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3.3V] of J2",
+                    "pos": {
+                        "x": 228.5,
+                        "y": 58.25
+                    },
+                    "uuid": "d47dd97e-9933-4d4b-bd73-4aa66e3e4041"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of J2",
+                    "pos": {
+                        "x": 227.23,
+                        "y": 58.25
+                    },
+                    "uuid": "a9e0d1bc-fa04-4e20-a562-cdcb3a4dce2f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [/TXD] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 231.225,
+                        "y": 68.8
+                    },
+                    "uuid": "d993bb27-fbe4-4eb6-a5e2-2acbac18ed12"
+                },
+                {
+                    "description": "Pad 9 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 230.25,
+                        "y": 70.25
+                    },
+                    "uuid": "4dc3449a-8eda-4762-9128-1c56092b80b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [/SWDIO] of J2",
+                    "pos": {
+                        "x": 228.5,
+                        "y": 59.52
+                    },
+                    "uuid": "f8d2a70e-c91c-443e-a8db-308887d8c882"
+                },
+                {
+                    "description": "PTH pad 4 [/SWCLK] of J2",
+                    "pos": {
+                        "x": 227.23,
+                        "y": 59.52
+                    },
+                    "uuid": "32c75825-80d4-4c79-bb1b-01f62fd2c125"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 214.25,
+                        "y": 59.8375
+                    },
+                    "uuid": "fdea9cf4-dfad-4b4e-ab5b-8fce2345aced"
+                },
+                {
+                    "description": "Pad 4 [/INT1] of U2 on F.Cu",
+                    "pos": {
+                        "x": 213.75,
+                        "y": 59.8375
+                    },
+                    "uuid": "2d95309b-e5b2-4144-956e-c3d21326df1c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [GND] of J2",
+                    "pos": {
+                        "x": 227.23,
+                        "y": 58.25
+                    },
+                    "uuid": "a9e0d1bc-fa04-4e20-a562-cdcb3a4dce2f"
+                },
+                {
+                    "description": "PTH pad 4 [/SWCLK] of J2",
+                    "pos": {
+                        "x": 227.23,
+                        "y": 59.52
+                    },
+                    "uuid": "32c75825-80d4-4c79-bb1b-01f62fd2c125"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 4 [/SWCLK] of J2",
+                    "pos": {
+                        "x": 227.23,
+                        "y": 59.52
+                    },
+                    "uuid": "32c75825-80d4-4c79-bb1b-01f62fd2c125"
+                },
+                {
+                    "description": "PTH pad 6 [/SWO] of J2",
+                    "pos": {
+                        "x": 225.96,
+                        "y": 59.52
+                    },
+                    "uuid": "ba8cdcb3-91b6-4b20-87c4-e0df6909e7ed"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 5 [GND] of J2",
+                    "pos": {
+                        "x": 225.96,
+                        "y": 58.25
+                    },
+                    "uuid": "dca3a449-76c0-47d8-8dae-10a75d8b93f4"
+                },
+                {
+                    "description": "PTH pad 6 [/SWO] of J2",
+                    "pos": {
+                        "x": 225.96,
+                        "y": 59.52
+                    },
+                    "uuid": "ba8cdcb3-91b6-4b20-87c4-e0df6909e7ed"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [3.3V] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.925,
+                        "y": 68.8
+                    },
+                    "uuid": "9d6fa5b6-5b13-49d7-b4fb-31aab1c74ac5"
+                },
+                {
+                    "description": "Pad 9 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 230.25,
+                        "y": 70.25
+                    },
+                    "uuid": "4dc3449a-8eda-4762-9128-1c56092b80b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 5 [GND] of J2",
+                    "pos": {
+                        "x": 225.96,
+                        "y": 58.25
+                    },
+                    "uuid": "dca3a449-76c0-47d8-8dae-10a75d8b93f4"
+                },
+                {
+                    "description": "PTH pad 7 [unconnected-(J2-KEY-Pad7)] of J2",
+                    "pos": {
+                        "x": 224.69,
+                        "y": 58.25
+                    },
+                    "uuid": "1887fe79-d39c-40d5-b256-4b246a335149"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [/INT1] of U2 on F.Cu",
+                    "pos": {
+                        "x": 213.75,
+                        "y": 59.8375
+                    },
+                    "uuid": "2d95309b-e5b2-4144-956e-c3d21326df1c"
+                },
+                {
+                    "description": "Pad 5 [3.3V] of U2 on F.Cu",
+                    "pos": {
+                        "x": 213.5875,
+                        "y": 60.5
+                    },
+                    "uuid": "d58c83cf-530f-4c49-871d-4b3aa9f890f8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 6 [/SWO] of J2",
+                    "pos": {
+                        "x": 225.96,
+                        "y": 59.52
+                    },
+                    "uuid": "ba8cdcb3-91b6-4b20-87c4-e0df6909e7ed"
+                },
+                {
+                    "description": "PTH pad 8 [unconnected-(J2-NC/TDI-Pad8)] of J2",
+                    "pos": {
+                        "x": 224.69,
+                        "y": 59.52
+                    },
+                    "uuid": "b177b311-31e8-4034-b3ea-cdb03e0bac2a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [3.3V] of U2 on F.Cu",
+                    "pos": {
+                        "x": 213.5875,
+                        "y": 60.5
+                    },
+                    "uuid": "d58c83cf-530f-4c49-871d-4b3aa9f890f8"
+                },
+                {
+                    "description": "Pad 6 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 213.5875,
+                        "y": 61.0
+                    },
+                    "uuid": "2e5a6364-1de2-4a0c-8a39-824d2b62fa5e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 7 [unconnected-(J2-KEY-Pad7)] of J2",
+                    "pos": {
+                        "x": 224.69,
+                        "y": 58.25
+                    },
+                    "uuid": "1887fe79-d39c-40d5-b256-4b246a335149"
+                },
+                {
+                    "description": "PTH pad 8 [unconnected-(J2-NC/TDI-Pad8)] of J2",
+                    "pos": {
+                        "x": 224.69,
+                        "y": 59.52
+                    },
+                    "uuid": "b177b311-31e8-4034-b3ea-cdb03e0bac2a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [/RXD] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.275,
+                        "y": 68.8
+                    },
+                    "uuid": "ccfb3a90-5919-4c57-862b-d7a3964c6e80"
+                },
+                {
+                    "description": "Pad 9 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 230.25,
+                        "y": 70.25
+                    },
+                    "uuid": "4dc3449a-8eda-4762-9128-1c56092b80b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 7 [unconnected-(J2-KEY-Pad7)] of J2",
+                    "pos": {
+                        "x": 224.69,
+                        "y": 58.25
+                    },
+                    "uuid": "1887fe79-d39c-40d5-b256-4b246a335149"
+                },
+                {
+                    "description": "PTH pad 9 [GND] of J2",
+                    "pos": {
+                        "x": 223.42,
+                        "y": 58.25
+                    },
+                    "uuid": "92a5dc55-7e40-4420-98dd-091938bf8c68"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 8 [unconnected-(J2-NC/TDI-Pad8)] of J2",
+                    "pos": {
+                        "x": 224.69,
+                        "y": 59.52
+                    },
+                    "uuid": "b177b311-31e8-4034-b3ea-cdb03e0bac2a"
+                },
+                {
+                    "description": "PTH pad 10 [/RST] of J2",
+                    "pos": {
+                        "x": 223.42,
+                        "y": 59.52
+                    },
+                    "uuid": "ff758310-b449-4f67-9b50-c8afb9b24c5e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 9 [GND] of J2",
+                    "pos": {
+                        "x": 223.42,
+                        "y": 58.25
+                    },
+                    "uuid": "92a5dc55-7e40-4420-98dd-091938bf8c68"
+                },
+                {
+                    "description": "PTH pad 10 [/RST] of J2",
+                    "pos": {
+                        "x": 223.42,
+                        "y": 59.52
+                    },
+                    "uuid": "ff758310-b449-4f67-9b50-c8afb9b24c5e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [/SHDNVIO] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.275,
+                        "y": 71.7
+                    },
+                    "uuid": "d07ea797-92d7-4fee-9710-de70d674bef6"
+                },
+                {
+                    "description": "Pad 9 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 230.25,
+                        "y": 70.25
+                    },
+                    "uuid": "4dc3449a-8eda-4762-9128-1c56092b80b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 7 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 213.5875,
+                        "y": 61.5
+                    },
+                    "uuid": "6791be41-20f6-49e9-8949-07a654603cad"
+                },
+                {
+                    "description": "Pad 8 [3.3V] of U2 on F.Cu",
+                    "pos": {
+                        "x": 213.75,
+                        "y": 62.1625
+                    },
+                    "uuid": "45e19231-f2ba-4aa6-b620-b964a017c8a6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 8 [3.3V] of U2 on F.Cu",
+                    "pos": {
+                        "x": 213.75,
+                        "y": 62.1625
+                    },
+                    "uuid": "45e19231-f2ba-4aa6-b620-b964a017c8a6"
+                },
+                {
+                    "description": "Pad 9 [/INT2] of U2 on F.Cu",
+                    "pos": {
+                        "x": 214.25,
+                        "y": 62.1625
+                    },
+                    "uuid": "e463b39a-efae-4113-abc6-a98865f5de3e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 6 [/CANN] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.925,
+                        "y": 71.7
+                    },
+                    "uuid": "9c9962dd-79b4-42a3-bd73-b6873a05efe4"
+                },
+                {
+                    "description": "Pad 9 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 230.25,
+                        "y": 70.25
+                    },
+                    "uuid": "4dc3449a-8eda-4762-9128-1c56092b80b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 9 [/INT2] of U2 on F.Cu",
+                    "pos": {
+                        "x": 214.25,
+                        "y": 62.1625
+                    },
+                    "uuid": "e463b39a-efae-4113-abc6-a98865f5de3e"
+                },
+                {
+                    "description": "Pad 10 [unconnected-(U2-NC-Pad10)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 214.75,
+                        "y": 62.1625
+                    },
+                    "uuid": "10835a06-e272-4998-96f5-c63f28f0b623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 7 [/CANP] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 230.575,
+                        "y": 71.7
+                    },
+                    "uuid": "3620fd16-c8ce-4432-aa28-e860c4b2c37f"
+                },
+                {
+                    "description": "Pad 9 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 230.25,
+                        "y": 70.25
+                    },
+                    "uuid": "4dc3449a-8eda-4762-9128-1c56092b80b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 10 [unconnected-(U2-NC-Pad10)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 214.75,
+                        "y": 62.1625
+                    },
+                    "uuid": "10835a06-e272-4998-96f5-c63f28f0b623"
+                },
+                {
+                    "description": "Pad 11 [unconnected-(U2-NC-Pad11)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 215.25,
+                        "y": 62.1625
+                    },
+                    "uuid": "5114d54a-50de-489a-985f-fd9e85d1a778"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 8 [/STB] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 231.225,
+                        "y": 71.7
+                    },
+                    "uuid": "65eeb043-b4a2-4453-bc4e-ab68a5669dea"
+                },
+                {
+                    "description": "Pad 9 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 230.25,
+                        "y": 70.25
+                    },
+                    "uuid": "4dc3449a-8eda-4762-9128-1c56092b80b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 11 [unconnected-(U2-NC-Pad11)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 215.25,
+                        "y": 62.1625
+                    },
+                    "uuid": "5114d54a-50de-489a-985f-fd9e85d1a778"
+                },
+                {
+                    "description": "Pad 12 [3.3V] of U2 on F.Cu",
+                    "pos": {
+                        "x": 215.4125,
+                        "y": 61.5
+                    },
+                    "uuid": "5ce185a5-a73a-43db-9ebc-30b675fcc519"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 12 [3.3V] of U2 on F.Cu",
+                    "pos": {
+                        "x": 215.4125,
+                        "y": 61.5
+                    },
+                    "uuid": "5ce185a5-a73a-43db-9ebc-30b675fcc519"
+                },
+                {
+                    "description": "Pad 13 [/SCL] of U2 on F.Cu",
+                    "pos": {
+                        "x": 215.4125,
+                        "y": 61.0
+                    },
+                    "uuid": "344f0344-4fd1-40e8-af23-8623ee69276c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 13 [/SCL] of U2 on F.Cu",
+                    "pos": {
+                        "x": 215.4125,
+                        "y": 61.0
+                    },
+                    "uuid": "344f0344-4fd1-40e8-af23-8623ee69276c"
+                },
+                {
+                    "description": "Pad 14 [/SDA] of U2 on F.Cu",
+                    "pos": {
+                        "x": 215.4125,
+                        "y": 60.5
+                    },
+                    "uuid": "d152feae-a785-4c92-a5cf-c742f2d3d0dc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 219.75,
+                        "y": 64.25
+                    },
+                    "uuid": "034d87e6-79ae-46c8-ab6e-09515ac5610b"
+                },
+                {
+                    "description": "Footprint C11",
+                    "pos": {
+                        "x": 218.5,
+                        "y": 65.25
+                    },
+                    "uuid": "769cec66-a321-4456-93f3-087822195880"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 243.75,
+                        "y": 59.5
+                    },
+                    "uuid": "1754aeeb-0cdf-4101-b7e9-f801e007f991"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 247.0,
+                        "y": 59.25
+                    },
+                    "uuid": "5df89639-e055-4a9a-a274-827a57e30d2b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 239.0,
+                        "y": 65.0
+                    },
+                    "uuid": "2f6e25ae-a269-4148-bb82-8c6ee32186bc"
+                },
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 237.25,
+                        "y": 71.0
+                    },
+                    "uuid": "f193115d-4be8-424f-b7d8-d018550ba324"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 210.5,
+                        "y": 76.5
+                    },
+                    "uuid": "380ce207-eaf7-4bdf-95a4-3b97729dc9c8"
+                },
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 214.5,
+                        "y": 74.25
+                    },
+                    "uuid": "d86adc89-d9aa-4436-a71b-aa35d959d9e5"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 228.25,
+                        "y": 73.25
+                    },
+                    "uuid": "3c95f4fd-e5fc-42f0-8548-d761fa638ace"
+                },
+                {
+                    "description": "Footprint IC1",
+                    "pos": {
+                        "x": 230.25,
+                        "y": 70.25
+                    },
+                    "uuid": "ca8a44a4-62dc-4a03-89e9-75ad1ff68e9a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 235.75,
+                        "y": 59.5
+                    },
+                    "uuid": "400821c2-766e-4f2d-9843-8bae0565e531"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 228.5,
+                        "y": 58.25
+                    },
+                    "uuid": "a6ee4bbe-bbd2-47d4-b2c9-c2c72140370f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 235.75,
+                        "y": 64.25
+                    },
+                    "uuid": "48eadec5-9712-402c-9450-f1250156d2d3"
+                },
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 237.25,
+                        "y": 71.0
+                    },
+                    "uuid": "f193115d-4be8-424f-b7d8-d018550ba324"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 249.0,
+                        "y": 76.5
+                    },
+                    "uuid": "54b78bd5-3aca-4d80-9999-b88304ec3a7f"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 247.0,
+                        "y": 59.25
+                    },
+                    "uuid": "5df89639-e055-4a9a-a274-827a57e30d2b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 247.0,
+                        "y": 59.25
+                    },
+                    "uuid": "5df89639-e055-4a9a-a274-827a57e30d2b"
+                },
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 249.0,
+                        "y": 55.475
+                    },
+                    "uuid": "758e4333-8012-4c9a-a9b8-c97153ac00b0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 217.75,
+                        "y": 60.75
+                    },
+                    "uuid": "75899f9d-f3e5-4321-bb60-564b9b7133bd"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 228.5,
+                        "y": 58.25
+                    },
+                    "uuid": "a6ee4bbe-bbd2-47d4-b2c9-c2c72140370f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 223.5,
+                        "y": 69.0
+                    },
+                    "uuid": "8c3547cd-108e-47f5-a241-3005b999b225"
+                },
+                {
+                    "description": "Footprint IC1",
+                    "pos": {
+                        "x": 230.25,
+                        "y": 70.25
+                    },
+                    "uuid": "ca8a44a4-62dc-4a03-89e9-75ad1ff68e9a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 237.25,
+                        "y": 71.0
+                    },
+                    "uuid": "f193115d-4be8-424f-b7d8-d018550ba324"
+                },
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 242.5,
+                        "y": 67.5
+                    },
+                    "uuid": "fd6d6fa9-747a-4819-a332-2ecf89fc3797"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "438ab5f4-bb1d-4adc-aed2-ee7d4c752254"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "53828e8a-8b1a-4574-8626-f42c778eecaa"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "438ab5f4-bb1d-4adc-aed2-ee7d4c752254"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "728b9fb6-91b0-476e-8dc8-89122471a0e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "438ab5f4-bb1d-4adc-aed2-ee7d4c752254"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "b1853bad-8f44-49ea-81a9-eca3d0cf8580"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "438ab5f4-bb1d-4adc-aed2-ee7d4c752254"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "d42b8395-2276-4864-ad29-31c2f0065ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "438ab5f4-bb1d-4adc-aed2-ee7d4c752254"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "c964495b-3406-42ee-b5af-f837e44d7a87"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "53828e8a-8b1a-4574-8626-f42c778eecaa"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "728b9fb6-91b0-476e-8dc8-89122471a0e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "53828e8a-8b1a-4574-8626-f42c778eecaa"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "b1853bad-8f44-49ea-81a9-eca3d0cf8580"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "53828e8a-8b1a-4574-8626-f42c778eecaa"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "d42b8395-2276-4864-ad29-31c2f0065ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "53828e8a-8b1a-4574-8626-f42c778eecaa"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "c964495b-3406-42ee-b5af-f837e44d7a87"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "728b9fb6-91b0-476e-8dc8-89122471a0e7"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "b1853bad-8f44-49ea-81a9-eca3d0cf8580"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "728b9fb6-91b0-476e-8dc8-89122471a0e7"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "d42b8395-2276-4864-ad29-31c2f0065ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "728b9fb6-91b0-476e-8dc8-89122471a0e7"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "c964495b-3406-42ee-b5af-f837e44d7a87"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "b1853bad-8f44-49ea-81a9-eca3d0cf8580"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "d42b8395-2276-4864-ad29-31c2f0065ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "b1853bad-8f44-49ea-81a9-eca3d0cf8580"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "c964495b-3406-42ee-b5af-f837e44d7a87"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "c964495b-3406-42ee-b5af-f837e44d7a87"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 230.20625,
+                        "y": 70.125
+                    },
+                    "uuid": "d42b8395-2276-4864-ad29-31c2f0065ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Footprint '2R5TAE330MF' not found in library 'SamacSys_Parts'",
+            "items": [
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 237.25,
+                        "y": 71.0
+                    },
+                    "uuid": "f193115d-4be8-424f-b7d8-d018550ba324"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of DZ1 on F.Silkscreen",
+                    "pos": {
+                        "x": 241.5,
+                        "y": 57.8
+                    },
+                    "uuid": "431ff8d5-bd03-42cb-9af5-a4109011aa77"
+                },
+                {
+                    "description": "Segment of R13 on F.Silkscreen",
+                    "pos": {
+                        "x": 240.0,
+                        "y": 56.2
+                    },
+                    "uuid": "be6ffa97-ee37-4c7f-b878-dfdec9427540"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 242.5875,
+                        "y": 57.99
+                    },
+                    "uuid": "2e20ea24-ca5f-493d-97e6-671cad64bf20"
+                },
+                {
+                    "description": "Segment of R13 on F.Silkscreen",
+                    "pos": {
+                        "x": 240.0,
+                        "y": 57.8
+                    },
+                    "uuid": "525470fe-2191-45aa-8ea2-b04f8037481d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of DZ1 on F.Silkscreen",
+                    "pos": {
+                        "x": 241.5,
+                        "y": 57.8
+                    },
+                    "uuid": "431ff8d5-bd03-42cb-9af5-a4109011aa77"
+                },
+                {
+                    "description": "Segment of R13 on F.Silkscreen",
+                    "pos": {
+                        "x": 240.0,
+                        "y": 57.8
+                    },
+                    "uuid": "525470fe-2191-45aa-8ea2-b04f8037481d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of DZ1 on F.Silkscreen",
+                    "pos": {
+                        "x": 241.5,
+                        "y": 61.2
+                    },
+                    "uuid": "3750a08d-b131-4213-ad2a-831d68b4d2fc"
+                },
+                {
+                    "description": "Segment of R13 on F.Silkscreen",
+                    "pos": {
+                        "x": 240.0,
+                        "y": 57.8
+                    },
+                    "uuid": "525470fe-2191-45aa-8ea2-b04f8037481d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C11 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.2,
+                        "y": 64.75
+                    },
+                    "uuid": "27e8a36b-b842-45a1-9559-a817d47e56ce"
+                },
+                {
+                    "description": "Segment of C6 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.25,
+                        "y": 63.55
+                    },
+                    "uuid": "6cd28d32-b0d9-4d10-8fb0-6d53f5ee829f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C11 on F.Silkscreen",
+                    "pos": {
+                        "x": 218.93055,
+                        "y": 65.25
+                    },
+                    "uuid": "55940bf6-56e5-4e00-ae5c-f8786cd8d670"
+                },
+                {
+                    "description": "Segment of C6 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.25,
+                        "y": 63.55
+                    },
+                    "uuid": "6cd28d32-b0d9-4d10-8fb0-6d53f5ee829f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C11 on F.Silkscreen",
+                    "pos": {
+                        "x": 218.93055,
+                        "y": 65.25
+                    },
+                    "uuid": "55940bf6-56e5-4e00-ae5c-f8786cd8d670"
+                },
+                {
+                    "description": "Arc of C6 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.75,
+                        "y": 64.680549
+                    },
+                    "uuid": "fc52313d-62e2-4c53-be9e-e16fcffd14f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C11 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.8,
+                        "y": 65.75
+                    },
+                    "uuid": "3ec7d07a-2b1a-4fcd-928a-72273eb3816c"
+                },
+                {
+                    "description": "Polygon of U1 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.25,
+                        "y": 65.84
+                    },
+                    "uuid": "983cd40a-7178-4511-9711-fba4d199ce1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C11 on F.Silkscreen",
+                    "pos": {
+                        "x": 218.069451,
+                        "y": 65.25
+                    },
+                    "uuid": "3ef7745f-ab4a-4b44-8f03-c8dd95390633"
+                },
+                {
+                    "description": "Circle of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.75,
+                        "y": 65.9
+                    },
+                    "uuid": "440ade42-56ca-4cf7-98d5-10cbeed1695f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C11 on F.Silkscreen",
+                    "pos": {
+                        "x": 218.93055,
+                        "y": 65.25
+                    },
+                    "uuid": "55940bf6-56e5-4e00-ae5c-f8786cd8d670"
+                },
+                {
+                    "description": "Polygon of U1 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.25,
+                        "y": 65.84
+                    },
+                    "uuid": "983cd40a-7178-4511-9711-fba4d199ce1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 233.45,
+                        "y": 66.55
+                    },
+                    "uuid": "733e2e57-dff9-440c-a4a1-5f7c3f16c692"
+                },
+                {
+                    "description": "Arc of C16 on F.Silkscreen",
+                    "pos": {
+                        "x": 237.25,
+                        "y": 66.3
+                    },
+                    "uuid": "aaefce85-75c2-4388-be26-8704ca5ee944"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C14 on F.Silkscreen",
+                    "pos": {
+                        "x": 239.800002,
+                        "y": 66.4
+                    },
+                    "uuid": "00587e91-2af7-409c-82c9-e5b33032e939"
+                },
+                {
+                    "description": "Segment of U3 on F.Silkscreen",
+                    "pos": {
+                        "x": 239.925,
+                        "y": 69.575
+                    },
+                    "uuid": "04ef04d9-8bbd-4694-8606-328346c15699"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U3 on F.Silkscreen",
+                    "pos": {
+                        "x": 239.925,
+                        "y": 69.575
+                    },
+                    "uuid": "04ef04d9-8bbd-4694-8606-328346c15699"
+                },
+                {
+                    "description": "Arc of C14 on F.Silkscreen",
+                    "pos": {
+                        "x": 239.000001,
+                        "y": 65.559776
+                    },
+                    "uuid": "2a56e7c8-23cb-4f9b-a688-f3885f46b94e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R9 on F.Silkscreen",
+                    "pos": {
+                        "x": 216.05,
+                        "y": 72.5
+                    },
+                    "uuid": "0540fe99-c296-47f5-95bd-b970736735c2"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 216.6,
+                        "y": 72.6
+                    },
+                    "uuid": "529d2024-6949-44b7-ab78-ba7894570b56"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R9 on F.Silkscreen",
+                    "pos": {
+                        "x": 216.05,
+                        "y": 72.5
+                    },
+                    "uuid": "0540fe99-c296-47f5-95bd-b970736735c2"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4,
+                        "y": 72.6
+                    },
+                    "uuid": "1b6d5419-0c6a-4506-bbf7-63337bddb121"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4,
+                        "y": 72.6
+                    },
+                    "uuid": "1b6d5419-0c6a-4506-bbf7-63337bddb121"
+                },
+                {
+                    "description": "Arc of R9 on F.Silkscreen",
+                    "pos": {
+                        "x": 216.319451,
+                        "y": 72.0
+                    },
+                    "uuid": "b31bd193-cadd-4c4b-9306-b20184fdde6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.55,
+                        "y": 69.3
+                    },
+                    "uuid": "3a4af79b-4526-4890-b059-9675d9205204"
+                },
+                {
+                    "description": "Segment of C10 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.5,
+                        "y": 68.95
+                    },
+                    "uuid": "bf34cbe7-dfa1-4185-8aba-01701b302558"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C10 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.0,
+                        "y": 67.819451
+                    },
+                    "uuid": "2170c853-2925-4169-86cf-61fb6b617ac7"
+                },
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.55,
+                        "y": 69.3
+                    },
+                    "uuid": "3a4af79b-4526-4890-b059-9675d9205204"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.55,
+                        "y": 69.3
+                    },
+                    "uuid": "3a4af79b-4526-4890-b059-9675d9205204"
+                },
+                {
+                    "description": "Arc of C10 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.0,
+                        "y": 68.68055
+                    },
+                    "uuid": "9f37f85e-c596-4d36-84c2-82497bc37f24"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C6 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.25,
+                        "y": 63.55
+                    },
+                    "uuid": "6cd28d32-b0d9-4d10-8fb0-6d53f5ee829f"
+                },
+                {
+                    "description": "Pad 2 [GND] of C11 on F.Cu",
+                    "pos": {
+                        "x": 218.98,
+                        "y": 65.25
+                    },
+                    "uuid": "0085d29f-4039-4b9d-87b4-658482d7374c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of C6 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.75,
+                        "y": 64.680549
+                    },
+                    "uuid": "fc52313d-62e2-4c53-be9e-e16fcffd14f0"
+                },
+                {
+                    "description": "Pad 2 [GND] of C11 on F.Cu",
+                    "pos": {
+                        "x": 218.98,
+                        "y": 65.25
+                    },
+                    "uuid": "0085d29f-4039-4b9d-87b4-658482d7374c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of C11 on F.Silkscreen",
+                    "pos": {
+                        "x": 218.93055,
+                        "y": 65.25
+                    },
+                    "uuid": "55940bf6-56e5-4e00-ae5c-f8786cd8d670"
+                },
+                {
+                    "description": "Pad 1 [GND] of C6 on F.Cu",
+                    "pos": {
+                        "x": 219.75,
+                        "y": 64.73
+                    },
+                    "uuid": "46183bd1-e856-49b5-8d2e-7e793cfc08be"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of U1 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.25,
+                        "y": 65.84
+                    },
+                    "uuid": "983cd40a-7178-4511-9711-fba4d199ce1a"
+                },
+                {
+                    "description": "Pad 2 [GND] of C11 on F.Cu",
+                    "pos": {
+                        "x": 218.98,
+                        "y": 65.25
+                    },
+                    "uuid": "0085d29f-4039-4b9d-87b4-658482d7374c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C16 on F.Silkscreen",
+                    "pos": {
+                        "x": 237.15,
+                        "y": 66.3
+                    },
+                    "uuid": "f201ed72-4879-40cc-813e-820e1965c0e0"
+                },
+                {
+                    "description": "Pad 2 [3.3V] of L1 on F.Cu",
+                    "pos": {
+                        "x": 235.75,
+                        "y": 65.65
+                    },
+                    "uuid": "812af605-63dd-4c75-b826-9d6628d00d85"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C16 on F.Silkscreen",
+                    "pos": {
+                        "x": 237.35,
+                        "y": 66.3
+                    },
+                    "uuid": "c04df65c-64cb-4e50-b737-eb9b2480aed6"
+                },
+                {
+                    "description": "Pad 2 [3.3V] of L1 on F.Cu",
+                    "pos": {
+                        "x": 235.75,
+                        "y": 65.65
+                    },
+                    "uuid": "812af605-63dd-4c75-b826-9d6628d00d85"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of C16 on F.Silkscreen",
+                    "pos": {
+                        "x": 237.25,
+                        "y": 66.3
+                    },
+                    "uuid": "484bbeaf-e7a9-4ad4-9596-dc177d97915d"
+                },
+                {
+                    "description": "Pad 2 [3.3V] of L1 on F.Cu",
+                    "pos": {
+                        "x": 235.75,
+                        "y": 65.65
+                    },
+                    "uuid": "812af605-63dd-4c75-b826-9d6628d00d85"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of C16 on F.Silkscreen",
+                    "pos": {
+                        "x": 237.25,
+                        "y": 66.3
+                    },
+                    "uuid": "aaefce85-75c2-4388-be26-8704ca5ee944"
+                },
+                {
+                    "description": "Pad 2 [3.3V] of L1 on F.Cu",
+                    "pos": {
+                        "x": 235.75,
+                        "y": 65.65
+                    },
+                    "uuid": "812af605-63dd-4c75-b826-9d6628d00d85"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4,
+                        "y": 75.51
+                    },
+                    "uuid": "f4db94c9-a2ea-4fcb-b685-e9b3fb678647"
+                },
+                {
+                    "description": "Pad 1 [GND] of H4 on F.Cu",
+                    "pos": {
+                        "x": 210.5,
+                        "y": 76.5
+                    },
+                    "uuid": "e0e6dfff-d6da-480f-804d-502e4f99aab1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4,
+                        "y": 75.9
+                    },
+                    "uuid": "3ec58ffb-659a-4f41-97f6-84344d9dcfe2"
+                },
+                {
+                    "description": "Pad 1 [GND] of H4 on F.Cu",
+                    "pos": {
+                        "x": 210.5,
+                        "y": 76.5
+                    },
+                    "uuid": "e0e6dfff-d6da-480f-804d-502e4f99aab1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

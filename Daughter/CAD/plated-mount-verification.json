@@ -1,0 +1,90 @@
+{
+  "routing_unchanged": true,
+  "holes": [
+    {
+      "ref": "H4",
+      "xy_mm": [
+        210.5,
+        76.5
+      ],
+      "pads": [
+        {
+          "drill_mm": 2.2,
+          "net": "GND"
+        },
+        {
+          "drill_mm": 0.0,
+          "net": "GND"
+        },
+        {
+          "drill_mm": 0.0,
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "H1",
+      "xy_mm": [
+        210.5,
+        55.475
+      ],
+      "pads": [
+        {
+          "drill_mm": 2.2,
+          "net": "GND"
+        },
+        {
+          "drill_mm": 0.0,
+          "net": "GND"
+        },
+        {
+          "drill_mm": 0.0,
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "H3",
+      "xy_mm": [
+        249.0,
+        76.5
+      ],
+      "pads": [
+        {
+          "drill_mm": 2.2,
+          "net": "GND"
+        },
+        {
+          "drill_mm": 0.0,
+          "net": "GND"
+        },
+        {
+          "drill_mm": 0.0,
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "H2",
+      "xy_mm": [
+        249.0,
+        55.475
+      ],
+      "pads": [
+        {
+          "drill_mm": 2.2,
+          "net": "GND"
+        },
+        {
+          "drill_mm": 0.0,
+          "net": "GND"
+        },
+        {
+          "drill_mm": 0.0,
+          "net": "GND"
+        }
+      ]
+    }
+  ],
+  "note": "Four grounded plated M2 holes; original routing retained. DRC added three mount courtyard overlaps and two SW1 silk clipping flags, with no new electrical clearance or unrouted-net issues."
+}

@@ -1,0 +1,32 @@
+{
+  "searched": 1586,
+  "source": "https://jlcpcb.com/parts/basic_parts",
+  "replacement": {
+    "R52": {
+      "value": "51",
+      "lcsc": "C23197",
+      "class": "Basic"
+    },
+    "R55": {
+      "value": "68",
+      "lcsc": "C27592",
+      "class": "Promotional Extended"
+    },
+    "series_ohms": 119,
+    "worst_case_1percent_ohms": [
+      117.81,
+      120.19
+    ],
+    "condition": "JP4 closed; no midpoint capacitor; preserve existing pads and routing"
+  },
+  "no_compatible_free_fee_part": {
+    "R4/R5": "No 2010 0.1-ohm part in the catalogue; 1206 0.1-ohm candidate does not match the existing lands and has lower power rating.",
+    "IC1": "Listed free-fee buck converters use other packages; none matches the SOT-23-6 converter pinout.",
+    "IC2": "No AS5600 or compatible rotary magnetic-angle sensor in the free-fee catalogue.",
+    "IC3": "Listed CAN alternatives are SOIC/SOP-8; current device is VSON-8 3x3mm, 3.3V, separate VIO/STB.",
+    "U5": "No TMC2209 or compatible QFN-28 stepper driver in the free-fee catalogue.",
+    "U7": "MPU-6050 C24112 is QFN-24 4x4mm; current LSM6DSL is LGA-14 2.5x3mm.",
+    "J6": "No mechanically compatible USB-C receptacle in the free-fee catalogue."
+  },
+  "source_CAN_range": "https://www.analog.com/en/resources/app-notes/an-1123.html"
+}

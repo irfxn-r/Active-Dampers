@@ -1,0 +1,32 @@
+[
+  {
+    "file": "01-Base-PETG.stl",
+    "nonmanifold_edges": 0,
+    "volume_mm3": 10419.858502490099
+  },
+  {
+    "file": "02-Lid-black-PETG.stl",
+    "nonmanifold_edges": 0,
+    "volume_mm3": 7298.863608772494
+  },
+  {
+    "file": "02-Logo-clear-PETG.stl",
+    "nonmanifold_edges": 0,
+    "volume_mm3": 733.8566005075241
+  },
+  {
+    "file": "03-Gasket-TPU.stl",
+    "nonmanifold_edges": 0,
+    "volume_mm3": 125.09744414208355
+  },
+  {
+    "file": "04-Motor-interface-gasket-TPU.stl",
+    "nonmanifold_edges": 0,
+    "volume_mm3": 122.87993507899012
+  },
+  {
+    "file": "05-Motor-compression-spacer-PRINT-4.stl",
+    "nonmanifold_edges": 0,
+    "volume_mm3": 15.31548740959586
+  }
+]

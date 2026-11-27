@@ -1,0 +1,194 @@
+{
+  "C22464397": {
+    "componentCode": "C22464397",
+    "componentModelEn": "SFEK4020A-220M-HF",
+    "componentSpecificationEn": "SMD,4x4mm",
+    "componentLibraryType": "expand",
+    "stockCount": 2004,
+    "assemblyMode": "smtWeld",
+    "assemblyModeBatch": "smtWeld",
+    "describe": "1.5A 2.5A 22uH 505mΩ ±20% SMD,4x4mm Power Inductors ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2406121141_DDY-SFEK4020A-220M-HF_C22464397.pdf",
+    "attributes": [
+      {
+        "attribute_name_en": "Current - Saturation(Isat)",
+        "component_code": "C22464397",
+        "attribute_value_name": "2.5A"
+      },
+      {
+        "attribute_name_en": "Inductance",
+        "component_code": "C22464397",
+        "attribute_value_name": "22uH"
+      },
+      {
+        "attribute_name_en": "Type",
+        "component_code": "C22464397",
+        "attribute_value_name": "-"
+      },
+      {
+        "attribute_name_en": "Tolerance",
+        "component_code": "C22464397",
+        "attribute_value_name": "±20%"
+      },
+      {
+        "attribute_name_en": "Current Rating",
+        "component_code": "C22464397",
+        "attribute_value_name": "1.5A"
+      },
+      {
+        "attribute_name_en": "Application Grade",
+        "component_code": "C22464397",
+        "attribute_value_name": "Consumer grade"
+      },
+      {
+        "attribute_name_en": "DC Resistance(DCR)",
+        "component_code": "C22464397",
+        "attribute_value_name": "505mΩ"
+      }
+    ]
+  },
+  "C39676076": {
+    "componentCode": "C39676076",
+    "componentModelEn": "FTC404020S220MGCA",
+    "componentSpecificationEn": "SMD,4.1x4.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 2391,
+    "assemblyMode": "smtWeld",
+    "assemblyModeBatch": "smtWeld",
+    "describe": "1.8A 2.9A 22uH 330mΩ ±20% SMD,4.1x4.1mm Power Inductors ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2409180941_cjiang--Changjiang-Microelectronics-Tech-FTC404020S220MGCA_C39676076.pdf",
+    "attributes": [
+      {
+        "attribute_name_en": "Current - Saturation(Isat)",
+        "component_code": "C39676076",
+        "attribute_value_name": "2.9A"
+      },
+      {
+        "attribute_name_en": "Inductance",
+        "component_code": "C39676076",
+        "attribute_value_name": "22uH"
+      },
+      {
+        "attribute_name_en": "Type",
+        "component_code": "C39676076",
+        "attribute_value_name": "-"
+      },
+      {
+        "attribute_name_en": "Tolerance",
+        "component_code": "C39676076",
+        "attribute_value_name": "±20%"
+      },
+      {
+        "attribute_name_en": "Current Rating",
+        "component_code": "C39676076",
+        "attribute_value_name": "1.8A"
+      },
+      {
+        "attribute_name_en": "Application Grade",
+        "component_code": "C39676076",
+        "attribute_value_name": "Consumer grade"
+      },
+      {
+        "attribute_name_en": "DC Resistance(DCR)",
+        "component_code": "C39676076",
+        "attribute_value_name": "330mΩ"
+      }
+    ]
+  },
+  "C39846863": {
+    "componentCode": "C39846863",
+    "componentModelEn": "XRIM404020S220MGCA",
+    "componentSpecificationEn": "SMD,4x4mm",
+    "componentLibraryType": "expand",
+    "stockCount": 2454,
+    "assemblyMode": "smtWeld",
+    "assemblyModeBatch": "smtWeld",
+    "describe": "SMD,4x4mm Molding Power Inductors ROHS",
+    "dataManualUrl": null,
+    "attributes": [
+      {
+        "attribute_name_en": "Current - Saturation(Isat)",
+        "component_code": "C39846863",
+        "attribute_value_name": "2.9A"
+      },
+      {
+        "attribute_name_en": "Inductance",
+        "component_code": "C39846863",
+        "attribute_value_name": "22uH"
+      },
+      {
+        "attribute_name_en": "Type",
+        "component_code": "C39846863",
+        "attribute_value_name": "Molded inductor"
+      },
+      {
+        "attribute_name_en": "Current Rating",
+        "component_code": "C39846863",
+        "attribute_value_name": "1.8A"
+      },
+      {
+        "attribute_name_en": "Tolerance",
+        "component_code": "C39846863",
+        "attribute_value_name": "±20%"
+      },
+      {
+        "attribute_name_en": "Application Grade",
+        "component_code": "C39846863",
+        "attribute_value_name": "Consumer grade"
+      },
+      {
+        "attribute_name_en": "DC Resistance(DCR)",
+        "component_code": "C39846863",
+        "attribute_value_name": "275mΩ"
+      }
+    ]
+  },
+  "C49009291": {
+    "componentCode": "C49009291",
+    "componentModelEn": "ZEMS404030-220M",
+    "componentSpecificationEn": "SMD,4.1x4.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 2144,
+    "assemblyMode": "smtWeld",
+    "assemblyModeBatch": "smtWeld",
+    "describe": "190mΩ 2.6A 22uH 3.5A Molded Inductor ±20% SMD,4.1x4.1mm Power Inductors ROHS",
+    "dataManualUrl": "",
+    "attributes": [
+      {
+        "attribute_name_en": "Inductance",
+        "component_code": "C49009291",
+        "attribute_value_name": "22uH"
+      },
+      {
+        "attribute_name_en": "Current - Saturation(Isat)",
+        "component_code": "C49009291",
+        "attribute_value_name": "3.5A"
+      },
+      {
+        "attribute_name_en": "Type",
+        "component_code": "C49009291",
+        "attribute_value_name": "Molded inductor"
+      },
+      {
+        "attribute_name_en": "Current Rating",
+        "component_code": "C49009291",
+        "attribute_value_name": "2.6A"
+      },
+      {
+        "attribute_name_en": "Tolerance",
+        "component_code": "C49009291",
+        "attribute_value_name": "±20%"
+      },
+      {
+        "attribute_name_en": "Application Grade",
+        "component_code": "C49009291",
+        "attribute_value_name": "Consumer grade"
+      },
+      {
+        "attribute_name_en": "DC Resistance(DCR)",
+        "component_code": "C49009291",
+        "attribute_value_name": "190mΩ"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2859 @@
+{
+  "outline_mm": [
+    210.4,
+    55.375,
+    38.7,
+    21.225
+  ],
+  "thickness_mm": 1.6,
+  "footprints": [
+    {
+      "ref": "C6",
+      "value": "100n",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        219.75,
+        64.25
+      ],
+      "rotation": 90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            219.75,
+            64.73
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            219.75,
+            63.77
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "C9",
+      "value": "100n",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        228.25,
+        65.25
+      ],
+      "rotation": 0.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            227.77,
+            65.25
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            228.73,
+            65.25
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "C3",
+      "value": "100p",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        229.5,
+        73.5
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            229.5,
+            73.02
+          ],
+          "net": "/CANN",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            229.5,
+            73.98
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "R7",
+      "value": "10k",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        232.75,
+        69.25
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            232.75,
+            68.77
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            232.75,
+            69.73
+          ],
+          "net": "/STB",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "R13",
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "xy": [
+        241.5,
+        57.0
+      ],
+      "rotation": 180.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            242.325,
+            57.0
+          ],
+          "net": "Net-(DZ1-A)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            240.675,
+            57.0
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+      ]
+    },
+    {
+      "ref": "Q1",
+      "value": "HL2309",
+      "footprint": "Q_SOT-23",
+      "xy": [
+        243.75,
+        59.5
+      ],
+      "rotation": 0.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            242.81,
+            58.55
+          ],
+          "net": "Net-(DZ1-A)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            242.81,
+            60.45
+          ],
+          "net": "+12V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "3",
+          "xy": [
+            244.69,
+            59.5
+          ],
+          "net": "VIN",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/Q_SOT-23.step"
+      ]
+    },
+    {
+      "ref": "C5",
+      "value": "100n",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        230.0,
+        67.0
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            230.0,
+            66.52
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            230.0,
+            67.48
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "R4",
+      "value": "4.7k",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        216.5,
+        59.0
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            216.5,
+            58.52
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            216.5,
+            59.48
+          ],
+          "net": "/SDA",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "C14",
+      "value": "10n",
+      "footprint": "C_0603_1608Metric_Pad1.05x0.95mm",
+      "xy": [
+        239.0,
+        65.0
+      ],
+      "rotation": 90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            239.0,
+            65.875
+          ],
+          "net": "Net-(U3-BOOT)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            239.0,
+            64.125
+          ],
+          "net": "Net-(D1-K)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+      ]
+    },
+    {
+      "ref": "R2",
+      "value": "10k",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        212.75,
+        58.0
+      ],
+      "rotation": 180.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            213.23,
+            58.0
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            212.27,
+            58.0
+          ],
+          "net": "Net-(U2-SDO{slash}SA0)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "R9",
+      "value": "10k",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        216.75,
+        72.0
+      ],
+      "rotation": 0.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            216.27,
+            72.0
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            217.23,
+            72.0
+          ],
+          "net": "/RST",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "R8",
+      "value": "10k",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        228.25,
+        73.25
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            228.25,
+            72.77
+          ],
+          "net": "/SHDNVIO",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            228.25,
+            73.73
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "C13",
+      "value": "10u",
+      "footprint": "C_0603_1608Metric_Pad1.05x0.95mm",
+      "xy": [
+        242.0,
+        62.5
+      ],
+      "rotation": 0.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            241.125,
+            62.5
+          ],
+          "net": "+12V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            242.875,
+            62.5
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+      ]
+    },
+    {
+      "ref": "R6",
+      "value": "60",
+      "footprint": "R_0402_1005Metric",
+      "xy": [
+        232.25,
+        75.5
+      ],
+      "rotation": 180.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            232.76,
+            75.5
+          ],
+          "net": "Net-(JP1-A)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            231.74,
+            75.5
+          ],
+          "net": "/CANN",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "D1",
+      "value": "SS14F",
+      "footprint": "D_SMAFL",
+      "xy": [
+        235.75,
+        59.5
+      ],
+      "rotation": 180.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            237.9,
+            59.5
+          ],
+          "net": "Net-(D1-K)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            233.6,
+            59.5
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": []
+    },
+    {
+      "ref": "L1",
+      "value": "27u",
+      "footprint": "L_Taiyo-Yuden_MD-4040",
+      "xy": [
+        235.75,
+        64.25
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            235.75,
+            62.85
+          ],
+          "net": "Net-(D1-K)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            235.75,
+            65.65
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": []
+    },
+    {
+      "ref": "R11",
+      "value": "5.1k",
+      "footprint": "R_0603_1608Metric",
+      "xy": [
+        244.25,
+        72.75
+      ],
+      "rotation": 90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            244.25,
+            73.575
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            244.25,
+            71.925
+          ],
+          "net": "Net-(U3-VSENSE)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+      ]
+    },
+    {
+      "ref": "J1",
+      "value": "Conn_01x04",
+      "footprint": "SolderWire-0.5sqmm_1x04_P4.6mm_D0.9mm_OD2.1mm",
+      "xy": [
+        247.0,
+        59.25
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            247.0,
+            59.25
+          ],
+          "net": "VIN",
+          "drill": [
+            1.15,
+            1.15
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            247.0,
+            63.85
+          ],
+          "net": "/CANP",
+          "drill": [
+            1.15,
+            1.15
+          ]
+        },
+        {
+          "pin": "3",
+          "xy": [
+            247.0,
+            68.45
+          ],
+          "net": "/CANN",
+          "drill": [
+            1.15,
+            1.15
+          ]
+        },
+        {
+          "pin": "4",
+          "xy": [
+            247.0,
+            73.05
+          ],
+          "net": "GND",
+          "drill": [
+            1.15,
+            1.15
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x04_P4.6mm_D0.9mm_OD2.1mm.step"
+      ]
+    },
+    {
+      "ref": "C8",
+      "value": "100n",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        227.0,
+        74.75
+      ],
+      "rotation": 0.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            226.52,
+            74.75
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            227.48,
+            74.75
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "C4",
+      "value": "100p",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        231.25,
+        73.25
+      ],
+      "rotation": 180.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            231.73,
+            73.25
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            230.77,
+            73.25
+          ],
+          "net": "/CANP",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "R3",
+      "value": "4.7k",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        217.75,
+        60.75
+      ],
+      "rotation": 180.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            218.23,
+            60.75
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            217.27,
+            60.75
+          ],
+          "net": "/SCL",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "U2",
+      "value": "LSM6DSL",
+      "footprint": "LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",
+      "xy": [
+        214.5,
+        61.0
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            215.25,
+            59.8375
+          ],
+          "net": "Net-(U2-SDO{slash}SA0)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            214.75,
+            59.8375
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "3",
+          "xy": [
+            214.25,
+            59.8375
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "4",
+          "xy": [
+            213.75,
+            59.8375
+          ],
+          "net": "/INT1",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "5",
+          "xy": [
+            213.5875,
+            60.5
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "6",
+          "xy": [
+            213.5875,
+            61.0
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "7",
+          "xy": [
+            213.5875,
+            61.5
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "8",
+          "xy": [
+            213.75,
+            62.1625
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            214.25,
+            62.1625
+          ],
+          "net": "/INT2",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "10",
+          "xy": [
+            214.75,
+            62.1625
+          ],
+          "net": "unconnected-(U2-NC-Pad10)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "11",
+          "xy": [
+            215.25,
+            62.1625
+          ],
+          "net": "unconnected-(U2-NC-Pad11)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "12",
+          "xy": [
+            215.4125,
+            61.5
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "13",
+          "xy": [
+            215.4125,
+            61.0
+          ],
+          "net": "/SCL",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "14",
+          "xy": [
+            215.4125,
+            60.5
+          ],
+          "net": "/SDA",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Package_LGA.3dshapes/LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y.step"
+      ]
+    },
+    {
+      "ref": "C11",
+      "value": "8.2n",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        218.5,
+        65.25
+      ],
+      "rotation": 0.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            218.02,
+            65.25
+          ],
+          "net": "/RCC_H",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            218.98,
+            65.25
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "C2",
+      "value": "100n",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        212.25,
+        61.25
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            212.25,
+            60.77
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            212.25,
+            61.73
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "U1",
+      "value": "STM32F103C8Tx",
+      "footprint": "LQFP-48_7x7mm_P0.5mm",
+      "xy": [
+        223.5,
+        69.0
+      ],
+      "rotation": 0.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            219.3375,
+            66.25
+          ],
+          "net": "unconnected-(U1-VBAT-Pad1)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            219.3375,
+            66.75
+          ],
+          "net": "unconnected-(U1-PC13-Pad2)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "3",
+          "xy": [
+            219.3375,
+            67.25
+          ],
+          "net": "unconnected-(U1-PC14-Pad3)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "4",
+          "xy": [
+            219.3375,
+            67.75
+          ],
+          "net": "unconnected-(U1-PC15-Pad4)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "5",
+          "xy": [
+            219.3375,
+            68.25
+          ],
+          "net": "/RCC_H",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "6",
+          "xy": [
+            219.3375,
+            68.75
+          ],
+          "net": "/RCC_L",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "7",
+          "xy": [
+            219.3375,
+            69.25
+          ],
+          "net": "/RST",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "8",
+          "xy": [
+            219.3375,
+            69.75
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            219.3375,
+            70.25
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "10",
+          "xy": [
+            219.3375,
+            70.75
+          ],
+          "net": "unconnected-(U1-PA0-Pad10)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "11",
+          "xy": [
+            219.3375,
+            71.25
+          ],
+          "net": "unconnected-(U1-PA1-Pad11)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "12",
+          "xy": [
+            219.3375,
+            71.75
+          ],
+          "net": "unconnected-(U1-PA2-Pad12)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "13",
+          "xy": [
+            220.75,
+            73.1625
+          ],
+          "net": "Net-(JP4-B)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "14",
+          "xy": [
+            221.25,
+            73.1625
+          ],
+          "net": "Net-(JP3-B)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "15",
+          "xy": [
+            221.75,
+            73.1625
+          ],
+          "net": "Net-(JP2-B)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "16",
+          "xy": [
+            222.25,
+            73.1625
+          ],
+          "net": "unconnected-(U1-PA6-Pad16)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "17",
+          "xy": [
+            222.75,
+            73.1625
+          ],
+          "net": "unconnected-(U1-PA7-Pad17)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "18",
+          "xy": [
+            223.25,
+            73.1625
+          ],
+          "net": "unconnected-(U1-PB0-Pad18)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "19",
+          "xy": [
+            223.75,
+            73.1625
+          ],
+          "net": "unconnected-(U1-PB1-Pad19)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "20",
+          "xy": [
+            224.25,
+            73.1625
+          ],
+          "net": "unconnected-(U1-PB2-Pad20)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "21",
+          "xy": [
+            224.75,
+            73.1625
+          ],
+          "net": "unconnected-(U1-PB10-Pad21)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "22",
+          "xy": [
+            225.25,
+            73.1625
+          ],
+          "net": "unconnected-(U1-PB11-Pad22)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "23",
+          "xy": [
+            225.75,
+            73.1625
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "24",
+          "xy": [
+            226.25,
+            73.1625
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "25",
+          "xy": [
+            227.6625,
+            71.75
+          ],
+          "net": "unconnected-(U1-PB12-Pad25)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "26",
+          "xy": [
+            227.6625,
+            71.25
+          ],
+          "net": "unconnected-(U1-PB13-Pad26)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "27",
+          "xy": [
+            227.6625,
+            70.75
+          ],
+          "net": "unconnected-(U1-PB14-Pad27)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "28",
+          "xy": [
+            227.6625,
+            70.25
+          ],
+          "net": "unconnected-(U1-PB15-Pad28)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "29",
+          "xy": [
+            227.6625,
+            69.75
+          ],
+          "net": "unconnected-(U1-PA8-Pad29)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "30",
+          "xy": [
+            227.6625,
+            69.25
+          ],
+          "net": "/SHDNVIO",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "31",
+          "xy": [
+            227.6625,
+            68.75
+          ],
+          "net": "/STB",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "32",
+          "xy": [
+            227.6625,
+            68.25
+          ],
+          "net": "/RXD",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "33",
+          "xy": [
+            227.6625,
+            67.75
+          ],
+          "net": "/TXD",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "34",
+          "xy": [
+            227.6625,
+            67.25
+          ],
+          "net": "/SWDIO",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "35",
+          "xy": [
+            227.6625,
+            66.75
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "36",
+          "xy": [
+            227.6625,
+            66.25
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "37",
+          "xy": [
+            226.25,
+            64.8375
+          ],
+          "net": "/SWCLK",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "38",
+          "xy": [
+            225.75,
+            64.8375
+          ],
+          "net": "unconnected-(U1-PA15-Pad38)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "39",
+          "xy": [
+            225.25,
+            64.8375
+          ],
+          "net": "/SWO",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "40",
+          "xy": [
+            224.75,
+            64.8375
+          ],
+          "net": "/INT1",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "41",
+          "xy": [
+            224.25,
+            64.8375
+          ],
+          "net": "/INT2",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "42",
+          "xy": [
+            223.75,
+            64.8375
+          ],
+          "net": "/SCL",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "43",
+          "xy": [
+            223.25,
+            64.8375
+          ],
+          "net": "/SDA",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "44",
+          "xy": [
+            222.75,
+            64.8375
+          ],
+          "net": "Net-(U1-BOOT0)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "45",
+          "xy": [
+            222.25,
+            64.8375
+          ],
+          "net": "unconnected-(U1-PB8-Pad45)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "46",
+          "xy": [
+            221.75,
+            64.8375
+          ],
+          "net": "unconnected-(U1-PB9-Pad46)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "47",
+          "xy": [
+            221.25,
+            64.8375
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "48",
+          "xy": [
+            220.75,
+            64.8375
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step"
+      ]
+    },
+    {
+      "ref": "C12",
+      "value": "100n",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        219.25,
+        73.25
+      ],
+      "rotation": 90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            219.25,
+            73.73
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            219.25,
+            72.77
+          ],
+          "net": "/RST",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "R10",
+      "value": "10k",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        216.0,
+        64.75
+      ],
+      "rotation": 0.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            215.52,
+            64.75
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            216.48,
+            64.75
+          ],
+          "net": "Net-(U1-BOOT0)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "J2",
+      "value": "Conn_ARM_JTAG_SWD_10",
+      "footprint": "SHF10501FDTH",
+      "xy": [
+        228.5,
+        58.25
+      ],
+      "rotation": 180.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            228.5,
+            58.25
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            228.5,
+            59.52
+          ],
+          "net": "/SWDIO",
+          "drill": [
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "pin": "3",
+          "xy": [
+            227.23,
+            58.25
+          ],
+          "net": "GND",
+          "drill": [
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "pin": "4",
+          "xy": [
+            227.23,
+            59.52
+          ],
+          "net": "/SWCLK",
+          "drill": [
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "pin": "5",
+          "xy": [
+            225.96,
+            58.25
+          ],
+          "net": "GND",
+          "drill": [
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "pin": "6",
+          "xy": [
+            225.96,
+            59.52
+          ],
+          "net": "/SWO",
+          "drill": [
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "pin": "7",
+          "xy": [
+            224.69,
+            58.25
+          ],
+          "net": "unconnected-(J2-KEY-Pad7)",
+          "drill": [
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "pin": "8",
+          "xy": [
+            224.69,
+            59.52
+          ],
+          "net": "unconnected-(J2-NC{slash}TDI-Pad8)",
+          "drill": [
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            223.42,
+            58.25
+          ],
+          "net": "GND",
+          "drill": [
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "pin": "10",
+          "xy": [
+            223.42,
+            59.52
+          ],
+          "net": "/RST",
+          "drill": [
+            0.74,
+            0.74
+          ]
+        }
+      ],
+      "models": [
+        "D:\\________PROJECTS____________\\samacsys_parts\\SamacSys_Parts.3dshapes\\SHF-105-01-F-D-TH.stp"
+      ]
+    },
+    {
+      "ref": "C1",
+      "value": "100n",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        213.25,
+        63.75
+      ],
+      "rotation": 90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            213.25,
+            64.23
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            213.25,
+            63.27
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "R12",
+      "value": "3k",
+      "footprint": "R_0603_1608Metric",
+      "xy": [
+        242.5,
+        72.75
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            242.5,
+            71.925
+          ],
+          "net": "Net-(U3-VSENSE)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            242.5,
+            73.575
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+      ]
+    },
+    {
+      "ref": "IC1",
+      "value": "TCAN3413DRBR",
+      "footprint": "SON65P300X300X100-9N-D",
+      "xy": [
+        230.25,
+        70.25
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            231.225,
+            68.8
+          ],
+          "net": "/TXD",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            230.575,
+            68.8
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "3",
+          "xy": [
+            229.925,
+            68.8
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "4",
+          "xy": [
+            229.275,
+            68.8
+          ],
+          "net": "/RXD",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "5",
+          "xy": [
+            229.275,
+            71.7
+          ],
+          "net": "/SHDNVIO",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "6",
+          "xy": [
+            229.925,
+            71.7
+          ],
+          "net": "/CANN",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "7",
+          "xy": [
+            230.575,
+            71.7
+          ],
+          "net": "/CANP",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "8",
+          "xy": [
+            231.225,
+            71.7
+          ],
+          "net": "/STB",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            230.25,
+            70.25
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "D:\\________PROJECTS____________\\samacsys_parts\\SamacSys_Parts.3dshapes\\TCAN3413DRBR.stp"
+      ]
+    },
+    {
+      "ref": "C7",
+      "value": "100n",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        216.25,
+        70.25
+      ],
+      "rotation": 180.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            216.73,
+            70.25
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            215.77,
+            70.25
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "SW1",
+      "value": "SW_SPST",
+      "footprint": "SW_SPST_TS-1088-xR025",
+      "xy": [
+        214.5,
+        74.25
+      ],
+      "rotation": 0.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            212.275,
+            74.25
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            216.725,
+            74.25
+          ],
+          "net": "/RST",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_TS-1088-xR025.step"
+      ]
+    },
+    {
+      "ref": "DZ1",
+      "value": "BZT52C10S",
+      "footprint": "D_SOD-323",
+      "xy": [
+        240.5,
+        59.5
+      ],
+      "rotation": 90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            240.5,
+            60.55
+          ],
+          "net": "+12V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            240.5,
+            58.45
+          ],
+          "net": "Net-(DZ1-A)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
+      ]
+    },
+    {
+      "ref": "C10",
+      "value": "8.2n",
+      "footprint": "C_0402_1005Metric",
+      "xy": [
+        213.0,
+        68.25
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            213.0,
+            67.77
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            213.0,
+            68.73
+          ],
+          "net": "/RCC_L",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "C16",
+      "value": "6TPE220MAP",
+      "footprint": "2R5TAE330MF",
+      "xy": [
+        237.25,
+        71.0
+      ],
+      "rotation": -90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            237.25,
+            67.95
+          ],
+          "net": "3.3V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            237.25,
+            74.05
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "D:\\________PROJECTS____________\\samacsys_parts\\SamacSys_Parts.3dshapes\\6TPE220MAP.stp"
+      ]
+    },
+    {
+      "ref": "U3",
+      "value": "TPS5430DDA",
+      "footprint": "TI_SO-PowerPAD-8_ThermalVias",
+      "xy": [
+        242.5,
+        67.5
+      ],
+      "rotation": 90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            240.595,
+            70.2
+          ],
+          "net": "Net-(U3-BOOT)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            241.865,
+            70.2
+          ],
+          "net": "unconnected-(U3-NC-Pad2)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "3",
+          "xy": [
+            243.135,
+            70.2
+          ],
+          "net": "unconnected-(U3-NC-Pad3)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "4",
+          "xy": [
+            244.405,
+            70.2
+          ],
+          "net": "Net-(U3-VSENSE)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "5",
+          "xy": [
+            244.405,
+            64.8
+          ],
+          "net": "unconnected-(U3-EN-Pad5)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "6",
+          "xy": [
+            243.135,
+            64.8
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "7",
+          "xy": [
+            241.865,
+            64.8
+          ],
+          "net": "+12V",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "8",
+          "xy": [
+            240.595,
+            64.8
+          ],
+          "net": "Net-(D1-K)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            240.7,
+            68.1
+          ],
+          "net": "GND",
+          "drill": [
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            241.9,
+            68.1
+          ],
+          "net": "GND",
+          "drill": [
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            243.2,
+            68.1
+          ],
+          "net": "GND",
+          "drill": [
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            244.3,
+            68.1
+          ],
+          "net": "GND",
+          "drill": [
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            242.5,
+            67.5
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            242.5,
+            67.5
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            242.5,
+            67.5
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            240.7,
+            66.9
+          ],
+          "net": "GND",
+          "drill": [
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            241.9,
+            66.9
+          ],
+          "net": "GND",
+          "drill": [
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            243.2,
+            66.9
+          ],
+          "net": "GND",
+          "drill": [
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "pin": "9",
+          "xy": [
+            244.3,
+            66.9
+          ],
+          "net": "GND",
+          "drill": [
+            0.3,
+            0.3
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSOP-8-1EP_3.9x4.9mm_Pitch1.27mm.step"
+      ]
+    },
+    {
+      "ref": "R5",
+      "value": "60",
+      "footprint": "R_0402_1005Metric",
+      "xy": [
+        233.0,
+        73.25
+      ],
+      "rotation": 90.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            233.0,
+            73.76
+          ],
+          "net": "/CANP",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            233.0,
+            72.74
+          ],
+          "net": "Net-(JP1-B)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+      ]
+    },
+    {
+      "ref": "X1",
+      "value": "SMD3225-4",
+      "footprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+      "xy": [
+        215.75,
+        67.5
+      ],
+      "rotation": 180.0,
+      "side": "F.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            216.85,
+            66.65
+          ],
+          "net": "/RCC_H",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            214.65,
+            66.65
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "3",
+          "xy": [
+            214.65,
+            68.35
+          ],
+          "net": "/RCC_L",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "4",
+          "xy": [
+            216.85,
+            68.35
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": [
+        "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
+      ]
+    },
+    {
+      "ref": "JP3",
+      "value": "SolderJumper_2_Open",
+      "footprint": "SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm",
+      "xy": [
+        222.0,
+        72.5
+      ],
+      "rotation": -90.0,
+      "side": "B.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            222.0,
+            71.85
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            222.0,
+            73.15
+          ],
+          "net": "Net-(JP3-B)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": []
+    },
+    {
+      "ref": "JP2",
+      "value": "SolderJumper_2_Open",
+      "footprint": "SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm",
+      "xy": [
+        224.5,
+        72.5
+      ],
+      "rotation": -90.0,
+      "side": "B.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            224.5,
+            71.85
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            224.5,
+            73.15
+          ],
+          "net": "Net-(JP2-B)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": []
+    },
+    {
+      "ref": "JP1",
+      "value": "SolderJumper_2_Open",
+      "footprint": "SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm",
+      "xy": [
+        231.0,
+        73.5
+      ],
+      "rotation": 0.0,
+      "side": "B.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            230.35,
+            73.5
+          ],
+          "net": "Net-(JP1-A)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            231.65,
+            73.5
+          ],
+          "net": "Net-(JP1-B)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": []
+    },
+    {
+      "ref": "JP4",
+      "value": "SolderJumper_2_Open",
+      "footprint": "SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm",
+      "xy": [
+        219.5,
+        72.5
+      ],
+      "rotation": -90.0,
+      "side": "B.Cu",
+      "pads": [
+        {
+          "pin": "1",
+          "xy": [
+            219.5,
+            71.85
+          ],
+          "net": "GND",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "xy": [
+            219.5,
+            73.15
+          ],
+          "net": "Net-(JP4-B)",
+          "drill": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "models": []
+    }
+  ]
+}

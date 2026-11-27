@@ -1,0 +1,71 @@
+{
+  "components": 26,
+  "interferences": [
+    {
+      "components": [
+        "AD-Daughter-base-v3-1",
+        "AD-M3-insert-PROVISIONAL-3"
+      ],
+      "volume_mm3": 11.058406140636192,
+      "expected_insert_or_thread_fit": true
+    },
+    {
+      "components": [
+        "AD-Daughter-base-v3-1",
+        "AD-M3-insert-PROVISIONAL-4"
+      ],
+      "volume_mm3": 11.058406140636192,
+      "expected_insert_or_thread_fit": true
+    },
+    {
+      "components": [
+        "AD-Daughter-base-v3-1",
+        "AD-M3-insert-PROVISIONAL-2"
+      ],
+      "volume_mm3": 11.058406140636059,
+      "expected_insert_or_thread_fit": true
+    },
+    {
+      "components": [
+        "AD-Daughter-base-v3-1",
+        "AD-M3-insert-PROVISIONAL-1"
+      ],
+      "volume_mm3": 11.058406140636059,
+      "expected_insert_or_thread_fit": true
+    },
+    {
+      "components": [
+        "AD-M3-insert-PROVISIONAL-1",
+        "AD-M3x25-bolt-1"
+      ],
+      "volume_mm3": 8.423395302437633,
+      "expected_insert_or_thread_fit": true
+    },
+    {
+      "components": [
+        "AD-M3-insert-PROVISIONAL-2",
+        "AD-M3x25-bolt-2"
+      ],
+      "volume_mm3": 8.423395302437633,
+      "expected_insert_or_thread_fit": true
+    },
+    {
+      "components": [
+        "AD-M3-insert-PROVISIONAL-3",
+        "AD-M3x25-bolt-3"
+      ],
+      "volume_mm3": 8.423395302437633,
+      "expected_insert_or_thread_fit": true
+    },
+    {
+      "components": [
+        "AD-M3-insert-PROVISIONAL-4",
+        "AD-M3x25-bolt-4"
+      ],
+      "volume_mm3": 8.423395302437633,
+      "expected_insert_or_thread_fit": true
+    }
+  ],
+  "unexpected": [],
+  "note": "Insert press fits and M3 screw/insert thread-envelope overlaps are intentional. No other intersections."
+}

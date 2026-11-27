@@ -5822,7 +5822,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Sensor_Motion:LSM6DSL"
+		(symbol "Slave_Devices:LSM6DSVQTR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5839,7 +5839,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "LSM6DSL"
+			(property "Value" "LSM6DSVQTR"
 				(at -11.43 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5862,7 +5862,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/lsm6dsl.pdf"
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/lsm6dsv.pdf"
 				(at 2.54 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5873,7 +5873,7 @@
 					)
 				)
 			)
-			(property "Description" "I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, 1.71V to 3.6V VCC"
+			(property "Description" "LSM6DSV 6-axis IMU, I2C/SPI/I3C, 1.71V to 3.6V; auxiliary interface unused in this design"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5906,7 +5906,7 @@
 					)
 				)
 			)
-			(symbol "LSM6DSL_0_1"
+			(symbol "LSM6DSVQTR_0_1"
 				(rectangle
 					(start -12.7 12.7)
 					(end 12.7 -12.7)
@@ -5919,7 +5919,7 @@
 					)
 				)
 			)
-			(symbol "LSM6DSL_1_1"
+			(symbol "LSM6DSVQTR_1_1"
 				(pin bidirectional line
 					(at -15.24 7.62 0)
 					(length 2.54)
@@ -6083,11 +6083,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 12.7 -5.08 180)
-					(length 3.81)
-					(hide yes)
-					(name "NC"
+				(pin input line
+					(at 15.24 -5.08 180)
+					(length 2.54)
+					(name "OCS_Aux"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6102,11 +6101,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 12.7 -2.54 180)
-					(length 3.81)
-					(hide yes)
-					(name "NC"
+				(pin output line
+					(at 15.24 -2.54 180)
+					(length 2.54)
+					(name "SDO_Aux"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7070,12 +7068,6 @@
 		(uuid "0b10792a-626e-4e7f-8af8-af00eb6679ba")
 	)
 	(junction
-		(at 157.48 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0efe814e-0ed8-4683-9a6d-751a219856cb")
-	)
-	(junction
 		(at 172.72 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7370,16 +7362,8 @@
 		(uuid "568acdd0-f5b4-412e-89a2-a14302aa60b0")
 	)
 	(no_connect
-		(at 245.11 105.41)
-		(uuid "569b8b68-3656-4294-9a95-7ae3640cec74")
-	)
-	(no_connect
 		(at 278.13 57.15)
 		(uuid "5f21180b-3401-4eb8-ad15-fe604e80c104")
-	)
-	(no_connect
-		(at 245.11 85.09)
-		(uuid "6a33a9ea-3149-46d4-b21e-2ceb952548f0")
 	)
 	(no_connect
 		(at 109.22 34.29)
@@ -7614,6 +7598,16 @@
 			(type default)
 		)
 		(uuid "160e3b53-c141-4213-be6c-c0ea433a48e3")
+	)
+	(wire
+		(pts
+			(xy 148.59 124.46) (xy 157.48 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a33cf2f-20f0-4418-a4da-0b94e2e19e8b")
 	)
 	(wire
 		(pts
@@ -8237,6 +8231,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 105.41) (xy 245.11 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71a3282a-3927-4406-8682-7024fa79ae3d")
+	)
+	(wire
+		(pts
 			(xy 172.72 72.39) (xy 172.72 78.74)
 		)
 		(stroke
@@ -8437,16 +8441,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 132.08) (xy 172.72 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92c15ffa-5f5e-4d90-bc58-b99cdbcf7366")
-	)
-	(wire
-		(pts
 			(xy 16.51 33.02) (xy 16.51 30.48)
 		)
 		(stroke
@@ -8617,6 +8611,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 121.92) (xy 157.48 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae7c9123-7e5a-473a-9aed-c775297060f4")
+	)
+	(wire
+		(pts
 			(xy 113.03 31.75) (xy 109.22 31.75)
 		)
 		(stroke
@@ -8654,16 +8658,6 @@
 			(type default)
 		)
 		(uuid "b6e4caa8-36eb-4fd3-af44-fca1fc020598")
-	)
-	(wire
-		(pts
-			(xy 157.48 124.46) (xy 157.48 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc3222a9-1241-4317-b358-887cda462515")
 	)
 	(wire
 		(pts
@@ -8724,16 +8718,6 @@
 			(type default)
 		)
 		(uuid "c04f10cf-6b65-4ce4-aaa1-26fb327fb998")
-	)
-	(wire
-		(pts
-			(xy 157.48 121.92) (xy 157.48 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0e98fc5-c1a0-49f8-af99-e625421364a8")
 	)
 	(wire
 		(pts
@@ -8984,6 +8968,16 @@
 			(type default)
 		)
 		(uuid "e9a9f45c-0813-4704-bf13-e489e6821054")
+	)
+	(wire
+		(pts
+			(xy 240.03 85.09) (xy 245.11 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecc4e051-a10b-4232-ad42-624b1ecfcf62")
 	)
 	(wire
 		(pts
@@ -9265,6 +9259,16 @@
 		)
 		(uuid "4842f2e9-3764-4ec2-bd8d-0ea11f6a80d1")
 	)
+	(label "INDEX"
+		(at 148.59 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "51e1f166-0d38-4f9d-9636-57772c6a1e4b")
+	)
 	(label "AOUT1"
 		(at 93.98 137.16 0)
 		(effects
@@ -9384,6 +9388,26 @@
 			(justify right bottom)
 		)
 		(uuid "89338063-84b3-4106-847a-3e20ae6327fd")
+	)
+	(label "INDEX"
+		(at 240.03 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8d1bb914-3676-4827-9a9b-ef0935ab33f5")
+	)
+	(label "DIAG"
+		(at 148.59 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "93a5c523-adbe-4ca3-aef8-de649ad63c52")
 	)
 	(label "BOUT2"
 		(at 193.04 116.84 0)
@@ -9544,6 +9568,16 @@
 			(justify left bottom)
 		)
 		(uuid "c45cf0c8-3ba7-4830-8eb0-ca77bf0b9989")
+	)
+	(label "DIAG"
+		(at 241.3 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c9d9d812-5c05-4b67-bdda-987bf4d28d2f")
 	)
 	(label "USB-"
 		(at 283.21 80.01 0)
@@ -9952,7 +9986,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "TMK105BJ105MV-F"
+		(property "Manufacturer_Part_Number" "CL05A105KA5NQNC"
 			(at 262.89 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9963,7 +9997,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 262.89 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -10214,6 +10248,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "TS-1088-AR02016"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(property "Current - Rectified" ""
 			(at 223.52 57.15 90)
 			(hide yes)
@@ -10236,7 +10281,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "XUNPU"
 			(at 223.52 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -10699,6 +10744,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "B5819WS"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(property "LCSC" "C64886"
 			(at 45.72 97.79 0)
 			(hide yes)
@@ -10787,7 +10843,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "MDD（Microdiode Electronics）"
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
 			(at 45.72 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10971,7 +11027,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "TMK105BJ105MV-F"
+		(property "Manufacturer_Part_Number" "CL05A105KA5NQNC"
 			(at 180.34 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -11004,7 +11060,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
 			(at 180.34 49.53 90)
 			(hide yes)
 			(show_name no)
@@ -11070,7 +11126,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 179.07 48.514 0)
 			(hide yes)
 			(show_name no)
@@ -11264,7 +11320,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
+		(property "Manufacturer_Part_Number" "0402WGF1003TCE"
 			(at 52.07 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11297,7 +11353,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "UNI-ROYAL(Uniroyal Elec)"
 			(at 52.07 26.67 90)
 			(hide yes)
 			(show_name no)
@@ -11363,7 +11419,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C25741"
 			(at 52.07 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11657,7 +11713,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 52.07 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11679,7 +11735,7 @@
 				)
 			)
 		)
-		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+		(property "Description" ""
 			(at 52.07 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12062,7 +12118,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "TMK105BJ105MV-F"
+		(property "Manufacturer_Part_Number" "CL05B104KO5NNNC"
 			(at 82.55 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -12095,7 +12151,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
 			(at 82.55 158.75 90)
 			(hide yes)
 			(show_name no)
@@ -12161,7 +12217,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C1525"
 			(at 81.534 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12367,7 +12423,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
+		(property "Manufacturer_Part_Number" "0402WGF1003TCE"
 			(at 180.34 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12400,7 +12456,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "UNI-ROYAL(Uniroyal Elec)"
 			(at 180.34 26.67 90)
 			(hide yes)
 			(show_name no)
@@ -12466,7 +12522,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C25741"
 			(at 180.34 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12516,7 +12572,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "60"
+		(property "Value" "68"
 			(at 196.342 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12583,7 +12639,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "0603WAF680JT5E"
 			(at 198.12 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12594,7 +12650,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25196"
+		(property "LCSC" "C27592"
 			(at 198.12 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12710,7 +12766,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " CL05A106MP5NUNC"
+		(property "Manufacturer_Part_Number" "CL05A225MQ5NSNC"
 			(at 193.04 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -12831,7 +12887,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
 			(at 193.04 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -12897,7 +12953,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23630"
+		(property "LCSC" "C12530"
 			(at 193.04 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -13012,7 +13068,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "0402WGF4701TCE"
 			(at 53.34 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13023,7 +13079,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 53.34 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13140,7 +13196,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "0402CG101J500NT"
 			(at 198.12 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -13151,7 +13207,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" "C1546"
 			(at 198.12 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -13361,7 +13417,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22nF"
+		(property "Value" "100nF"
 			(at 180.34 76.1935 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13427,7 +13483,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " CL05A106MP5NUNC"
+		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
 			(at 177.8 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -13548,7 +13604,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 177.8 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -13614,7 +13670,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23630"
+		(property "LCSC" "C14663"
 			(at 177.8 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -13728,7 +13784,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
+		(property "Manufacturer_Part_Number" "0603WAF5101T5E"
 			(at 45.72 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -13761,7 +13817,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "UNI-ROYAL(Uniroyal Elec)"
 			(at 45.72 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -13944,7 +14000,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "TMK105BJ105MV-F"
+		(property "Manufacturer_Part_Number" "CL05A105KA5NQNC"
 			(at 16.51 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -13977,7 +14033,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
 			(at 16.51 35.56 90)
 			(hide yes)
 			(show_name no)
@@ -14043,7 +14099,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 15.24 36.576 0)
 			(hide yes)
 			(show_name no)
@@ -14238,7 +14294,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MCASU105SB5104MFNA01"
+		(property "Manufacturer_Part_Number" "0402CG220J500NT"
 			(at 232.41 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -14249,7 +14305,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1653"
+		(property "LCSC" "C1555"
 			(at 232.41 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -14520,7 +14576,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
+		(property "Manufacturer_Part_Number" "0603WAF1501T5E"
 			(at 53.34 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -14553,7 +14609,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "UNI-ROYAL(Uniroyal Elec)"
 			(at 53.34 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -14619,7 +14675,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23186"
+		(property "LCSC" "C22843"
 			(at 46.99 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -14734,7 +14790,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
+		(property "Manufacturer_Part_Number" "0402WGF1002TCE"
 			(at 231.14 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14767,7 +14823,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "UNI-ROYAL(Uniroyal Elec)"
 			(at 231.14 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -14833,7 +14889,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C25744"
 			(at 231.14 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15328,6 +15384,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "TMC2209-LA-T"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(property "KiLib_Generator" "package/no_lead"
 			(at 172.72 106.68 0)
 			(hide yes)
@@ -15534,7 +15601,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
+		(property "Manufacturer_Part_Number" "0603WAF5101T5E"
 			(at 45.72 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -15567,7 +15634,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "UNI-ROYAL(Uniroyal Elec)"
 			(at 45.72 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -15905,7 +15972,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL05A106MP5NUNC"
+		(property "Manufacturer_Part_Number" "CL05A106MQ5NUNC"
 			(at 262.89 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -15916,7 +15983,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C96446"
+		(property "LCSC" "C15525"
 			(at 262.89 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -16087,7 +16154,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "AC0402FR-7D100KL"
+		(property "Manufacturer_Part_Number" "0402WGF1002TCE"
 			(at 237.49 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -16098,7 +16165,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 237.49 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -16295,7 +16362,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "0402WGF4701TCE"
 			(at 62.23 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -16306,7 +16373,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 62.23 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -16909,7 +16976,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "60"
+		(property "Value" "51"
 			(at 196.342 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16976,7 +17043,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "0603WAF510JT5E"
 			(at 198.12 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16987,7 +17054,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25196"
+		(property "LCSC" "C23197"
 			(at 198.12 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -17340,7 +17407,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " CL05A106MP5NUNC"
+		(property "Manufacturer_Part_Number" "CL10B223KB8NNNC"
 			(at 193.04 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -17461,7 +17528,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
 			(at 193.04 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -17527,7 +17594,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23630"
+		(property "LCSC" "C21122"
 			(at 193.04 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -17780,6 +17847,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "X50328MSB2GI"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(property "LCSC" "C115962"
 			(at 234.95 67.31 0)
 			(hide yes)
@@ -17868,7 +17946,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yangxing Tech"
+		(property "Manufacturer" "YXC Crystal Oscillators"
 			(at 234.95 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -18082,7 +18160,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MCASU105SB5104MFNA01"
+		(property "Manufacturer_Part_Number" "CL05B104KO5NNNC"
 			(at 262.89 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -18093,7 +18171,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C1525"
 			(at 262.89 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -18989,7 +19067,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
+		(property "Manufacturer_Part_Number" "CRM2010-FX-R100ELF"
 			(at 199.39 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -19022,7 +19100,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "BOURNS"
 			(at 199.39 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -19088,7 +19166,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C840607"
 			(at 199.39 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -19621,7 +19699,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "TMK105BJ105MV-F"
+		(property "Manufacturer_Part_Number" "CL05A105KA5NQNC"
 			(at 134.62 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -19654,7 +19732,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
 			(at 134.62 26.67 90)
 			(hide yes)
 			(show_name no)
@@ -19720,7 +19798,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 135.636 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -19902,6 +19980,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22445415"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(property "Height" "1"
 			(at 176.53 425.4 0)
 			(hide yes)
@@ -20063,6 +20152,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "STM32F103C8T6"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -20582,7 +20682,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "USB4105-GF-A-060"
+		(property "Manufacturer_Part_Number" "TYPE-C-31-M-12"
 			(at 26.67 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20702,7 +20802,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "Korean Hroparts Elec"
 			(at 26.67 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -20984,6 +21084,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C79815"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(property "Height" "1.75"
 			(at 48.26 425.4 0)
 			(hide yes)
@@ -21020,7 +21131,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Name" "ams OSRAM"
+		(property "Manufacturer_Name" "AMS"
 			(at 48.26 725.4 0)
 			(hide yes)
 			(show_name no)
@@ -21166,7 +21277,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "0402WGF1002TCE"
 			(at 149.86 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -21177,7 +21288,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25744"
 			(at 149.86 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -21474,7 +21585,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MCASU105SB5104MFNA01"
+		(property "Manufacturer_Part_Number" "0402CG220J500NT"
 			(at 232.41 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -21485,7 +21596,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1653"
+		(property "LCSC" "C1555"
 			(at 232.41 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -21600,7 +21711,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
+		(property "Manufacturer_Part_Number" "CRM2010-FX-R100ELF"
 			(at 191.77 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -21633,7 +21744,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "BOURNS"
 			(at 191.77 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -21699,7 +21810,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C840607"
 			(at 191.77 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -21804,7 +21915,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Sensor_Motion:LSM6DSL")
+		(lib_id "Slave_Devices:LSM6DSVQTR")
 		(at 90.17 176.53 0)
 		(unit 1)
 		(body_style 1)
@@ -21826,7 +21937,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LSM6DSL"
+		(property "Value" "LSM6DSVQTR"
 			(at 92.3133 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21849,7 +21960,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/lsm6dsl.pdf"
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/lsm6dsv.pdf"
 			(at 92.71 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -21860,7 +21971,7 @@
 				)
 			)
 		)
-		(property "Description" "I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, 1.71V to 3.6V VCC"
+		(property "Description" "LSM6DSV 6-axis IMU, I2C/SPI/I3C, 1.71V to 3.6V; auxiliary interface unused in this design"
 			(at 90.17 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -21868,6 +21979,28 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17496470"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "LSM6DSVQTR"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -22022,7 +22155,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL05A106MP5NUNC"
+		(property "Manufacturer_Part_Number" "CL05A106MQ5NUNC"
 			(at 262.89 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -22033,7 +22166,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C96446"
+		(property "LCSC" "C15525"
 			(at 262.89 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -22229,7 +22362,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "TMK105BJ105MV-F"
+		(property "Manufacturer_Part_Number" "CL05B104KO5NNNC"
 			(at 82.55 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -22262,7 +22395,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
 			(at 82.55 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -22328,7 +22461,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C1525"
 			(at 81.534 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -22534,7 +22667,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "0402CG101J500NT"
 			(at 198.12 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -22545,7 +22678,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" "C1546"
 			(at 198.12 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -22973,7 +23106,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MCASU105SB5104MFNA01"
+		(property "Manufacturer_Part_Number" "CL05B104KO5NNNC"
 			(at 231.14 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -22984,7 +23117,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C1525"
 			(at 231.14 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -23238,4 +23371,6 @@
 		)
 	)
 	(embedded_fonts no)
+	(no_connect (at 105.41 181.61) (uuid "2bf12e72-5f47-4010-860f-91097e7c6376"))
+	(no_connect (at 105.41 179.07) (uuid "a5e648a1-6464-4558-957d-de983d67aef6"))
 )

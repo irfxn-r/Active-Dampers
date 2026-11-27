@@ -1,0 +1,38 @@
+{
+  "components": 23,
+  "interferences": [
+    {
+      "components": [
+        "AD-Master-Small-base-1",
+        "AD-Master-Small-Insert-3"
+      ],
+      "volume_mm3": 11.058406140636198,
+      "expected_insert_thread_or_existing_PCB": true
+    },
+    {
+      "components": [
+        "AD-Master-Small-base-1",
+        "AD-Master-Small-Insert-4"
+      ],
+      "volume_mm3": 11.058406140636198,
+      "expected_insert_thread_or_existing_PCB": true
+    },
+    {
+      "components": [
+        "AD-Master-Small-base-1",
+        "AD-Master-Small-Insert-1"
+      ],
+      "volume_mm3": 11.058406140636059,
+      "expected_insert_thread_or_existing_PCB": true
+    },
+    {
+      "components": [
+        "AD-Master-Small-base-1",
+        "AD-Master-Small-Insert-2"
+      ],
+      "volume_mm3": 11.058406140636059,
+      "expected_insert_thread_or_existing_PCB": true
+    }
+  ],
+  "unexpected": []
+}

@@ -1,0 +1,42 @@
+{
+  "componentCode": "C182169",
+  "componentModelEn": "SLH1207S220MTT",
+  "componentSpecificationEn": "SMD",
+  "stockCount": 288,
+  "describe": "22uH 3.6A 43.2mΩ Magnetic Shielded Inductor ±20% SMD Power Inductors ROHS",
+  "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Sunltech-Tech-SLH1207S220MTT_C182169.pdf",
+  "assemblyMode": "smtWeld",
+  "assemblyModeBatch": "smtWeld",
+  "attributes": [
+    {
+      "attribute_name_en": "Inductance",
+      "component_code": "C182169",
+      "attribute_value_name": "22uH"
+    },
+    {
+      "attribute_name_en": "Type",
+      "component_code": "C182169",
+      "attribute_value_name": "Magnetic Shielded Inductor"
+    },
+    {
+      "attribute_name_en": "Tolerance",
+      "component_code": "C182169",
+      "attribute_value_name": "±20%"
+    },
+    {
+      "attribute_name_en": "Current Rating",
+      "component_code": "C182169",
+      "attribute_value_name": "3.6A"
+    },
+    {
+      "attribute_name_en": "Application Grade",
+      "component_code": "C182169",
+      "attribute_value_name": "Consumer grade"
+    },
+    {
+      "attribute_name_en": "DC Resistance(DCR)",
+      "component_code": "C182169",
+      "attribute_value_name": "43.2mΩ"
+    }
+  ]
+}

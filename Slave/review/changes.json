@@ -1,0 +1,920 @@
+[
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C27",
+    "old_value": "1uF",
+    "value": "1uF",
+    "old_lcsc": "C15849",
+    "lcsc": "C52923",
+    "mpn": "CL05A105KA5NQNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "SW1",
+    "old_value": "SW_SPST",
+    "value": "SW_SPST",
+    "old_lcsc": "C720477",
+    "lcsc": "C720477",
+    "mpn": "TS-1088-AR02016"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "D5",
+    "old_value": "B5819WS",
+    "value": "B5819WS",
+    "old_lcsc": "C64886",
+    "lcsc": "C64886",
+    "mpn": "B5819WS"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C25",
+    "old_value": "1uF",
+    "value": "1uF",
+    "old_lcsc": "C15849",
+    "lcsc": "C52923",
+    "mpn": "CL05A105KA5NQNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R12",
+    "old_value": "100k",
+    "value": "100k",
+    "old_lcsc": "C21190",
+    "lcsc": "C25741",
+    "mpn": "0402WGF1003TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C40",
+    "old_value": "100nF",
+    "value": "100nF",
+    "old_lcsc": "C15849",
+    "lcsc": "C1525",
+    "mpn": "CL05B104KO5NNNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R10",
+    "old_value": "100k",
+    "value": "100k",
+    "old_lcsc": "C21190",
+    "lcsc": "C25741",
+    "mpn": "0402WGF1003TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R55",
+    "old_value": "60",
+    "value": "60.4",
+    "old_lcsc": "C25196",
+    "lcsc": "C23090",
+    "mpn": "0603WAF604JT5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C31",
+    "old_value": "2.2uF",
+    "value": "2.2uF",
+    "old_lcsc": "C23630",
+    "lcsc": "C12530",
+    "mpn": "CL05A225MQ5NSNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R56",
+    "old_value": "4.7k",
+    "value": "4.7k",
+    "old_lcsc": "C23162",
+    "lcsc": "C25900",
+    "mpn": "0402WGF4701TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C59",
+    "old_value": "100pF",
+    "value": "100pF",
+    "old_lcsc": "C14858",
+    "lcsc": "C1546",
+    "mpn": "0402CG101J500NT"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C30",
+    "old_value": "100nF",
+    "value": "100nF",
+    "old_lcsc": "C23630",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R6",
+    "old_value": "5k1",
+    "value": "5k1",
+    "old_lcsc": "C23186",
+    "lcsc": "C23186",
+    "mpn": "0603WAF5101T5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C20",
+    "old_value": "1uF",
+    "value": "1uF",
+    "old_lcsc": "C15849",
+    "lcsc": "C52923",
+    "mpn": "CL05A105KA5NQNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C29",
+    "old_value": "22pF",
+    "value": "22pF",
+    "old_lcsc": "C1653",
+    "lcsc": "C1555",
+    "mpn": "0402CG220J500NT"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R11",
+    "old_value": "1.5k",
+    "value": "1.5k",
+    "old_lcsc": "C23186",
+    "lcsc": "C22843",
+    "mpn": "0603WAF1501T5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R1",
+    "old_value": "10k",
+    "value": "10k",
+    "old_lcsc": "C21190",
+    "lcsc": "C25744",
+    "mpn": "0402WGF1002TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "U5",
+    "old_value": "TMC2209-LA",
+    "value": "TMC2209-LA",
+    "old_lcsc": "C2150710",
+    "lcsc": "C2150710",
+    "mpn": "TMC2209-LA-T"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R7",
+    "old_value": "5k1",
+    "value": "5k1",
+    "old_lcsc": "C23186",
+    "lcsc": "C23186",
+    "mpn": "0603WAF5101T5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C10",
+    "old_value": "10uF",
+    "value": "10uF",
+    "old_lcsc": "C96446",
+    "lcsc": "C15525",
+    "mpn": "CL05A106MQ5NUNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R2",
+    "old_value": "10k",
+    "value": "10k",
+    "old_lcsc": "C25804",
+    "lcsc": "C25744",
+    "mpn": "0402WGF1002TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R57",
+    "old_value": "4.7k",
+    "value": "4.7k",
+    "old_lcsc": "C23162",
+    "lcsc": "C25900",
+    "mpn": "0402WGF4701TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R52",
+    "old_value": "60",
+    "value": "60.4",
+    "old_lcsc": "C25196",
+    "lcsc": "C23090",
+    "mpn": "0603WAF604JT5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C22",
+    "old_value": "22nF",
+    "value": "22nF",
+    "old_lcsc": "C23630",
+    "lcsc": "C21122",
+    "mpn": "CL10B223KB8NNNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "ye1",
+    "old_value": "X50328MSB2GI",
+    "value": "X50328MSB2GI",
+    "old_lcsc": "C115962",
+    "lcsc": "C115962",
+    "mpn": "X50328MSB2GI"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C26",
+    "old_value": "100nF",
+    "value": "100nF",
+    "old_lcsc": "C14663",
+    "lcsc": "C1525",
+    "mpn": "CL05B104KO5NNNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R5",
+    "old_value": "0.1",
+    "value": "0.1",
+    "old_lcsc": "C21190",
+    "lcsc": "C840607",
+    "mpn": "CRM2010-FX-R100ELF"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C24",
+    "old_value": "1uF",
+    "value": "1uF",
+    "old_lcsc": "C15849",
+    "lcsc": "C52923",
+    "mpn": "CL05A105KA5NQNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "IC3",
+    "old_value": "TCAN3413DRBR",
+    "value": "TCAN3413DRBR",
+    "old_lcsc": "",
+    "lcsc": "C22445415",
+    "mpn": "TCAN3413DRBR"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "U1",
+    "old_value": "STM32F103C8T6",
+    "value": "STM32F103C8T6",
+    "old_lcsc": "C8734",
+    "lcsc": "C8734",
+    "mpn": "STM32F103C8T6"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "J6",
+    "old_value": "USB_C_Receptacle_USB2.0_16P",
+    "value": "USB_C_Receptacle_USB2.0_16P",
+    "old_lcsc": "C165948",
+    "lcsc": "C165948",
+    "mpn": "TYPE-C-31-M-12"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "IC2",
+    "old_value": "AS5600-ASOM",
+    "value": "AS5600-ASOM",
+    "old_lcsc": "",
+    "lcsc": "C79815",
+    "mpn": "AS5600-ASOM"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R58",
+    "old_value": "10k",
+    "value": "10k",
+    "old_lcsc": "C23162",
+    "lcsc": "C25744",
+    "mpn": "0402WGF1002TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C2",
+    "old_value": "22pF",
+    "value": "22pF",
+    "old_lcsc": "C1653",
+    "lcsc": "C1555",
+    "mpn": "0402CG220J500NT"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "R4",
+    "old_value": "0.1",
+    "value": "0.1",
+    "old_lcsc": "C21190",
+    "lcsc": "C840607",
+    "mpn": "CRM2010-FX-R100ELF"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "U7",
+    "old_value": "LSM6DSL",
+    "value": "LSM6DSL",
+    "old_lcsc": "",
+    "lcsc": "C126672",
+    "mpn": "LSM6DSLTR"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C28",
+    "old_value": "10uF",
+    "value": "10uF",
+    "old_lcsc": "C96446",
+    "lcsc": "C15525",
+    "mpn": "CL05A106MQ5NUNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C39",
+    "old_value": "100nF",
+    "value": "100nF",
+    "old_lcsc": "C15849",
+    "lcsc": "C1525",
+    "mpn": "CL05B104KO5NNNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C60",
+    "old_value": "100pF",
+    "value": "100pF",
+    "old_lcsc": "C14858",
+    "lcsc": "C1546",
+    "mpn": "0402CG101J500NT"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_sch",
+    "reference": "C1",
+    "old_value": "100nF",
+    "value": "100nF",
+    "old_lcsc": "C14663",
+    "lcsc": "C1525",
+    "mpn": "CL05B104KO5NNNC"
+  },
+  {
+    "file": "input.kicad_sch",
+    "reference": "C42",
+    "old_value": "22uF",
+    "value": "22uF",
+    "old_lcsc": "C21122",
+    "lcsc": "C59461",
+    "mpn": "CL10A226MQ8NRNC"
+  },
+  {
+    "file": "input.kicad_sch",
+    "reference": "IC1",
+    "old_value": "LMR51610XFQDBVRQ1",
+    "value": "LMR51610XFQDBVRQ1",
+    "old_lcsc": "",
+    "lcsc": "C41707191",
+    "mpn": "LMR51610XFQDBVRQ1"
+  },
+  {
+    "file": "input.kicad_sch",
+    "reference": "R9",
+    "old_value": "22.1k",
+    "value": "24k",
+    "old_lcsc": "C23186",
+    "lcsc": "C23352",
+    "mpn": "0603WAF2402T5E"
+  },
+  {
+    "file": "input.kicad_sch",
+    "reference": "C41",
+    "old_value": "0.1uF",
+    "value": "0.1uF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "input.kicad_sch",
+    "reference": "R8",
+    "old_value": "69.8k",
+    "value": "75k",
+    "old_lcsc": "C23186",
+    "lcsc": "C23242",
+    "mpn": "0603WAF7502T5E"
+  },
+  {
+    "file": "input.kicad_sch",
+    "reference": "D2",
+    "old_value": "B5819W SL",
+    "value": "B5819W SL",
+    "old_lcsc": "C8598",
+    "lcsc": "C8598",
+    "mpn": "B5819W SL"
+  },
+  {
+    "file": "input.kicad_sch",
+    "reference": "C35",
+    "old_value": "22nF",
+    "value": "100nF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "input.kicad_sch",
+    "reference": "C33",
+    "old_value": "22nF",
+    "value": "100nF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "input.kicad_sch",
+    "reference": "C34",
+    "old_value": "22nF",
+    "value": "100nF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "input.kicad_sch",
+    "reference": "C23",
+    "old_value": "22nF",
+    "value": "100nF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "input.kicad_sch",
+    "reference": "C32",
+    "old_value": "22nF",
+    "value": "100nF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C33",
+    "old_value": "22nF",
+    "value": "100nF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R7",
+    "old_value": "5k1",
+    "value": "5k1",
+    "old_lcsc": "C23186",
+    "lcsc": "C23186",
+    "mpn": "0603WAF5101T5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C10",
+    "old_value": "10uF",
+    "value": "10uF",
+    "old_lcsc": "C96446",
+    "lcsc": "C15525",
+    "mpn": "CL05A106MQ5NUNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C27",
+    "old_value": "1uF",
+    "value": "1uF",
+    "old_lcsc": "C15849",
+    "lcsc": "C52923",
+    "mpn": "CL05A105KA5NQNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "U5",
+    "old_value": "TMC2209-LA",
+    "value": "TMC2209-LA",
+    "old_lcsc": "C2150710",
+    "lcsc": "C2150710",
+    "mpn": "TMC2209-LA-T"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "IC1",
+    "old_value": "LMR51610XFQDBVRQ1",
+    "value": "LMR51610XFQDBVRQ1",
+    "old_lcsc": "",
+    "lcsc": "C41707191",
+    "mpn": "LMR51610XFQDBVRQ1"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R52",
+    "old_value": "60",
+    "value": "60.4",
+    "old_lcsc": "C25196",
+    "lcsc": "C23090",
+    "mpn": "0603WAF604JT5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R10",
+    "old_value": "100k",
+    "value": "100k",
+    "old_lcsc": "C21190",
+    "lcsc": "C25741",
+    "mpn": "0402WGF1003TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C29",
+    "old_value": "22pF",
+    "value": "22pF",
+    "old_lcsc": "C1653",
+    "lcsc": "C1555",
+    "mpn": "0402CG220J500NT"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C40",
+    "old_value": "100nF",
+    "value": "100nF",
+    "old_lcsc": "C15849",
+    "lcsc": "C1525",
+    "mpn": "CL05B104KO5NNNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R55",
+    "old_value": "60",
+    "value": "60.4",
+    "old_lcsc": "C25196",
+    "lcsc": "C23090",
+    "mpn": "0603WAF604JT5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C32",
+    "old_value": "22nF",
+    "value": "100nF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R4",
+    "old_value": "0.1",
+    "value": "0.1",
+    "old_lcsc": "C21190",
+    "lcsc": "C840607",
+    "mpn": "CRM2010-FX-R100ELF"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "D2",
+    "old_value": "B5819W SL",
+    "value": "B5819W SL",
+    "old_lcsc": "C8598",
+    "lcsc": "C8598",
+    "mpn": "B5819W SL"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C26",
+    "old_value": "100nF",
+    "value": "100nF",
+    "old_lcsc": "C14663",
+    "lcsc": "C1525",
+    "mpn": "CL05B104KO5NNNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "SW1",
+    "old_value": "SW_SPST",
+    "value": "SW_SPST",
+    "old_lcsc": "C720477",
+    "lcsc": "C720477",
+    "mpn": "TS-1088-AR02016"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C22",
+    "old_value": "22nF",
+    "value": "22nF",
+    "old_lcsc": "C23630",
+    "lcsc": "C21122",
+    "mpn": "CL10B223KB8NNNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R57",
+    "old_value": "4.7k",
+    "value": "4.7k",
+    "old_lcsc": "C23162",
+    "lcsc": "C25900",
+    "mpn": "0402WGF4701TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "J6",
+    "old_value": "USB_C_Receptacle_USB2.0_16P",
+    "value": "USB_C_Receptacle_USB2.0_16P",
+    "old_lcsc": "C165948",
+    "lcsc": "C165948",
+    "mpn": "TYPE-C-31-M-12"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C34",
+    "old_value": "22nF",
+    "value": "100nF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R58",
+    "old_value": "10k",
+    "value": "10k",
+    "old_lcsc": "C23162",
+    "lcsc": "C25744",
+    "mpn": "0402WGF1002TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C59",
+    "old_value": "100pF",
+    "value": "100pF",
+    "old_lcsc": "C14858",
+    "lcsc": "C1546",
+    "mpn": "0402CG101J500NT"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "U7",
+    "old_value": "LSM6DSL",
+    "value": "LSM6DSL",
+    "old_lcsc": "",
+    "lcsc": "C126672",
+    "mpn": "LSM6DSLTR"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C41",
+    "old_value": "0.1uF",
+    "value": "0.1uF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C31",
+    "old_value": "2.2uF",
+    "value": "2.2uF",
+    "old_lcsc": "C23630",
+    "lcsc": "C12530",
+    "mpn": "CL05A225MQ5NSNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R6",
+    "old_value": "5k1",
+    "value": "5k1",
+    "old_lcsc": "C23186",
+    "lcsc": "C23186",
+    "mpn": "0603WAF5101T5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "ye1",
+    "old_value": "X50328MSB2GI",
+    "value": "X50328MSB2GI",
+    "old_lcsc": "C115962",
+    "lcsc": "C115962",
+    "mpn": "X50328MSB2GI"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "IC3",
+    "old_value": "TCAN3413DRBR",
+    "value": "TCAN3413DRBR",
+    "old_lcsc": "",
+    "lcsc": "C22445415",
+    "mpn": "TCAN3413DRBR"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R56",
+    "old_value": "4.7k",
+    "value": "4.7k",
+    "old_lcsc": "C23162",
+    "lcsc": "C25900",
+    "mpn": "0402WGF4701TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C25",
+    "old_value": "1uF",
+    "value": "1uF",
+    "old_lcsc": "C15849",
+    "lcsc": "C52923",
+    "mpn": "CL05A105KA5NQNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C30",
+    "old_value": "22nF",
+    "value": "100nF",
+    "old_lcsc": "C23630",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C39",
+    "old_value": "100nF",
+    "value": "100nF",
+    "old_lcsc": "C15849",
+    "lcsc": "C1525",
+    "mpn": "CL05B104KO5NNNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C60",
+    "old_value": "100pF",
+    "value": "100pF",
+    "old_lcsc": "C14858",
+    "lcsc": "C1546",
+    "mpn": "0402CG101J500NT"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C24",
+    "old_value": "1uF",
+    "value": "1uF",
+    "old_lcsc": "C15849",
+    "lcsc": "C52923",
+    "mpn": "CL05A105KA5NQNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R5",
+    "old_value": "0.1",
+    "value": "0.1",
+    "old_lcsc": "C21190",
+    "lcsc": "C840607",
+    "mpn": "CRM2010-FX-R100ELF"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C35",
+    "old_value": "22nF",
+    "value": "100nF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "U1",
+    "old_value": "STM32F103C8T6",
+    "value": "STM32F103C8T6",
+    "old_lcsc": "C8734",
+    "lcsc": "C8734",
+    "mpn": "STM32F103C8T6"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R2",
+    "old_value": "10k",
+    "value": "10k",
+    "old_lcsc": "C25804",
+    "lcsc": "C25744",
+    "mpn": "0402WGF1002TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R9",
+    "old_value": "22.1k",
+    "value": "24k",
+    "old_lcsc": "C23186",
+    "lcsc": "C23352",
+    "mpn": "0603WAF2402T5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R12",
+    "old_value": "100k",
+    "value": "100k",
+    "old_lcsc": "C21190",
+    "lcsc": "C25741",
+    "mpn": "0402WGF1003TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C42",
+    "old_value": "22uF",
+    "value": "22uF",
+    "old_lcsc": "C21122",
+    "lcsc": "C59461",
+    "mpn": "CL10A226MQ8NRNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "D5",
+    "old_value": "B5819WS",
+    "value": "B5819WS",
+    "old_lcsc": "C64886",
+    "lcsc": "C64886",
+    "mpn": "B5819WS"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C28",
+    "old_value": "10uF",
+    "value": "10uF",
+    "old_lcsc": "C96446",
+    "lcsc": "C15525",
+    "mpn": "CL05A106MQ5NUNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R8",
+    "old_value": "69.8k",
+    "value": "75k",
+    "old_lcsc": "C23186",
+    "lcsc": "C23242",
+    "mpn": "0603WAF7502T5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C2",
+    "old_value": "22pF",
+    "value": "22pF",
+    "old_lcsc": "C1653",
+    "lcsc": "C1555",
+    "mpn": "0402CG220J500NT"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C1",
+    "old_value": "100nF",
+    "value": "100nF",
+    "old_lcsc": "C14663",
+    "lcsc": "C1525",
+    "mpn": "CL05B104KO5NNNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C20",
+    "old_value": "1uF",
+    "value": "1uF",
+    "old_lcsc": "C15849",
+    "lcsc": "C52923",
+    "mpn": "CL05A105KA5NQNC"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "C23",
+    "old_value": "22nF",
+    "value": "100nF",
+    "old_lcsc": "C21122",
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R11",
+    "old_value": "1.5k",
+    "value": "1.5k",
+    "old_lcsc": "C23186",
+    "lcsc": "C22843",
+    "mpn": "0603WAF1501T5E"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "R1",
+    "old_value": "10k",
+    "value": "10k",
+    "old_lcsc": "C21190",
+    "lcsc": "C25744",
+    "mpn": "0402WGF1002TCE"
+  },
+  {
+    "file": "Active-Damper-Slave.kicad_pcb",
+    "reference": "IC2",
+    "old_value": "AS5600-ASOM",
+    "value": "AS5600-ASOM",
+    "old_lcsc": "",
+    "lcsc": "C79815",
+    "mpn": "AS5600-ASOM"
+  }
+]

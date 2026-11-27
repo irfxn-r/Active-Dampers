@@ -1612,12 +1612,6 @@
 		)
 	)
 	(junction
-		(at 213.36 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0f0c298d-8f5f-4698-b57b-592d20d49e01")
-	)
-	(junction
 		(at 143.51 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1628,6 +1622,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "75810896-f67b-409a-a7ea-9b3297a55195")
+	)
+	(junction
+		(at 213.36 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7a30222c-e69f-4655-888f-c460f16406ff")
 	)
 	(junction
 		(at 139.7 125.73)
@@ -1771,7 +1771,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 138.43) (xy 143.51 138.43)
+			(xy 143.51 138.43) (xy 163.83 138.43)
 		)
 		(stroke
 			(width 0)
@@ -1871,7 +1871,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 125.73) (xy 220.98 125.73)
+			(xy 213.36 125.73) (xy 217.17 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1991,9 +1991,9 @@
 		)
 		(uuid "ce1dcf2e-1b13-4b87-b125-252b17ea9a14")
 	)
-	(hierarchical_label "5V"
+	(hierarchical_label "3.3V"
 		(shape input)
-		(at 220.98 125.73 0)
+		(at 217.17 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2067,6 +2067,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C18199202"
+			(at 196.85 127.9524 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -2999,7 +3008,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21122"
+		(property "LCSC" "C96446"
 			(at 142.24 127 0)
 			(hide yes)
 			(show_name no)
@@ -3301,7 +3310,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21122"
+		(property "LCSC" "C14663"
 			(at 138.43 127 0)
 			(hide yes)
 			(show_name no)
@@ -4119,7 +4128,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "5.6k"
 			(at 213.36 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4261,7 +4270,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C23189"
 			(at 210.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4500,7 +4509,7 @@
 				)
 			)
 		)
-		(property "Value" "3.24k"
+		(property "Value" "3.3k"
 			(at 213.36 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4663,84 +4672,6 @@
 			(project "Active-Damper-Master"
 				(path "/045c9dab-1268-4c51-bf8e-69ce290b1ece/741a6754-9091-47d2-98f2-bac881c471dd"
 					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 147.32 138.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f1a90ee1-898c-4537-b047-8322e04bf711")
-		(property "Reference" "#PWR042"
-			(at 147.32 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 149.606 138.684 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 147.32 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 147.32 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "29bc0e9b-6eae-4620-a23b-7a7439b2f3e4")
-		)
-		(instances
-			(project "Active-Damper-Master"
-				(path "/045c9dab-1268-4c51-bf8e-69ce290b1ece/741a6754-9091-47d2-98f2-bac881c471dd"
-					(reference "#PWR042")
 					(unit 1)
 				)
 			)

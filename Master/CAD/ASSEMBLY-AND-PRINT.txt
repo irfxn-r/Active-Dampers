@@ -1,0 +1,29 @@
+ACTIVE DAMPER MASTER ENCLOSURE
+
+Open AD-Master-Complete.SLDASM for the full SolidWorks assembly, or AD-Master-Complete.STEP for the portable model.
+
+Body: 61.8 x 61.8 x 36.4 mm. Overall width with mounting ears: 85.8 mm. Base floor and walls 2.4 mm, base height 34 mm, lid face thickness 2.4 mm. Rounded exterior corners and chamfered lid edges. Existing PCB: 50 x 50 mm, four 3.2mm holes on a 43mm pitch, board underside at Z7.4mm. PCB and schematic are unchanged.
+
+PRINT FILES
+Print/01-Base-PETG.stl: black PETG, floor on the bed.
+Print/02-Lid-black-clear-ALIGNED.3mf: lid in black PETG and TRIAC logo/light collector in clear PETG. Top face is on the bed; keep both meshes as parts of ONE object with their common alignment. Assign the two filaments in Bambu Studio. The two 02 STL files are also included for a multipart import.
+Print/03-Gasket-TPU.stl: print separately in TPU, flat. This is the free gasket, not the compressed assembly part. Use dry TPU and inspect the narrow loop for continuous extrusion. Normal soft TPU uses the external spool rather than the ordinary AMS.
+These are millimetre geometry files for you to slice, without baked printer presets or G-code. A 0.4mm nozzle and 0.2mm layers are a starting point. Use multiple walls and solid mounting ears. Check the horizontal USB/gland openings for supports. Keep support off the sealing groove. The clear collector is 6 x 2.4mm in section and reaches to 0.8mm above the three D9/D10/D12 LEDs in the supplied model.
+
+GASKET
+Continuous groove in lid: 1.2mm wide x 0.8mm deep. Free TPU gasket: 0.8mm wide x 1.0mm high. Nominal compression 20 percent, limited by the case rim and clamp spacers. The compressed gasket part is assembly visualization only. The gasket seals the lid seam; the USB opening remains open. No ingress protection rating is claimed.
+
+HARDWARE
+Four M3x30 socket cap screws, four M3 washers, four M3 heat-set inserts. The provisional inserts are OD4.6 x4mm with 4.2mm pilot holes: match the actual insert and printed material before installation. Heads are nominally recessed 0.1mm below the lid top. Two M4 mounting holes, with 9mm OD steel washers; mounting screw length depends on the vehicle bracket.
+
+CABLE GLAND
+M16 gland with a 16.3mm panel opening, sealing washer and 22mm AF locknut, on the front wall. The model is provisional and sized around a 9.4mm cable jacket; confirm the purchased gland's thread length, locknut size and cable clamp range. The short jacket is a clearance reference, not a completed harness route. There is room above the PCB to form the internal wire bends.
+
+J2 IS SOLDER HOLES, NOT A FITTED JST CONNECTOR
+The user confirmed the JST-VH footprint is used only for its hole spacing. Do not fit a JST housing. Pin 1 GND; 2 IGN; 3 VIN; 4 CANH_2; 5 CANL_2; 6 CANH_1; 7 CANL_1; 8 GND. Confirm actual vehicle harness connections against the schematic before power-up. Keep each CAN pair twisted in the real harness.
+
+ASSEMBLY
+Install the heat-set inserts into the base before the PCB. Fit the gland seal, gland and locknut while the base is empty. Thread all gland parts over the cable before soldering. Leave enough internal length to solder and install the board without loading the joints; arrange the return bends above the board and clear of the capacitors and clear light collector. Fit the PCB to the four support posts. Seat the gasket in the lid groove, lower the lid so the four spacers align with the PCB holes, then install the four M3x30 screws and washers from the top. Tighten evenly by hand to the hard stops without crushing the PCB or plastic. Mount using the two ears and M4 washers.
+
+FIT LIMITS
+The USB opening has a 14 x9mm outer plug recess and a 10.4 x4.4mm throat, with a deep inner step and 0.3mm guide-to-PCB-edge clearance. The PCB currently associates an HRO TYPE-C-31-M-12 footprint with a GCT USB4105 3D model. The recess is based on the available model; check the actual USB connector and cable plug before a final print. No PCB model assignment was changed. Available capacitor models were retained; verify actual hand-fitted capacitor heights. The Master PCB has no L1 3D model, but the lid leaves substantial clearance above that footprint. Gland, inserts and physical print tolerances need a trial fit.

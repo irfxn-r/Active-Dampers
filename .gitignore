@@ -4,3 +4,14 @@
 
 # KiCad lock files
 ~*.lck
+
+# Local caches, editor state and CAD locks
+__pycache__/
+*.pyc
+*.pyo
+*.log
+~$*
+~*.sldprt
+~*.sldasm
+*.kicad_prl
+_norton_/

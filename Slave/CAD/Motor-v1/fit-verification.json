@@ -1,0 +1,3639 @@
+{
+  "components": 27,
+  "interferences": [
+    {
+      "components": [
+        "ADS1-Bolt-1",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.263550353094642,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-Bolt-2",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.263550353094642,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-Bolt-4",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.263550353094618,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-Bolt-3",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.263550353094618,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-8"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-7"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-5"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-4"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-6"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-10"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-2",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-9"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/SHF-105-01-F-D-TH.step-1/Leads.step-3"
+      ],
+      "volume_mm3": 1.1680127326781489,
+      "expected": true
+    }
+  ],
+  "unexpected": [],
+  "final_change_note": "USB recess and throat extended upward 1.5mm after clearance check to follow raised PCB; material removal only. PCB bottom 6.5mm; screw bores cut through support and floor."
+}

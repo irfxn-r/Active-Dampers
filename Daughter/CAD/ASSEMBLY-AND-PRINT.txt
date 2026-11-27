@@ -1,0 +1,27 @@
+ACTIVE DAMPER DAUGHTER ENCLOSURE
+
+Open AD-Daughter-Complete-v4.SLDASM for the closed enclosure, or AD-Daughter-Fit-v4.SLDASM for the transparent internal view. AD-Daughter-Complete-v4.STEP is the portable assembly.
+
+The case body is 54 x 37.4 x 31 mm. Overall envelope with the two mounting ears is 54 x 58.4 x 31 mm. The board remains unchanged at 38.5 x 21.025 mm. Four rigid edge ledges and matching lid fingers retain the board without adding PCB holes or a soft suspension under the IMU. Nominal board thickness is 1.6 mm; check the actual board fits and use a thin rigid shim if necessary. Programming header and reset switch are accessed with the lid removed.
+
+PRINT
+Print/01-Base-PETG.stl: black PETG, base floor on bed.
+Print/02-Lid-black-clear-ALIGNED.3mf: black PETG lid and clear PETG logo, top face on bed. Keep both parts in one object; assign the lid to black and logo to clear in Bambu Studio. Alternatively load the two 02 STL files as parts of ONE object and preserve their common coordinates.
+Print/03-Gasket-TPU.stl: separate TPU print, flat. This is the FREE gasket, 0.8 mm wide x 1.0 mm tall. The compressed CAD gasket is for assembly display only.
+All print files use millimetres. These are geometry files for you to slice, without baked printer settings or G-code. 0.4 mm nozzle and 0.2 mm layers are a starting point. Print the thin gasket slowly with dry TPU; inspect it for continuous extrusion. For ordinary soft TPU use the external spool rather than the AMS. Match actual filament profiles and bed adhesion to your spools. Keep the mounting ears solid, with about five walls in the housing. Support the horizontal gland opening as needed, keeping support off the sealing groove.
+
+GASKET
+Continuous 1.2 mm wide x 0.8 mm deep groove in the lid underside. Free gasket height 1.0 mm gives 20 percent nominal compression. The case rim and screw columns are hard stops. The CAD compressed gasket preserves nominal cross-sectional area. This is a prototype sealing design; printed surface finish and gasket fit need a physical check. No ingress protection rating is claimed.
+
+HARDWARE AND ASSEMBLY
+1. Print and clean the base/lid/gasket; check the groove and bolt recesses.
+2. Fit four M3 heat-set inserts to the base corner posts before fitting electronics. The modeled insert is provisional, OD4.6 x4 mm, with a 4.2 mm pilot; adjust the pilot to the actual insert and filament if needed.
+3. Fit the gland seal and M12 gland through the side wall and install its locknut while the PCB is out. The gland geometry is PROVISIONAL, with a 12.3 mm panel hole, 18 mm AF locknut and 7 mm cable bore. Confirm the purchased gland, thread length and cable clamping range.
+4. Feed the cable through the gland parts BEFORE soldering. J1 pin 1 VIN; pin 2 CANP; pin 3 CANN; pin 4 GND. Confirm supply and harness wiring against the actual schematic before connecting. Twist the CAN pair in the real harness; the CAD pigtail is a fit illustration.
+5. Solder the four leads, inspect and clean the joints, then lower the board onto the edge ledges with components facing up. Keep solder tails clear of the floor and wire bends clear of components.
+6. Seat the TPU perimeter gasket in the lid groove and lower the lid, aligning the edge fingers. Four M3x25 socket cap screws fasten directly against recessed seats, with heads nominally 0.1 mm below the top. Tighten evenly and gently to the hard stops; do not crush the printed plastic or PCB.
+7. Mount using two M4 fasteners and 9 mm OD washers in the ears. Fastener length depends on your mounting surface. Keep the IMU assembly rigidly attached and record its orientation for calibration.
+
+MODEL LIMITS
+The source PCB has missing/stale 3D paths for J1, J2, IC1, C16 and U3, and no L1 model. The actual available PCB geometry is included. J2, C16 and L1 have separately named conservative clearance envelopes; they are NOT manufacturer models. Check actual component heights, header body and plug access before printing a final enclosure. The cable/gland is provisional, and the pigtail has no assumed vehicle-side connector.
+PCB, schematic and firmware were not modified. Earlier draft parts in this CAD folder are not the final print files; use Print/ and the Complete/Fit assemblies.

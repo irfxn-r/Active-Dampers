@@ -1,0 +1,4153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\irfan\Documents\Projects\Active-Dampers\Slave\Active-Damper-Slave.kicad_sch</source>
+    <date>2026-11-16T22:54:15</date>
+    <tool>Eeschema 10.0.0</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>Active-Damper-Slave.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>input.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100nF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa9954aa-8525-44d8-80bc-be7639e70acf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>22pF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0402CG220J500NT</field>
+        <field name="LCSC">C1555</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0402CG220J500NT"/>
+      <property name="LCSC" value="C1555"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd31fc54-1cb0-4588-9041-21dbe9137f47</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10uF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL05A106MQ5NUNC</field>
+        <field name="LCSC">C15525</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL05A106MQ5NUNC"/>
+      <property name="LCSC" value="C15525"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>741a4e80-c42a-4ec1-b4b6-3d2f7b049f18</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>1uF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL05A105KA5NQNC</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">Samsung Electro-Mechanics</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL05A105KA5NQNC"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="Samsung Electro-Mechanics"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>56fa62b8-a505-4774-b624-67b255ab81dd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>22nF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL10B223KB8NNNC</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">Samsung Electro-Mechanics</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C21122</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL10B223KB8NNNC"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="Samsung Electro-Mechanics"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C21122"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a263dd5e-cadb-4fc3-92b7-2c5a2835b472</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>1uF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL05A105KA5NQNC</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">Samsung Electro-Mechanics</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL05A105KA5NQNC"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="Samsung Electro-Mechanics"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc33921d-eda7-45c2-9d1d-6940f4089009</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>1uF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL05A105KA5NQNC</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">Samsung Electro-Mechanics</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL05A105KA5NQNC"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="Samsung Electro-Mechanics"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>28a512b7-b7b2-4b9d-b381-a38bc12ceebb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>100nF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a921ff36-2c9a-46a4-8d55-ae9938fc397b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>1uF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL05A105KA5NQNC</field>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL05A105KA5NQNC"/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>117399f5-c696-49b6-8555-238ae2d25b6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>10uF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL05A106MQ5NUNC</field>
+        <field name="LCSC">C15525</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL05A106MQ5NUNC"/>
+      <property name="LCSC" value="C15525"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e2b33fcf-4e42-4b0c-b216-56e0de76cffd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C29">
+      <value>22pF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0402CG220J500NT</field>
+        <field name="LCSC">C1555</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0402CG220J500NT"/>
+      <property name="LCSC" value="C1555"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57c077ae-c2ec-4e60-9f6e-e8e47e5457a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>100nF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CC0603KRX7R9BB104</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">YAGEO</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CC0603KRX7R9BB104"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="YAGEO"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55d57ffd-b1bb-47d5-8a80-03f42a0ec781</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>2.2uF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL05A225MQ5NSNC</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">Samsung Electro-Mechanics</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C12530</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL05A225MQ5NSNC"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="Samsung Electro-Mechanics"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C12530"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>44faed21-2a93-481d-96e8-fc8401499668</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C39">
+      <value>100nF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL05B104KO5NNNC</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">Samsung Electro-Mechanics</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL05B104KO5NNNC"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="Samsung Electro-Mechanics"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea0368d2-a907-4006-b51a-4594eecbc483</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>100nF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL05B104KO5NNNC</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">Samsung Electro-Mechanics</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL05B104KO5NNNC"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="Samsung Electro-Mechanics"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3c663390-7b6f-46c6-9b81-51ad8d66e2af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C59">
+      <value>100pF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0402CG101J500NT</field>
+        <field name="LCSC">C1546</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0402CG101J500NT"/>
+      <property name="LCSC" value="C1546"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>464c46e8-9e00-4745-a2be-b98d4c34ecb3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C60">
+      <value>100pF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0402CG101J500NT</field>
+        <field name="LCSC">C1546</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0402CG101J500NT"/>
+      <property name="LCSC" value="C1546"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee782606-636f-4511-98f6-b503440c4b3a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>B5819WS</value>
+      <footprint>PCM_JLCPCB:D_SOD-323</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/lcsc_datasheet_2407291648_MDD-Microdiode-Semiconductor-B5819WS_C64886.pdf</datasheet>
+      <description>40V Independent Type 900mV@3A 1A SOD-323 Schottky Diodes ROHS</description>
+      <fields>
+        <field name="Manufacturer_Part_Number">B5819WS</field>
+        <field name="LCSC">C64886</field>
+        <field name="Stock">97705</field>
+        <field name="Price">0.019USD</field>
+        <field name="Process">SMT</field>
+        <field name="Minimum Qty">20</field>
+        <field name="Attrition Qty">8</field>
+        <field name="Class">Preferred Component</field>
+        <field name="Category">Diodes,Schottky Barrier Diodes (SBD)</field>
+        <field name="Manufacturer">MDD(Microdiode Semiconductor)</field>
+        <field name="Part">B5819WS</field>
+        <field name="Rectified Current">1A</field>
+        <field name="Forward Voltage (Vf@If)">900mV@3A</field>
+        <field name="Reverse Voltage (Vr)">40V</field>
+        <field name="Diode Configuration">Independent Type</field>
+        <field name="Reverse Leakage Current (Ir)">1mA@40V</field>
+        <field name="Footprint">PCM_JLCPCB:D_SOD-323</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2407291648_MDD-Microdiode-Semiconductor-B5819WS_C64886.pdf</field>
+        <field name="Description">40V Independent Type 900mV@3A 1A SOD-323 Schottky Diodes ROHS</field>
+      </fields>
+      <libsource lib="JLCPCB-Diodes" part="Schottky,B5819WS" description="40V Independent Type 900mV@3A 1A SOD-323 Schottky Diodes ROHS"/>
+      <property name="Manufacturer_Part_Number" value="B5819WS"/>
+      <property name="LCSC" value="C64886"/>
+      <property name="Stock" value="97705"/>
+      <property name="Price" value="0.019USD"/>
+      <property name="Process" value="SMT"/>
+      <property name="Minimum Qty" value="20"/>
+      <property name="Attrition Qty" value="8"/>
+      <property name="Class" value="Preferred Component"/>
+      <property name="Category" value="Diodes,Schottky Barrier Diodes (SBD)"/>
+      <property name="Manufacturer" value="MDD(Microdiode Semiconductor)"/>
+      <property name="Part" value="B5819WS"/>
+      <property name="Rectified Current" value="1A"/>
+      <property name="Forward Voltage (Vf@If)" value="900mV@3A"/>
+      <property name="Reverse Voltage (Vr)" value="40V"/>
+      <property name="Diode Configuration" value="Independent Type"/>
+      <property name="Reverse Leakage Current (Ir)" value="1mA@40V"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_fp_filters" value="D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>23aef663-6c4f-4771-944a-54c257b59bb6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H5">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom</footprint>
+      <fields>
+        <field name="KiLib_Generator">mounting_hardware/mounting_hole</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole_Pad" description="Mounting Hole with connection"/>
+      <property name="KiLib_Generator" value="mounting_hardware/mounting_hole"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*Pad*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd27ae7e-dfb2-4f26-b2bb-8b5c220b5d53</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H6">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom</footprint>
+      <fields>
+        <field name="KiLib_Generator">mounting_hardware/mounting_hole</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole_Pad" description="Mounting Hole with connection"/>
+      <property name="KiLib_Generator" value="mounting_hardware/mounting_hole"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*Pad*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea63b42d-3ee9-4e41-951c-5b31bac8ae25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H7">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom</footprint>
+      <fields>
+        <field name="KiLib_Generator">mounting_hardware/mounting_hole</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole_Pad" description="Mounting Hole with connection"/>
+      <property name="KiLib_Generator" value="mounting_hardware/mounting_hole"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*Pad*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02a520c1-abf1-4fb1-9f57-ce245c936676</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H8">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom</footprint>
+      <fields>
+        <field name="KiLib_Generator">mounting_hardware/mounting_hole</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole_Pad" description="Mounting Hole with connection"/>
+      <property name="KiLib_Generator" value="mounting_hardware/mounting_hole"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*Pad*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3f2a00f6-6d03-432d-be09-60766c78a55c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC2">
+      <value>AS5600-ASOM</value>
+      <footprint>SamacSys_Parts:SOIC127P600X175-8N</footprint>
+      <datasheet>https://datasheet.datasheetarchive.com/originals/distributors/DKDS-11/214624.pdf</datasheet>
+      <description>IC SENSOR MAG ROTARY 12BIT 8SOIC</description>
+      <fields>
+        <field name="LCSC">C79815</field>
+        <field name="Height">1.75</field>
+        <field name="Mouser Part Number">985-AS5600-ASOM</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/ams-OSRAM/AS5600-ASOM?qs=KTMMzrZdriG6aU1h9lJCUQ%3D%3D</field>
+        <field name="Manufacturer_Name">AMS</field>
+        <field name="Manufacturer_Part_Number">AS5600-ASOM</field>
+        <field name="Footprint">SamacSys_Parts:SOIC127P600X175-8N</field>
+        <field name="Datasheet">https://datasheet.datasheetarchive.com/originals/distributors/DKDS-11/214624.pdf</field>
+        <field name="Description">IC SENSOR MAG ROTARY 12BIT 8SOIC</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="AS5600-ASOM" description="IC SENSOR MAG ROTARY 12BIT 8SOIC"/>
+      <property name="LCSC" value="C79815"/>
+      <property name="Height" value="1.75"/>
+      <property name="Mouser Part Number" value="985-AS5600-ASOM"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/ams-OSRAM/AS5600-ASOM?qs=KTMMzrZdriG6aU1h9lJCUQ%3D%3D"/>
+      <property name="Manufacturer_Name" value="AMS"/>
+      <property name="Manufacturer_Part_Number" value="AS5600-ASOM"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d735fdd7-151a-4c0c-81f3-e631388f5954</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC3">
+      <value>TCAN3413DRBR</value>
+      <footprint>SamacSys_Parts:SON65P300X300X100-9N-D</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tcan3413.pdf?ts=1718592096977&amp;ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTCAN3413%253Futm_source%253Dgoogle%2526utm_medium%253Dcpc%2526utm_campaign%253Dasc-int-null-44700045336317218_prodfolderdynamic-cpc-pf-g</datasheet>
+      <description>CAN Interface IC 3.3-V CAN FD transceiver with flexible IO and standby mode</description>
+      <fields>
+        <field name="LCSC">C22445415</field>
+        <field name="Height">1</field>
+        <field name="Mouser Part Number">595-TCAN3413DRBR</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TCAN3413DRBR?qs=2wMNvWM5ZX64aRv6u22jVg%3D%3D</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">TCAN3413DRBR</field>
+        <field name="Footprint">SamacSys_Parts:SON65P300X300X100-9N-D</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tcan3413.pdf?ts=1718592096977&amp;ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTCAN3413%253Futm_source%253Dgoogle%2526utm_medium%253Dcpc%2526utm_campaign%253Dasc-int-null-44700045336317218_prodfolderdynamic-cpc-pf-g</field>
+        <field name="Description">CAN Interface IC 3.3-V CAN FD transceiver with flexible IO and standby mode</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="TCAN3413DRBR" description="CAN Interface IC 3.3-V CAN FD transceiver with flexible IO and standby mode"/>
+      <property name="LCSC" value="C22445415"/>
+      <property name="Height" value="1"/>
+      <property name="Mouser Part Number" value="595-TCAN3413DRBR"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TCAN3413DRBR?qs=2wMNvWM5ZX64aRv6u22jVg%3D%3D"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="TCAN3413DRBR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d00bc065-2ef6-4e52-b68a-9c6e42a0130e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_ARM_JTAG_SWD_10</value>
+      <footprint>SamacSys_Parts:SHF10501FDTH</footprint>
+      <fields>
+        <field name="Manufacturer_Part_Number"/>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Footprint">SamacSys_Parts:SHF10501FDTH</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="Conn_ARM_JTAG_SWD_10" description="Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"/>
+      <property name="Manufacturer_Part_Number" value=""/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="Cortex Debug Connector ARM SWD JTAG"/>
+      <property name="ki_fp_filters" value="PinHeader?2x05?P1.27mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1bd7cd6a-29aa-422d-8f7e-d223dfd8d1f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="10"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>FL</value>
+      <footprint>Connector_Wire:SolderWire-0.5sqmm_1x04_P4.6mm_D0.9mm_OD2.1mm</footprint>
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="KiLib_Generator">connector/JST</field>
+        <field name="Footprint">Connector_Wire:SolderWire-0.5sqmm_1x04_P4.6mm_D0.9mm_OD2.1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="KiLib_Generator" value="connector/JST"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>19de73bc-2699-420a-9d89-cf56fd5f7623</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>SHF-105-01-F-D-TH</value>
+      <footprint>SamacSys_Parts:SHF10501FDTH</footprint>
+      <datasheet>http://suddendocs.samtec.com/prints/shf-1xx-01-x-d-xx-xx-mkt.pdf</datasheet>
+      <description>Headers &amp; Wire Housings .050" Shrouded Terminal Strip For FFSD</description>
+      <fields>
+        <field name="Height">5.33</field>
+        <field name="Mouser Part Number">200-SHF10501FDTH</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Samtec/SHF-105-01-F-D-TH?qs=%252BZP6%2F%252BtExtAxfUJ5VZZXKA%3D%3D</field>
+        <field name="Manufacturer_Name">SAMTEC</field>
+        <field name="Manufacturer_Part_Number">SHF-105-01-F-D-TH</field>
+        <field name="Footprint">SamacSys_Parts:SHF10501FDTH</field>
+        <field name="Datasheet">http://suddendocs.samtec.com/prints/shf-1xx-01-x-d-xx-xx-mkt.pdf</field>
+        <field name="Description">Headers &amp; Wire Housings .050" Shrouded Terminal Strip For FFSD</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="SHF-105-01-F-D-TH" description="Headers &amp; Wire Housings .050&quot; Shrouded Terminal Strip For FFSD"/>
+      <property name="Height" value="5.33"/>
+      <property name="Mouser Part Number" value="200-SHF10501FDTH"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Samtec/SHF-105-01-F-D-TH?qs=%252BZP6%2F%252BtExtAxfUJ5VZZXKA%3D%3D"/>
+      <property name="Manufacturer_Name" value="SAMTEC"/>
+      <property name="Manufacturer_Part_Number" value="SHF-105-01-F-D-TH"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>612504e4-89d6-4147-8e7f-cacb9d4b5b91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>FL</value>
+      <footprint>Connector_Wire:SolderWire-0.5sqmm_1x04_P4.6mm_D0.9mm_OD2.1mm</footprint>
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="KiLib_Generator">connector/JST</field>
+        <field name="Footprint">Connector_Wire:SolderWire-0.5sqmm_1x04_P4.6mm_D0.9mm_OD2.1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="KiLib_Generator" value="connector/JST"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9bfea47-2d87-48b0-be41-3ba2b00bbc04</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>FL</value>
+      <footprint>Connector_Wire:SolderWire-0.5sqmm_1x04_P4.6mm_D0.9mm_OD2.1mm</footprint>
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="KiLib_Generator">connector/JST</field>
+        <field name="Footprint">Connector_Wire:SolderWire-0.5sqmm_1x04_P4.6mm_D0.9mm_OD2.1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="KiLib_Generator" value="connector/JST"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c3897a92-eefd-4bba-9403-62bc12b06aca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>USB_C_Receptacle_USB2.0_16P</value>
+      <footprint>Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12</footprint>
+      <datasheet>https://www.usb.org/sites/default/files/documents/usb_type-c.zip</datasheet>
+      <description>USB 2.0-only 16P Type-C Receptacle connector</description>
+      <fields>
+        <field name="Manufacturer_Part_Number">TYPE-C-31-M-12</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">Korean Hroparts Elec</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C165948</field>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12</field>
+        <field name="Datasheet">https://www.usb.org/sites/default/files/documents/usb_type-c.zip</field>
+        <field name="Description">USB 2.0-only 16P Type-C Receptacle connector</field>
+      </fields>
+      <libsource lib="Connector" part="USB_C_Receptacle_USB2.0_16P" description="USB 2.0-only 16P Type-C Receptacle connector"/>
+      <property name="Manufacturer_Part_Number" value="TYPE-C-31-M-12"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="Korean Hroparts Elec"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C165948"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="usb universal serial bus type-C USB2.0"/>
+      <property name="ki_fp_filters" value="USB*C*Receptacle*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4f69b25-fbce-4f4e-be49-96438e1bc68c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="SH"/>
+            <pin num="A1"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B12"/>
+            <pin num="A4"/>
+            <pin num="A9"/>
+            <pin num="B4"/>
+            <pin num="B9"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A7"/>
+            <pin num="B7"/>
+            <pin num="A6"/>
+            <pin num="B6"/>
+            <pin num="A8"/>
+            <pin num="B8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>SolderJumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm</footprint>
+      <description>Solder Jumper, 2-pole, open</description>
+      <fields>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Solder Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="SolderJumper_2_Open" description="Solder Jumper, 2-pole, open"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="solder jumper SPST"/>
+      <property name="ki_fp_filters" value="SolderJumper*Open*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>78b2837d-9d05-46b0-b419-935a9d6e9c3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP2">
+      <value>SolderJumper_2_Bridged</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm</footprint>
+      <description>Solder Jumper, 2-pole, closed/bridged</description>
+      <fields>
+        <field name="Manufacturer_Part_Number">N/A</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name"/>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Solder Jumper, 2-pole, closed/bridged</field>
+      </fields>
+      <libsource lib="Jumper" part="SolderJumper_2_Bridged" description="Solder Jumper, 2-pole, closed/bridged"/>
+      <property name="Manufacturer_Part_Number" value="N/A"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value=""/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="solder jumper SPST"/>
+      <property name="ki_fp_filters" value="SolderJumper*Bridged*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>33ac53bd-62fd-4a5b-9e08-8cd68d73b511</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP3">
+      <value>SolderJumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</footprint>
+      <description>Solder Jumper, 2-pole, open</description>
+      <fields>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Solder Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="SolderJumper_2_Open" description="Solder Jumper, 2-pole, open"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="solder jumper SPST"/>
+      <property name="ki_fp_filters" value="SolderJumper*Open*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b6a1ccc-55f0-414a-aec7-b59576370bc4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP4">
+      <value>SolderJumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</footprint>
+      <description>Solder Jumper, 2-pole, open</description>
+      <fields>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Solder Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="SolderJumper_2_Open" description="Solder Jumper, 2-pole, open"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="solder jumper SPST"/>
+      <property name="ki_fp_filters" value="SolderJumper*Open*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c72d3222-8083-4528-961a-43b1bc7061d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP5">
+      <value>SolderJumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm</footprint>
+      <description>Solder Jumper, 2-pole, open</description>
+      <fields>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Solder Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="SolderJumper_2_Open" description="Solder Jumper, 2-pole, open"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="solder jumper SPST"/>
+      <property name="ki_fp_filters" value="SolderJumper*Open*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>959664f3-8204-47d5-b247-b21c112b4232</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP6">
+      <value>SolderJumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm</footprint>
+      <description>Solder Jumper, 2-pole, open</description>
+      <fields>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Solder Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="SolderJumper_2_Open" description="Solder Jumper, 2-pole, open"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="solder jumper SPST"/>
+      <property name="ki_fp_filters" value="SolderJumper*Open*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9fa5091-8dbd-48b6-bb61-d302ca41e0cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0402WGF1002TCE</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">UNI-ROYAL(Uniroyal Elec)</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0402WGF1002TCE"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="UNI-ROYAL(Uniroyal Elec)"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>610f73e6-5eeb-4c05-bd4c-06694e9036f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Manufacturer_Part_Number">0402WGF1002TCE</field>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R_Small" description="Resistor, small symbol"/>
+      <property name="Manufacturer_Part_Number" value="0402WGF1002TCE"/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>749b5c97-9ac0-43d4-a007-562f195dc5d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>0.1</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_2010_5025Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CRM2010-FX-R100ELF</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">BOURNS</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C840607</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_2010_5025Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CRM2010-FX-R100ELF"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="BOURNS"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C840607"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd3c4997-459e-4180-b3c4-2bc8496de15d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>0.1</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_2010_5025Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CRM2010-FX-R100ELF</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">BOURNS</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C840607</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_2010_5025Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CRM2010-FX-R100ELF"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="BOURNS"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C840607"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1944a6c-f7c0-477b-b33f-62d029004a7d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>5k1</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0603WAF5101T5E</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">UNI-ROYAL(Uniroyal Elec)</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C23186</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0603WAF5101T5E"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="UNI-ROYAL(Uniroyal Elec)"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C23186"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>56da9a2a-061b-48ca-84ec-40ec63ca227f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>5k1</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0603WAF5101T5E</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">UNI-ROYAL(Uniroyal Elec)</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C23186</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0603WAF5101T5E"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="UNI-ROYAL(Uniroyal Elec)"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C23186"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>71a3b857-6531-474e-803b-170f22dfe160</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>100k</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0402WGF1003TCE</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">UNI-ROYAL(Uniroyal Elec)</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C25741</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0402WGF1003TCE"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="UNI-ROYAL(Uniroyal Elec)"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41b3532a-5441-4d70-9b89-4b054bbe4196</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>1.5k</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0603WAF1501T5E</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">UNI-ROYAL(Uniroyal Elec)</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C22843</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0603WAF1501T5E"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="UNI-ROYAL(Uniroyal Elec)"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C22843"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5cf5b576-241f-4738-80c2-124fb650168d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>100k</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0402WGF1003TCE</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">UNI-ROYAL(Uniroyal Elec)</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C25741</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0402WGF1003TCE"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="UNI-ROYAL(Uniroyal Elec)"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b1f03a4-a735-46b7-b4d4-29e616ae9d71</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R52">
+      <value>60.4</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0603WAF604JT5E</field>
+        <field name="LCSC">C23090</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0603WAF604JT5E"/>
+      <property name="LCSC" value="C23090"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97de17c5-adbe-4df6-9c7e-528d50e73580</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R55">
+      <value>60.4</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0603WAF604JT5E</field>
+        <field name="LCSC">C23090</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0603WAF604JT5E"/>
+      <property name="LCSC" value="C23090"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41def2ac-c5b2-475f-9a93-dd5643654eb8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R56">
+      <value>4.7k</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0402WGF4701TCE</field>
+        <field name="LCSC">C25900</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0402WGF4701TCE"/>
+      <property name="LCSC" value="C25900"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>45528510-6a13-4483-837e-1991e1a5d2a1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R57">
+      <value>4.7k</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0402WGF4701TCE</field>
+        <field name="LCSC">C25900</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0402WGF4701TCE"/>
+      <property name="LCSC" value="C25900"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d0152ed-b971-42e9-9524-d0b1e6b88ee6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R58">
+      <value>10k</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0402WGF1002TCE</field>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0402WGF1002TCE"/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8f3ed7a-bd0d-41ad-a07f-66c445125377</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>SW_SPST</value>
+      <footprint>Button_Switch_SMD:SW_SPST_TS-1088-xR025</footprint>
+      <description>Single Pole Single Throw (SPST) switch</description>
+      <fields>
+        <field name="Manufacturer_Part_Number">TS-1088-AR02016</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">XUNPU</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C720477</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_TS-1088-xR025</field>
+        <field name="Datasheet"/>
+        <field name="Description">Single Pole Single Throw (SPST) switch</field>
+      </fields>
+      <libsource lib="Switch" part="SW_SPST" description="Single Pole Single Throw (SPST) switch"/>
+      <property name="Manufacturer_Part_Number" value="TS-1088-AR02016"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="XUNPU"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C720477"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="switch lever"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>12f100c1-abbc-4dc7-a30c-14bd1eb937e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>STM32F103C8T6</value>
+      <footprint>PCM_JLCPCB:LQFP-48_7x7mm_P0.5mm</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/stm32f103c8.pdf</datasheet>
+      <description>32Bit, 72MHz, 64KB Flash, 20KB RAM, 2.0-3.6V</description>
+      <fields>
+        <field name="Manufacturer_Part_Number">STM32F103C8T6</field>
+        <field name="LCSC">C8734</field>
+        <field name="Price">1.086USD</field>
+        <field name="Stock">207004</field>
+        <field name="Process">SMT</field>
+        <field name="Minimum Qty">1</field>
+        <field name="Attrition Qty">0</field>
+        <field name="Class">Preferred Component</field>
+        <field name="Category">Embedded Processors &amp; Controllers,ST Microelectronics</field>
+        <field name="Manufacturer">STMicroelectronics</field>
+        <field name="Part">STM32F103C8T6</field>
+        <field name="Adc (Bit)">12bit</field>
+        <field name="Low-Voltage Detect">Yes</field>
+        <field name="Universal Serial Bus">Yes</field>
+        <field name="Direct Memory Access">Yes</field>
+        <field name="Watchdog">Yes</field>
+        <field name="Program Storage Size">64KB</field>
+        <field name="Cpu Maximum Speed">72MHz</field>
+        <field name="Gpio Ports Number">37</field>
+        <field name="Internal Oscillator">Yes</field>
+        <field name="Infrared Data Association">Yes</field>
+        <field name="Operating Voltage Range">2V~3.6V</field>
+        <field name="Ram Size">20KB</field>
+        <field name="Cpu Core">ARM-M3</field>
+        <field name="Operating Temperature Range">-40°C~+85°C</field>
+        <field name="Program Memory Type">FLASH</field>
+        <field name="Peripheral/Function">DMA;On-chip temperature sensor;WDT</field>
+        <field name="Low Voltage Detection Threshold">2V~3.6V</field>
+        <field name="Footprint">PCM_JLCPCB:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/stm32f103c8.pdf</field>
+        <field name="Description">32Bit, 72MHz, 64KB Flash, 20KB RAM, 2.0-3.6V</field>
+      </fields>
+      <libsource lib="JLCPCB-MCUs" part="STM32F103C8T6" description="32Bit, 72MHz, 64KB Flash, 20KB RAM, 2.0-3.6V"/>
+      <property name="Manufacturer_Part_Number" value="STM32F103C8T6"/>
+      <property name="LCSC" value="C8734"/>
+      <property name="Price" value="1.086USD"/>
+      <property name="Stock" value="207004"/>
+      <property name="Process" value="SMT"/>
+      <property name="Minimum Qty" value="1"/>
+      <property name="Attrition Qty" value="0"/>
+      <property name="Class" value="Preferred Component"/>
+      <property name="Category" value="Embedded Processors &amp; Controllers,ST Microelectronics"/>
+      <property name="Manufacturer" value="STMicroelectronics"/>
+      <property name="Part" value="STM32F103C8T6"/>
+      <property name="Adc (Bit)" value="12bit"/>
+      <property name="Low-Voltage Detect" value="Yes"/>
+      <property name="Universal Serial Bus" value="Yes"/>
+      <property name="Direct Memory Access" value="Yes"/>
+      <property name="Watchdog" value="Yes"/>
+      <property name="Program Storage Size" value="64KB"/>
+      <property name="Cpu Maximum Speed" value="72MHz"/>
+      <property name="Gpio Ports Number" value="37"/>
+      <property name="Internal Oscillator" value="Yes"/>
+      <property name="Infrared Data Association" value="Yes"/>
+      <property name="Operating Voltage Range" value="2V~3.6V"/>
+      <property name="Ram Size" value="20KB"/>
+      <property name="Cpu Core" value="ARM-M3"/>
+      <property name="Operating Temperature Range" value="-40°C~+85°C"/>
+      <property name="Program Memory Type" value="FLASH"/>
+      <property name="Peripheral/Function" value="DMA;On-chip temperature sensor;WDT"/>
+      <property name="Low Voltage Detection Threshold" value="2V~3.6V"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="Arm Cortex-M3 STM32F1 STM32F103"/>
+      <property name="ki_fp_filters" value="LQFP*7x7mm*P0.5mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d151baec-c6d0-4964-81c8-6ef37fb44fc2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="7"/>
+            <pin num="44"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="1"/>
+            <pin num="24"/>
+            <pin num="23"/>
+            <pin num="35"/>
+            <pin num="47"/>
+            <pin num="36"/>
+            <pin num="8"/>
+            <pin num="48"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="37"/>
+            <pin num="38"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>TMC2209-LA</value>
+      <footprint>Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.7x3.7mm_ThermalVias</footprint>
+      <datasheet>https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2209_datasheet_rev1.09.pdf</datasheet>
+      <description>2-phase stepper motor driver, 256 µSteps, 2.8A peak, 2.0A RMS, VS = 4.75..29V, STEP/DIR and UART interface, VQFN-28</description>
+      <fields>
+        <field name="Manufacturer_Part_Number">TMC2209-LA-T</field>
+        <field name="KiLib_Generator">package/no_lead</field>
+        <field name="LCSC">C2150710</field>
+        <field name="Footprint">Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.7x3.7mm_ThermalVias</field>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2209_datasheet_rev1.09.pdf</field>
+        <field name="Description">2-phase stepper motor driver, 256 µSteps, 2.8A peak, 2.0A RMS, VS = 4.75..29V, STEP/DIR and UART interface, VQFN-28</field>
+      </fields>
+      <libsource lib="Driver_Motor" part="TMC2209-LA" description="2-phase stepper motor driver, 256 µSteps, 2.8A peak, 2.0A RMS, VS = 4.75..29V, STEP/DIR and UART interface, VQFN-28"/>
+      <property name="Manufacturer_Part_Number" value="TMC2209-LA-T"/>
+      <property name="KiLib_Generator" value="package/no_lead"/>
+      <property name="LCSC" value="C2150710"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="ADI-Trinamic Analog-Devices"/>
+      <property name="ki_fp_filters" value="*VQFN*5x5mm*P0.5mm*EP3.7*3.7*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>715fa433-cc59-401b-860a-001ee8c61390</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="16"/>
+            <pin num="19"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="7"/>
+            <pin num="2"/>
+            <pin num="20"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="15"/>
+            <pin num="22"/>
+            <pin num="28"/>
+            <pin num="3"/>
+            <pin num="18"/>
+            <pin num="29"/>
+            <pin num="25"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="17"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="24"/>
+            <pin num="21"/>
+            <pin num="26"/>
+            <pin num="1"/>
+            <pin num="23"/>
+            <pin num="27"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>LSM6DSL</value>
+      <footprint>Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/lsm6dsl.pdf</datasheet>
+      <description>I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, 1.71V to 3.6V VCC</description>
+      <fields>
+        <field name="LCSC">C126672</field>
+        <field name="Manufacturer_Part_Number">LSM6DSLTR</field>
+        <field name="KiLib_Generator">package/no_lead</field>
+        <field name="Footprint">Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/lsm6dsl.pdf</field>
+        <field name="Description">I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, 1.71V to 3.6V VCC</field>
+      </fields>
+      <libsource lib="Sensor_Motion" part="LSM6DSL" description="I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, 1.71V to 3.6V VCC"/>
+      <property name="LCSC" value="C126672"/>
+      <property name="Manufacturer_Part_Number" value="LSM6DSLTR"/>
+      <property name="KiLib_Generator" value="package/no_lead"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="Accelerometer Gyroscope MEMS"/>
+      <property name="ki_fp_filters" value="LGA*3x2.5mm*P0.5mm*LayoutBorder3x4y*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e0237c1a-36ce-49fe-bf2d-cff3d6c09863</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="4"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ye1">
+      <value>X50328MSB2GI</value>
+      <footprint>PCM_JLCPCB:CRYSTAL-SMD_L5.0-W3.2</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X50328MSB2GI_C115962.pdf</datasheet>
+      <description>8MHz Surface Mount Crystal 20pF ±10ppm ±20ppm SMD5032 Crystals ROHS</description>
+      <fields>
+        <field name="Manufacturer_Part_Number">X50328MSB2GI</field>
+        <field name="LCSC">C115962</field>
+        <field name="Stock">389366</field>
+        <field name="Price">0.190USD</field>
+        <field name="Process">SMT</field>
+        <field name="Minimum Qty">5</field>
+        <field name="Attrition Qty">0</field>
+        <field name="Class">Basic Component</field>
+        <field name="Category">Crystals/Oscillators/Resonators,Crystals</field>
+        <field name="Manufacturer">YXC Crystal Oscillators</field>
+        <field name="Part">X50328MSB2GI</field>
+        <field name="Frequency">8MHz</field>
+        <field name="Frequency Stability">±20ppm</field>
+        <field name="Operating Temperature">-40°C~+85°C</field>
+        <field name="Frequency Tolerance">±10ppm</field>
+        <field name="Crystal Type">SMD Crystal Resonator</field>
+        <field name="Load Capacitance">20pF</field>
+        <field name="Normal Temperature Frequency Tolerance">±10ppm</field>
+        <field name="Type">Surface Mount Crystal</field>
+        <field name="Footprint">PCM_JLCPCB:CRYSTAL-SMD_L5.0-W3.2</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X50328MSB2GI_C115962.pdf</field>
+        <field name="Description">8MHz Surface Mount Crystal 20pF ±10ppm ±20ppm SMD5032 Crystals ROHS</field>
+      </fields>
+      <libsource lib="PCM_JLCPCB-Crystals" part="Crystal, 8MHz, 20pF, ±10ppm" description="8MHz Surface Mount Crystal 20pF ±10ppm ±20ppm SMD5032 Crystals ROHS"/>
+      <property name="Manufacturer_Part_Number" value="X50328MSB2GI"/>
+      <property name="LCSC" value="C115962"/>
+      <property name="Stock" value="389366"/>
+      <property name="Price" value="0.190USD"/>
+      <property name="Process" value="SMT"/>
+      <property name="Minimum Qty" value="5"/>
+      <property name="Attrition Qty" value="0"/>
+      <property name="Class" value="Basic Component"/>
+      <property name="Category" value="Crystals/Oscillators/Resonators,Crystals"/>
+      <property name="Manufacturer" value="YXC Crystal Oscillators"/>
+      <property name="Part" value="X50328MSB2GI"/>
+      <property name="Frequency" value="8MHz"/>
+      <property name="Frequency Stability" value="±20ppm"/>
+      <property name="Operating Temperature" value="-40°C~+85°C"/>
+      <property name="Frequency Tolerance" value="±10ppm"/>
+      <property name="Crystal Type" value="SMD Crystal Resonator"/>
+      <property name="Load Capacitance" value="20pF"/>
+      <property name="Normal Temperature Frequency Tolerance" value="±10ppm"/>
+      <property name="Type" value="Surface Mount Crystal"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Active-Damper-Slave.kicad_sch"/>
+      <property name="ki_keywords" value="C115962"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a78e1c76-1d74-49a4-a6f0-e5751282af86</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>220uF</value>
+      <footprint>Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</footprint>
+      <description>Polarized capacitor</description>
+      <fields>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name"/>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="KiLib_Generator">capacitor/THT/other</field>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value=""/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="KiLib_Generator" value="capacitor/THT/other"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>1763e416-82eb-403e-b37c-df0f310a3cab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>100nF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CC0603KRX7R9BB104</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">YAGEO</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CC0603KRX7R9BB104"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="YAGEO"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>99b07a33-bada-4579-9a9d-4c5b57dfe85a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>100nF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CC0603KRX7R9BB104</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">YAGEO</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CC0603KRX7R9BB104"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="YAGEO"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>e691726f-fadd-490d-8b3e-ff5e86fc6c32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C33">
+      <value>100nF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CC0603KRX7R9BB104</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">YAGEO</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CC0603KRX7R9BB104"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="YAGEO"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>85e6d1eb-6a7a-4d25-9c05-436a132028e1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>100nF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CC0603KRX7R9BB104</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">YAGEO</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CC0603KRX7R9BB104"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="YAGEO"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>876b4349-ba4c-41f8-857e-5511b401fb22</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C35">
+      <value>100nF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CC0603KRX7R9BB104</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">YAGEO</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CC0603KRX7R9BB104"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="YAGEO"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>743216ca-8566-4a67-a8d0-11b5dd743cb5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>0.1uF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CC0603KRX7R9BB104</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">YAGEO</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CC0603KRX7R9BB104"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="YAGEO"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>42de6213-1e57-4847-91c3-9a3adac4a6de</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C42">
+      <value>22uF</value>
+      <footprint>PCM_Capacitor_SMD_AKL:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">CL10A226MQ8NRNC</field>
+        <field name="Availability"/>
+        <field name="Check_prices"/>
+        <field name="Description_1"/>
+        <field name="MF"/>
+        <field name="MP"/>
+        <field name="M_PART_NUMBER"/>
+        <field name="Package"/>
+        <field name="SnapEDA_Link"/>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">Samsung Electro-Mechanics</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C59461</field>
+        <field name="Footprint">PCM_Capacitor_SMD_AKL:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="CL10A226MQ8NRNC"/>
+      <property name="Availability" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="Description_1" value=""/>
+      <property name="MF" value=""/>
+      <property name="MP" value=""/>
+      <property name="M_PART_NUMBER" value=""/>
+      <property name="Package" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="Samsung Electro-Mechanics"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C59461"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>0e24bb06-2505-4241-9668-4291dbff54ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>B5819W SL</value>
+      <footprint>PCM_JLCPCB:D_SOD-123</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--B5819W-SL_C8598.pdf</datasheet>
+      <description>40V 600mV@1A 1A SOD-123 Schottky Diodes ROHS</description>
+      <fields>
+        <field name="Manufacturer_Part_Number">B5819W SL</field>
+        <field name="LCSC">C8598</field>
+        <field name="Stock">668909</field>
+        <field name="Price">0.024USD</field>
+        <field name="Process">SMT</field>
+        <field name="Minimum Qty">20</field>
+        <field name="Attrition Qty">8</field>
+        <field name="Class">Basic Component</field>
+        <field name="Category">Diodes,Schottky Barrier Diodes (SBD)</field>
+        <field name="Manufacturer">Jiangsu Changjing Electronics Technology Co., Ltd.</field>
+        <field name="Part">B5819W SL</field>
+        <field name="Rectified Current">1A</field>
+        <field name="Forward Voltage (Vf@If)">600mV@1A</field>
+        <field name="Reverse Voltage (Vr)">40V</field>
+        <field name="Footprint">PCM_JLCPCB:D_SOD-123</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--B5819W-SL_C8598.pdf</field>
+        <field name="Description">40V 600mV@1A 1A SOD-123 Schottky Diodes ROHS</field>
+      </fields>
+      <libsource lib="JLCPCB-Diodes" part="Schottky,B5819W SL" description="40V 600mV@1A 1A SOD-123 Schottky Diodes ROHS"/>
+      <property name="Manufacturer_Part_Number" value="B5819W SL"/>
+      <property name="LCSC" value="C8598"/>
+      <property name="Stock" value="668909"/>
+      <property name="Price" value="0.024USD"/>
+      <property name="Process" value="SMT"/>
+      <property name="Minimum Qty" value="20"/>
+      <property name="Attrition Qty" value="8"/>
+      <property name="Class" value="Basic Component"/>
+      <property name="Category" value="Diodes,Schottky Barrier Diodes (SBD)"/>
+      <property name="Manufacturer" value="Jiangsu Changjing Electronics Technology Co., Ltd."/>
+      <property name="Part" value="B5819W SL"/>
+      <property name="Rectified Current" value="1A"/>
+      <property name="Forward Voltage (Vf@If)" value="600mV@1A"/>
+      <property name="Reverse Voltage (Vr)" value="40V"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="ki_fp_filters" value="D_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>7396dcb7-8185-4a6d-b1a2-2f020b48095d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC1">
+      <value>LMR51610XFQDBVRQ1</value>
+      <footprint>SOT95P280X145-6N</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/lmr51606-q1.pdf?ts=1731603153685</datasheet>
+      <description>AEC-Q100 qualified  Temperature grade 1: 40C to 125C ambient operating temperature range  Functional Safety-Capable  Documentation available to aid functional safety system design  Configured for rugged industrial applications  4V to 65V input voltage range  Input transient protection up to 70V  0.6A / 1A continuous output current  80ns minimum switching on time  Fixed 400kHz switching frequency  40C to 150C junction temperature range  96% maximum duty cycle  Monotonic start-</description>
+      <fields>
+        <field name="LCSC">C41707191</field>
+        <field name="Height">1.45</field>
+        <field name="Mouser Part Number">595-LMR51610XFQDBRQ1</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LMR51610XFQDBVRQ1?qs=iLKYxzqNS748iUg0IV17HA%3D%3D</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">LMR51610XFQDBVRQ1</field>
+        <field name="Footprint">SOT95P280X145-6N</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lmr51606-q1.pdf?ts=1731603153685</field>
+        <field name="Description">AEC-Q100 qualified  Temperature grade 1: 40C to 125C ambient operating temperature range  Functional Safety-Capable  Documentation available to aid functional safety system design  Configured for rugged industrial applications  4V to 65V input voltage range  Input transient protection up to 70V  0.6A / 1A continuous output current  80ns minimum switching on time  Fixed 400kHz switching frequency  40C to 150C junction temperature range  96% maximum duty cycle  Monotonic start-</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="LMR51610XFQDBVRQ1" description="AEC-Q100 qualified  Temperature grade 1: 40C to 125C ambient operating temperature range  Functional Safety-Capable  Documentation available to aid functional safety system design  Configured for rugged industrial applications  4V to 65V input voltage range  Input transient protection up to 70V  0.6A / 1A continuous output current  80ns minimum switching on time  Fixed 400kHz switching frequency  40C to 150C junction temperature range  96% maximum duty cycle  Monotonic start-"/>
+      <property name="LCSC" value="C41707191"/>
+      <property name="Height" value="1.45"/>
+      <property name="Mouser Part Number" value="595-LMR51610XFQDBRQ1"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LMR51610XFQDBVRQ1?qs=iLKYxzqNS748iUg0IV17HA%3D%3D"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="LMR51610XFQDBVRQ1"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>246dfcaf-04bd-40d7-ba34-d8d00324571e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L2">
+      <value>22uH</value>
+      <footprint>PCM_Inductor_SMD_AKL:L_Taiyo-Yuden_MD-4040</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="Footprint">PCM_Inductor_SMD_AKL:L_Taiyo-Yuden_MD-4040</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>d9c0d97a-0dc9-4593-888a-d7a7a5bdfe4e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>75k</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0603WAF7502T5E</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">UNI-ROYAL(Uniroyal Elec)</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C23242</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0603WAF7502T5E"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="UNI-ROYAL(Uniroyal Elec)"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C23242"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>5ac58ab9-c5b0-413a-853b-62d1d1fcbe59</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>24k</value>
+      <footprint>PCM_Resistor_SMD_AKL:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Sim.Device"/>
+        <field name="Sim.Pins"/>
+        <field name="Manufacturer_Part_Number">0603WAF2402T5E</field>
+        <field name="Current - Rectified"/>
+        <field name="Height"/>
+        <field name="Manufacturer_Name">UNI-ROYAL(Uniroyal Elec)</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Quiescent Current (Iq)"/>
+        <field name="Voltage - DC Reverse(Vr)"/>
+        <field name="Voltage - Forward(Vf@If)"/>
+        <field name="LCSC">C23352</field>
+        <field name="Footprint">PCM_Resistor_SMD_AKL:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sim.Device" value=""/>
+      <property name="Sim.Pins" value=""/>
+      <property name="Manufacturer_Part_Number" value="0603WAF2402T5E"/>
+      <property name="Current - Rectified" value=""/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="UNI-ROYAL(Uniroyal Elec)"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Quiescent Current (Iq)" value=""/>
+      <property name="Voltage - DC Reverse(Vr)" value=""/>
+      <property name="Voltage - Forward(Vf@If)" value=""/>
+      <property name="LCSC" value="C23352"/>
+      <property name="Sheetname" value="Input Filtering"/>
+      <property name="Sheetfile" value="input.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Input Filtering/" tstamps="/fdaff25b-724e-4dc0-9fbb-2712836d5cab/"/>
+      <tstamps>39e7d767-51b8-4709-a039-f02adb3d236c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="Conn_ARM_JTAG_SWD_10">
+      <description>Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface</description>
+      <docs>http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf</docs>
+      <footprints>
+        <fp>PinHeader?2x05?P1.27mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_ARM_JTAG_SWD_10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf</field>
+        <field name="Description">Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VTref" type="power_in"/>
+        <pin num="2" name="SWDIO/TMS" type="bidirectional"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="SWCLK/TCK" type="output"/>
+        <pin num="5" name="GND" type="passive"/>
+        <pin num="6" name="SWO/TDO" type="input"/>
+        <pin num="7" name="KEY" type="no_connect"/>
+        <pin num="8" name="NC/TDI" type="output"/>
+        <pin num="9" name="GNDDetect" type="passive"/>
+        <pin num="10" name="~{RESET}" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="USB_C_Receptacle_USB2.0_16P">
+      <description>USB 2.0-only 16P Type-C Receptacle connector</description>
+      <docs>https://www.usb.org/sites/default/files/documents/usb_type-c.zip</docs>
+      <footprints>
+        <fp>USB*C*Receptacle*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C_Receptacle_USB2.0_16P</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.usb.org/sites/default/files/documents/usb_type-c.zip</field>
+        <field name="Description">USB 2.0-only 16P Type-C Receptacle connector</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="bidirectional"/>
+        <pin num="A6" name="D+" type="bidirectional"/>
+        <pin num="A7" name="D-" type="bidirectional"/>
+        <pin num="A8" name="SBU1" type="bidirectional"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="bidirectional"/>
+        <pin num="B6" name="D+" type="bidirectional"/>
+        <pin num="B7" name="D-" type="bidirectional"/>
+        <pin num="B8" name="SBU2" type="bidirectional"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x04">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C_Small">
+      <description>Unpolarized capacitor, small symbol</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Small</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R_Small">
+      <description>Resistor, small symbol</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_Small</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor, small symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Driver_Motor" part="TMC2209-LA">
+      <description>2-phase stepper motor driver, 256 µSteps, 2.8A peak, 2.0A RMS, VS = 4.75..29V, STEP/DIR and UART interface, VQFN-28</description>
+      <docs>https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2209_datasheet_rev1.09.pdf</docs>
+      <footprints>
+        <fp>*VQFN*5x5mm*P0.5mm*EP3.7*3.7*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TMC2209-LA</field>
+        <field name="Footprint">Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.7x3.7mm_ThermalVias</field>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2209_datasheet_rev1.09.pdf</field>
+        <field name="Description">2-phase stepper motor driver, 256 µSteps, 2.8A peak, 2.0A RMS, VS = 4.75..29V, STEP/DIR and UART interface, VQFN-28</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OB2" type="output"/>
+        <pin num="2" name="~{EN}" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="CPO" type="input"/>
+        <pin num="5" name="CPI" type="input"/>
+        <pin num="6" name="VCP" type="output"/>
+        <pin num="7" name="SPREAD" type="input"/>
+        <pin num="8" name="5VOUT" type="power_out"/>
+        <pin num="9" name="MS1/AD0" type="input"/>
+        <pin num="10" name="MS2/AD1" type="input"/>
+        <pin num="11" name="DIAG" type="output"/>
+        <pin num="12" name="INDEX" type="output"/>
+        <pin num="13" name="CLK" type="input"/>
+        <pin num="14" name="~{PD}/UART" type="bidirectional"/>
+        <pin num="15" name="VCC_IO" type="power_in"/>
+        <pin num="16" name="STEP" type="input"/>
+        <pin num="17" name="VREF" type="passive"/>
+        <pin num="18" name="GND" type="passive"/>
+        <pin num="19" name="DIR" type="input"/>
+        <pin num="20" name="STDBY" type="input"/>
+        <pin num="21" name="OA2" type="output"/>
+        <pin num="22" name="VS" type="power_in"/>
+        <pin num="23" name="BRA" type="input"/>
+        <pin num="24" name="OA1" type="output"/>
+        <pin num="25" name="NC" type="passive"/>
+        <pin num="26" name="OB1" type="output"/>
+        <pin num="27" name="BRB" type="input"/>
+        <pin num="28" name="VS" type="passive"/>
+        <pin num="29" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JLCPCB-Diodes" part="Schottky,B5819W SL">
+      <description>40V 600mV@1A 1A SOD-123 Schottky Diodes ROHS</description>
+      <docs>https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--B5819W-SL_C8598.pdf</docs>
+      <footprints>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">B5819W SL</field>
+        <field name="Footprint">PCM_JLCPCB:D_SOD-123</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--B5819W-SL_C8598.pdf</field>
+        <field name="Description">40V 600mV@1A 1A SOD-123 Schottky Diodes ROHS</field>
+        <field name="LCSC">C8598</field>
+        <field name="Stock">668909</field>
+        <field name="Price">0.024USD</field>
+        <field name="Process">SMT</field>
+        <field name="Minimum Qty">20</field>
+        <field name="Attrition Qty">8</field>
+        <field name="Class">Basic Component</field>
+        <field name="Category">Diodes,Schottky Barrier Diodes (SBD)</field>
+        <field name="Manufacturer">Changjiang Electronics Tech (CJ)</field>
+        <field name="Part">B5819W SL</field>
+        <field name="Rectified Current">1A</field>
+        <field name="Forward Voltage (Vf@If)">600mV@1A</field>
+        <field name="Reverse Voltage (Vr)">40V</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JLCPCB-Diodes" part="Schottky,B5819WS">
+      <description>40V Independent Type 900mV@3A 1A SOD-323 Schottky Diodes ROHS</description>
+      <docs>https://www.lcsc.com/datasheet/lcsc_datasheet_2407291648_MDD-Microdiode-Semiconductor-B5819WS_C64886.pdf</docs>
+      <footprints>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">B5819WS</field>
+        <field name="Footprint">PCM_JLCPCB:D_SOD-323</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2407291648_MDD-Microdiode-Semiconductor-B5819WS_C64886.pdf</field>
+        <field name="Description">40V Independent Type 900mV@3A 1A SOD-323 Schottky Diodes ROHS</field>
+        <field name="LCSC">C64886</field>
+        <field name="Stock">97705</field>
+        <field name="Price">0.019USD</field>
+        <field name="Process">SMT</field>
+        <field name="Minimum Qty">20</field>
+        <field name="Attrition Qty">8</field>
+        <field name="Class">Preferred Component</field>
+        <field name="Category">Diodes,Schottky Barrier Diodes (SBD)</field>
+        <field name="Manufacturer">MDD（Microdiode Electronics）</field>
+        <field name="Part">B5819WS</field>
+        <field name="Rectified Current">1A</field>
+        <field name="Forward Voltage (Vf@If)">900mV@3A</field>
+        <field name="Reverse Voltage (Vr)">40V</field>
+        <field name="Diode Configuration">Independent Type</field>
+        <field name="Reverse Leakage Current (Ir)">1mA@40V</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JLCPCB-MCUs" part="STM32F103C8T6">
+      <description>32Bit, 72MHz, 64KB Flash, 20KB RAM, 2.0-3.6V</description>
+      <docs>https://www.st.com/resource/en/datasheet/stm32f103c8.pdf</docs>
+      <footprints>
+        <fp>LQFP*7x7mm*P0.5mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">STM32F103C8T6</field>
+        <field name="Footprint">PCM_JLCPCB:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/stm32f103c8.pdf</field>
+        <field name="Description">32Bit, 72MHz, 64KB Flash, 20KB RAM, 2.0-3.6V</field>
+        <field name="LCSC">C8734</field>
+        <field name="Price">1.086USD</field>
+        <field name="Stock">207004</field>
+        <field name="Process">SMT</field>
+        <field name="Minimum Qty">1</field>
+        <field name="Attrition Qty">0</field>
+        <field name="Class">Preferred Component</field>
+        <field name="Category">Embedded Processors &amp; Controllers,ST Microelectronics</field>
+        <field name="Manufacturer">STMicroelectronics</field>
+        <field name="Part">STM32F103C8T6</field>
+        <field name="Adc (Bit)">12bit</field>
+        <field name="Low-Voltage Detect">Yes</field>
+        <field name="Universal Serial Bus">Yes</field>
+        <field name="Direct Memory Access">Yes</field>
+        <field name="Watchdog">Yes</field>
+        <field name="Program Storage Size">64KB</field>
+        <field name="Cpu Maximum Speed">72MHz</field>
+        <field name="Gpio Ports Number">37</field>
+        <field name="Internal Oscillator">Yes</field>
+        <field name="Infrared Data Association">Yes</field>
+        <field name="Operating Voltage Range">2V~3.6V</field>
+        <field name="Ram Size">20KB</field>
+        <field name="Cpu Core">ARM-M3</field>
+        <field name="Operating Temperature Range">-40°C~+85°C</field>
+        <field name="Program Memory Type">FLASH</field>
+        <field name="Peripheral/Function">DMA;On-chip temperature sensor;WDT</field>
+        <field name="Low Voltage Detection Threshold">2V~3.6V</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VBAT" type="power_in"/>
+        <pin num="2" name="PC13" type="bidirectional"/>
+        <pin num="3" name="PC14" type="bidirectional"/>
+        <pin num="4" name="PC15" type="bidirectional"/>
+        <pin num="5" name="PD0" type="bidirectional"/>
+        <pin num="6" name="PD1" type="bidirectional"/>
+        <pin num="7" name="NRST" type="input"/>
+        <pin num="8" name="VSSA" type="power_in"/>
+        <pin num="9" name="VDDA" type="power_in"/>
+        <pin num="10" name="PA0" type="bidirectional"/>
+        <pin num="11" name="PA1" type="bidirectional"/>
+        <pin num="12" name="PA2" type="bidirectional"/>
+        <pin num="13" name="PA3" type="bidirectional"/>
+        <pin num="14" name="PA4" type="bidirectional"/>
+        <pin num="15" name="PA5" type="bidirectional"/>
+        <pin num="16" name="PA6" type="bidirectional"/>
+        <pin num="17" name="PA7" type="bidirectional"/>
+        <pin num="18" name="PB0" type="bidirectional"/>
+        <pin num="19" name="PB1" type="bidirectional"/>
+        <pin num="20" name="PB2" type="bidirectional"/>
+        <pin num="21" name="PB10" type="bidirectional"/>
+        <pin num="22" name="PB11" type="bidirectional"/>
+        <pin num="23" name="VSS" type="power_in"/>
+        <pin num="24" name="VDD" type="power_in"/>
+        <pin num="25" name="PB12" type="bidirectional"/>
+        <pin num="26" name="PB13" type="bidirectional"/>
+        <pin num="27" name="PB14" type="bidirectional"/>
+        <pin num="28" name="PB15" type="bidirectional"/>
+        <pin num="29" name="PA8" type="bidirectional"/>
+        <pin num="30" name="PA9" type="bidirectional"/>
+        <pin num="31" name="PA10" type="bidirectional"/>
+        <pin num="32" name="PA11" type="bidirectional"/>
+        <pin num="33" name="PA12" type="bidirectional"/>
+        <pin num="34" name="PA13" type="bidirectional"/>
+        <pin num="35" name="VSS" type="passive"/>
+        <pin num="36" name="VDD" type="power_in"/>
+        <pin num="37" name="PA14" type="bidirectional"/>
+        <pin num="38" name="PA15" type="bidirectional"/>
+        <pin num="39" name="PB3" type="bidirectional"/>
+        <pin num="40" name="PB4" type="bidirectional"/>
+        <pin num="41" name="PB5" type="bidirectional"/>
+        <pin num="42" name="PB6" type="bidirectional"/>
+        <pin num="43" name="PB7" type="bidirectional"/>
+        <pin num="44" name="BOOT0" type="input"/>
+        <pin num="45" name="PB8" type="bidirectional"/>
+        <pin num="46" name="PB9" type="bidirectional"/>
+        <pin num="47" name="VSS" type="passive"/>
+        <pin num="48" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Jumper" part="SolderJumper_2_Bridged">
+      <description>Solder Jumper, 2-pole, closed/bridged</description>
+      <footprints>
+        <fp>SolderJumper*Bridged*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">SolderJumper_2_Bridged</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Solder Jumper, 2-pole, closed/bridged</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Jumper" part="SolderJumper_2_Open">
+      <description>Solder Jumper, 2-pole, open</description>
+      <footprints>
+        <fp>SolderJumper*Open*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">SolderJumper_2_Open</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Solder Jumper, 2-pole, open</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mechanical" part="MountingHole_Pad">
+      <description>Mounting Hole with connection</description>
+      <footprints>
+        <fp>MountingHole*Pad*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole_Pad</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole with connection</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="PCM_JLCPCB-Crystals" part="Crystal, 8MHz, 20pF, ±10ppm">
+      <description>8MHz Surface Mount Crystal 20pF ±10ppm ±20ppm SMD5032 Crystals ROHS</description>
+      <docs>https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X50328MSB2GI_C115962.pdf</docs>
+      <fields>
+        <field name="Reference">X</field>
+        <field name="Value">X50328MSB2GI</field>
+        <field name="Footprint">PCM_JLCPCB:CRYSTAL-SMD_L5.0-W3.2</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X50328MSB2GI_C115962.pdf</field>
+        <field name="Description">8MHz Surface Mount Crystal 20pF ±10ppm ±20ppm SMD5032 Crystals ROHS</field>
+        <field name="LCSC">C115962</field>
+        <field name="Stock">389366</field>
+        <field name="Price">0.190USD</field>
+        <field name="Process">SMT</field>
+        <field name="Minimum Qty">5</field>
+        <field name="Attrition Qty">0</field>
+        <field name="Class">Basic Component</field>
+        <field name="Category">Crystals/Oscillators/Resonators,Crystals</field>
+        <field name="Manufacturer">Yangxing Tech</field>
+        <field name="Part">X50328MSB2GI</field>
+        <field name="Frequency">8MHz</field>
+        <field name="Frequency Stability">±20ppm</field>
+        <field name="Operating Temperature">-40°C~+85°C</field>
+        <field name="Frequency Tolerance">±10ppm</field>
+        <field name="Crystal Type">SMD Crystal Resonator</field>
+        <field name="Load Capacitance">20pF</field>
+        <field name="Normal Temperature Frequency Tolerance">±10ppm</field>
+        <field name="Type">Surface Mount Crystal</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="AS5600-ASOM">
+      <description>IC SENSOR MAG ROTARY 12BIT 8SOIC</description>
+      <docs>https://datasheet.datasheetarchive.com/originals/distributors/DKDS-11/214624.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">AS5600-ASOM</field>
+        <field name="Footprint">SOIC127P600X175-8N</field>
+        <field name="Datasheet">https://datasheet.datasheetarchive.com/originals/distributors/DKDS-11/214624.pdf</field>
+        <field name="Description">IC SENSOR MAG ROTARY 12BIT 8SOIC</field>
+        <field name="Height">1.75</field>
+        <field name="Mouser Part Number">985-AS5600-ASOM</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/ams-OSRAM/AS5600-ASOM?qs=KTMMzrZdriG6aU1h9lJCUQ%3D%3D</field>
+        <field name="Manufacturer_Name">ams OSRAM</field>
+        <field name="Manufacturer_Part_Number">AS5600-ASOM</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD5V" type="passive"/>
+        <pin num="2" name="VDD3V3" type="passive"/>
+        <pin num="3" name="OUT" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="PGO" type="passive"/>
+        <pin num="6" name="SDA" type="passive"/>
+        <pin num="7" name="SCL" type="passive"/>
+        <pin num="8" name="DIR" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="LMR51610XFQDBVRQ1">
+      <description>AEC-Q100 qualified  Temperature grade 1: 40C to 125C ambient operating temperature range  Functional Safety-Capable  Documentation available to aid functional safety system design  Configured for rugged industrial applications  4V to 65V input voltage range  Input transient protection up to 70V  0.6A / 1A continuous output current  80ns minimum switching on time  Fixed 400kHz switching frequency  40C to 150C junction temperature range  96% maximum duty cycle  Monotonic start-</description>
+      <docs>https://www.ti.com/lit/ds/symlink/lmr51606-q1.pdf?ts=1731603153685</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">LMR51610XFQDBVRQ1</field>
+        <field name="Footprint">SOT95P280X145-6N</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lmr51606-q1.pdf?ts=1731603153685</field>
+        <field name="Description">AEC-Q100 qualified  Temperature grade 1: 40C to 125C ambient operating temperature range  Functional Safety-Capable  Documentation available to aid functional safety system design  Configured for rugged industrial applications  4V to 65V input voltage range  Input transient protection up to 70V  0.6A / 1A continuous output current  80ns minimum switching on time  Fixed 400kHz switching frequency  40C to 150C junction temperature range  96% maximum duty cycle  Monotonic start-</field>
+        <field name="Height">1.45</field>
+        <field name="Mouser Part Number">595-LMR51610XFQDBRQ1</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LMR51610XFQDBVRQ1?qs=iLKYxzqNS748iUg0IV17HA%3D%3D</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">LMR51610XFQDBVRQ1</field>
+      </fields>
+      <pins>
+        <pin num="1" name="CB" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="FB" type="passive"/>
+        <pin num="4" name="EN" type="passive"/>
+        <pin num="5" name="VIN" type="passive"/>
+        <pin num="6" name="SW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="SHF-105-01-F-D-TH">
+      <description>Headers &amp; Wire Housings .050" Shrouded Terminal Strip For FFSD</description>
+      <docs>http://suddendocs.samtec.com/prints/shf-1xx-01-x-d-xx-xx-mkt.pdf</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">SHF-105-01-F-D-TH</field>
+        <field name="Footprint">SHF10501FDTH</field>
+        <field name="Datasheet">http://suddendocs.samtec.com/prints/shf-1xx-01-x-d-xx-xx-mkt.pdf</field>
+        <field name="Description">Headers &amp; Wire Housings .050" Shrouded Terminal Strip For FFSD</field>
+        <field name="Height">5.33</field>
+        <field name="Mouser Part Number">200-SHF10501FDTH</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Samtec/SHF-105-01-F-D-TH?qs=%252BZP6%2F%252BtExtAxfUJ5VZZXKA%3D%3D</field>
+        <field name="Manufacturer_Name">SAMTEC</field>
+        <field name="Manufacturer_Part_Number">SHF-105-01-F-D-TH</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="9" name="9" type="passive"/>
+        <pin num="10" name="10" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="TCAN3413DRBR">
+      <description>CAN Interface IC 3.3-V CAN FD transceiver with flexible IO and standby mode</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tcan3413.pdf?ts=1718592096977&amp;ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTCAN3413%253Futm_source%253Dgoogle%2526utm_medium%253Dcpc%2526utm_campaign%253Dasc-int-null-44700045336317218_prodfolderdynamic-cpc-pf-g</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">TCAN3413DRBR</field>
+        <field name="Footprint">SON65P300X300X100-9N-D</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tcan3413.pdf?ts=1718592096977&amp;ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTCAN3413%253Futm_source%253Dgoogle%2526utm_medium%253Dcpc%2526utm_campaign%253Dasc-int-null-44700045336317218_prodfolderdynamic-cpc-pf-g</field>
+        <field name="Description">CAN Interface IC 3.3-V CAN FD transceiver with flexible IO and standby mode</field>
+        <field name="Height">1</field>
+        <field name="Mouser Part Number">595-TCAN3413DRBR</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TCAN3413DRBR?qs=2wMNvWM5ZX64aRv6u22jVg%3D%3D</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">TCAN3413DRBR</field>
+      </fields>
+      <pins>
+        <pin num="1" name="TXD" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="VCC" type="passive"/>
+        <pin num="4" name="RXD" type="passive"/>
+        <pin num="5" name="SHDNVIO" type="passive"/>
+        <pin num="6" name="CANL" type="passive"/>
+        <pin num="7" name="CANH" type="passive"/>
+        <pin num="8" name="STB" type="passive"/>
+        <pin num="9" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Sensor_Motion" part="LSM6DSL">
+      <description>I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, 1.71V to 3.6V VCC</description>
+      <docs>https://www.st.com/resource/en/datasheet/lsm6dsl.pdf</docs>
+      <footprints>
+        <fp>LGA*3x2.5mm*P0.5mm*LayoutBorder3x4y*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LSM6DSL</field>
+        <field name="Footprint">Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/lsm6dsl.pdf</field>
+        <field name="Description">I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, 1.71V to 3.6V VCC</field>
+      </fields>
+      <pins>
+        <pin num="1" name="SDO/SA0" type="bidirectional"/>
+        <pin num="2" name="SDX" type="bidirectional"/>
+        <pin num="3" name="SCX" type="input"/>
+        <pin num="4" name="INT1" type="output"/>
+        <pin num="5" name="VDDIO" type="power_in"/>
+        <pin num="6" name="GND" type="power_in"/>
+        <pin num="7" name="GND" type="passive"/>
+        <pin num="8" name="VDD" type="power_in"/>
+        <pin num="9" name="INT2" type="output"/>
+        <pin num="10" name="NC" type="no_connect"/>
+        <pin num="11" name="NC" type="no_connect"/>
+        <pin num="12" name="CS" type="input"/>
+        <pin num="13" name="SCL" type="input"/>
+        <pin num="14" name="SDA" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switch" part="SW_SPST">
+      <description>Single Pole Single Throw (SPST) switch</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_SPST</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Single Pole Single Throw (SPST) switch</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="Driver_Motor">
+      <uri>${KICAD10_SYMBOL_DIR}/Driver_Motor.kicad_sym</uri>
+    </library>
+    <library logical="JLCPCB-Diodes">
+      <uri>${KICAD10_3RD_PARTY}/symbols/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB-Diodes.kicad_sym</uri>
+    </library>
+    <library logical="JLCPCB-MCUs">
+      <uri>${KICAD10_3RD_PARTY}/symbols/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB-MCUs.kicad_sym</uri>
+    </library>
+    <library logical="Jumper">
+      <uri>${KICAD10_SYMBOL_DIR}/Jumper.kicad_sym</uri>
+    </library>
+    <library logical="Mechanical">
+      <uri>${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym</uri>
+    </library>
+    <library logical="SamacSys_Parts">
+      <uri>G:/My Drive/KiCad Libraries/SamacSys_Parts.kicad_sym</uri>
+    </library>
+    <library logical="Sensor_Motion">
+      <uri>${KICAD10_SYMBOL_DIR}/Sensor_Motion.kicad_sym</uri>
+    </library>
+    <library logical="Switch">
+      <uri>${KICAD10_SYMBOL_DIR}/Switch.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3.3V" class="Default">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="C27" pin="2" pintype="passive"/>
+      <node ref="C28" pin="2" pintype="passive"/>
+      <node ref="C39" pin="2" pintype="passive"/>
+      <node ref="C40" pin="2" pintype="passive"/>
+      <node ref="C42" pin="2" pintype="passive"/>
+      <node ref="IC2" pin="1" pinfunction="VDD5V_1" pintype="passive"/>
+      <node ref="IC2" pin="2" pinfunction="VDD3V3_2" pintype="passive"/>
+      <node ref="IC3" pin="3" pinfunction="VCC_3" pintype="passive"/>
+      <node ref="IC3" pin="5" pinfunction="SHDNVIO_5" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="VTref_1" pintype="power_in"/>
+      <node ref="J3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="L2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R56" pin="2" pintype="passive"/>
+      <node ref="R57" pin="2" pintype="passive"/>
+      <node ref="R58" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VBAT_1" pintype="power_in"/>
+      <node ref="U1" pin="24" pinfunction="VDD_24" pintype="power_in"/>
+      <node ref="U1" pin="36" pinfunction="VDD_36" pintype="power_in"/>
+      <node ref="U1" pin="48" pinfunction="VDD_48" pintype="power_in"/>
+      <node ref="U1" pin="9" pinfunction="VDDA_9" pintype="power_in"/>
+      <node ref="U5" pin="15" pinfunction="VCC_IO_15" pintype="power_in"/>
+      <node ref="U7" pin="12" pinfunction="CS_12" pintype="input"/>
+      <node ref="U7" pin="5" pinfunction="VDDIO_5" pintype="power_in"/>
+      <node ref="U7" pin="8" pinfunction="VDD_8" pintype="power_in"/>
+    </net>
+    <net code="2" name="+12V" class="Default">
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="C33" pin="2" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="C35" pin="2" pintype="passive"/>
+      <node ref="D2" pin="2" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="JP3" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U5" pin="22" pinfunction="VS_22" pintype="power_in"/>
+      <node ref="U5" pin="28" pinfunction="VS_28" pintype="passive"/>
+    </net>
+    <net code="3" name="/AOUT1" class="Default">
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U5" pin="24" pinfunction="OA1_24" pintype="output"/>
+    </net>
+    <net code="4" name="/AOUT2" class="Default">
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U5" pin="21" pinfunction="OA2_21" pintype="output"/>
+    </net>
+    <net code="5" name="/BOUT1" class="Default">
+      <node ref="J2" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U5" pin="26" pinfunction="OB1_26" pintype="output"/>
+    </net>
+    <net code="6" name="/BOUT2" class="Default">
+      <node ref="J2" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="OB2_1" pintype="output"/>
+    </net>
+    <net code="7" name="/CANH_1" class="Default">
+      <node ref="C59" pin="1" pintype="passive"/>
+      <node ref="IC3" pin="7" pinfunction="CANH_7" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R52" pin="2" pintype="passive"/>
+    </net>
+    <net code="8" name="/CANL_1" class="Default">
+      <node ref="C60" pin="2" pintype="passive"/>
+      <node ref="IC3" pin="6" pinfunction="CANL_6" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R55" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/DIR" class="Default">
+      <node ref="U1" pin="17" pinfunction="PA7_17" pintype="bidirectional"/>
+      <node ref="U5" pin="19" pinfunction="DIR_19" pintype="input"/>
+    </net>
+    <net code="10" name="/DIR_ENC" class="Default">
+      <node ref="IC2" pin="8" pinfunction="DIR_8" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="PC14_3" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/INT1" class="Default">
+      <node ref="U7" pin="4" pinfunction="INT1_4" pintype="output"/>
+    </net>
+    <net code="12" name="/INT2" class="Default">
+      <node ref="U7" pin="9" pinfunction="INT2_9" pintype="output"/>
+    </net>
+    <net code="13" name="/Input Filtering/SW" class="Default">
+      <node ref="C41" pin="2" pintype="passive"/>
+      <node ref="IC1" pin="6" pinfunction="SW_6" pintype="passive"/>
+      <node ref="L2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="14" name="/OUT" class="Default">
+      <node ref="IC2" pin="3" pinfunction="OUT_3" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="PA0_10" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="/RXD_1" class="Default">
+      <node ref="IC3" pin="4" pinfunction="RXD_4" pintype="passive"/>
+      <node ref="U1" pin="45" pinfunction="PB8_45" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/SCL" class="Default">
+      <node ref="IC2" pin="7" pinfunction="SCL_7" pintype="passive"/>
+      <node ref="R56" pin="1" pintype="passive"/>
+      <node ref="U1" pin="42" pinfunction="PB6_42" pintype="bidirectional"/>
+      <node ref="U7" pin="13" pinfunction="SCL_13" pintype="input"/>
+    </net>
+    <net code="17" name="/SDA" class="Default">
+      <node ref="IC2" pin="6" pinfunction="SDA_6" pintype="passive"/>
+      <node ref="R57" pin="1" pintype="passive"/>
+      <node ref="U1" pin="43" pinfunction="PB7_43" pintype="bidirectional"/>
+      <node ref="U7" pin="14" pinfunction="SDA_14" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="/STBY_1" class="Default">
+      <node ref="IC3" pin="8" pinfunction="STB_8" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="PA8_29" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="/STDBY_DRV" class="Default">
+      <node ref="U1" pin="16" pinfunction="PA6_16" pintype="bidirectional"/>
+      <node ref="U5" pin="20" pinfunction="STDBY_20" pintype="input"/>
+    </net>
+    <net code="20" name="/STEP" class="Default">
+      <node ref="U1" pin="19" pinfunction="PB1_19" pintype="bidirectional"/>
+      <node ref="U5" pin="16" pinfunction="STEP_16" pintype="input"/>
+    </net>
+    <net code="21" name="/SWCLK/TCK" class="Default">
+      <node ref="J1" pin="4" pinfunction="SWCLK/TCK_4" pintype="output"/>
+      <node ref="J3" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="U1" pin="37" pinfunction="PA14_37" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/SWDIO/TMS" class="Default">
+      <node ref="J1" pin="2" pinfunction="SWDIO/TMS_2" pintype="bidirectional"/>
+      <node ref="J3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="PA13_34" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="/SWO/TDO" class="Default">
+      <node ref="J1" pin="6" pinfunction="SWO/TDO_6" pintype="input"/>
+      <node ref="J3" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="U1" pin="39" pinfunction="PB3_39" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="/TXD_1" class="Default">
+      <node ref="IC3" pin="1" pinfunction="TXD_1" pintype="passive"/>
+      <node ref="U1" pin="46" pinfunction="PB9_46" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="/USB+" class="Default">
+      <node ref="J6" pin="A6" pinfunction="D+_A6" pintype="bidirectional"/>
+      <node ref="J6" pin="B6" pinfunction="D+_B6" pintype="bidirectional"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="PA12_33" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="/USB-" class="Default">
+      <node ref="J6" pin="A7" pinfunction="D-_A7" pintype="bidirectional"/>
+      <node ref="J6" pin="B7" pinfunction="D-_B7" pintype="bidirectional"/>
+      <node ref="U1" pin="32" pinfunction="PA11_32" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/~{EN}_DRV" class="Default">
+      <node ref="R58" pin="1" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="PB11_22" pintype="bidirectional"/>
+      <node ref="U5" pin="2" pinfunction="~{EN}_2" pintype="input"/>
+    </net>
+    <net code="28" name="/~{PD}/UART" class="Default">
+      <node ref="U1" pin="30" pinfunction="PA9_30" pintype="bidirectional"/>
+      <node ref="U5" pin="14" pinfunction="~{PD}/UART_14" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/~{RESET}" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="J1" pin="10" pinfunction="~{RESET}_10" pintype="open_collector"/>
+      <node ref="J3" pin="10" pinfunction="10_10" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="NRST_7" pintype="input"/>
+    </net>
+    <net code="30" name="GND" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="C28" pin="1" pintype="passive"/>
+      <node ref="C29" pin="1" pintype="passive"/>
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="C33" pin="1" pintype="passive"/>
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="C39" pin="1" pintype="passive"/>
+      <node ref="C40" pin="1" pintype="passive"/>
+      <node ref="C42" pin="1" pintype="passive"/>
+      <node ref="C59" pin="2" pintype="passive"/>
+      <node ref="C60" pin="1" pintype="passive"/>
+      <node ref="H5" pin="1" pinfunction="1_1" pintype="input"/>
+      <node ref="H6" pin="1" pinfunction="1_1" pintype="input"/>
+      <node ref="H7" pin="1" pinfunction="1_1" pintype="input"/>
+      <node ref="H8" pin="1" pinfunction="1_1" pintype="input"/>
+      <node ref="IC1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="IC2" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="IC3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="IC3" pin="9" pinfunction="EP_9" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="J1" pin="5" pinfunction="GND_5" pintype="passive"/>
+      <node ref="J1" pin="9" pinfunction="GNDDetect_9" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J3" pin="9" pinfunction="9_9" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="J5" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="J6" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J6" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J6" pin="A8" pinfunction="SBU1_A8" pintype="bidirectional"/>
+      <node ref="J6" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J6" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J6" pin="B8" pinfunction="SBU2_B8" pintype="bidirectional"/>
+      <node ref="J6" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="JP1" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="JP2" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="JP5" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="JP6" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="VSS_23" pintype="power_in"/>
+      <node ref="U1" pin="35" pinfunction="VSS_35" pintype="passive"/>
+      <node ref="U1" pin="47" pinfunction="VSS_47" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="VSSA_8" pintype="power_in"/>
+      <node ref="U5" pin="10" pinfunction="MS2/AD1_10" pintype="input"/>
+      <node ref="U5" pin="11" pinfunction="DIAG_11" pintype="output"/>
+      <node ref="U5" pin="12" pinfunction="INDEX_12" pintype="output"/>
+      <node ref="U5" pin="13" pinfunction="CLK_13" pintype="input"/>
+      <node ref="U5" pin="18" pinfunction="GND_18" pintype="passive"/>
+      <node ref="U5" pin="25" pinfunction="NC_25" pintype="passive"/>
+      <node ref="U5" pin="29" pinfunction="GND_29" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U5" pin="7" pinfunction="SPREAD_7" pintype="input"/>
+      <node ref="U5" pin="9" pinfunction="MS1/AD0_9" pintype="input"/>
+      <node ref="U7" pin="1" pinfunction="SDO/SA0_1" pintype="bidirectional"/>
+      <node ref="U7" pin="2" pinfunction="SDX_2" pintype="bidirectional"/>
+      <node ref="U7" pin="3" pinfunction="SCX_3" pintype="input"/>
+      <node ref="U7" pin="6" pinfunction="GND_6" pintype="power_in"/>
+      <node ref="U7" pin="7" pinfunction="GND_7" pintype="passive"/>
+    </net>
+    <net code="31" name="Net-(D5-Pad2)" class="Default">
+      <node ref="D5" pin="2" pintype="passive"/>
+      <node ref="J6" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J6" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J6" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J6" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+    </net>
+    <net code="32" name="Net-(IC1-CB)" class="Default">
+      <node ref="C41" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="1" pinfunction="CB_1" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(IC1-EN)" class="Default">
+      <node ref="D2" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="4" pinfunction="EN_4" pintype="passive"/>
+      <node ref="IC1" pin="5" pinfunction="VIN_5" pintype="passive"/>
+    </net>
+    <net code="34" name="Net-(IC1-FB)" class="Default">
+      <node ref="IC1" pin="3" pinfunction="FB_3" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="35" name="Net-(IC2-PGO)" class="Default">
+      <node ref="IC2" pin="5" pinfunction="PGO_5" pintype="passive"/>
+      <node ref="JP2" pin="2" pinfunction="B_2" pintype="passive"/>
+    </net>
+    <net code="36" name="Net-(J6-CC1)" class="Default">
+      <node ref="J6" pin="A5" pinfunction="CC1_A5" pintype="bidirectional"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="37" name="Net-(J6-CC2)" class="Default">
+      <node ref="J6" pin="B5" pinfunction="CC2_B5" pintype="bidirectional"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+    </net>
+    <net code="38" name="Net-(JP1-B)" class="Default">
+      <node ref="JP1" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="PB13_26" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="Net-(JP3-A)" class="Default">
+      <node ref="D5" pin="1" pintype="passive"/>
+      <node ref="JP3" pin="1" pinfunction="A_1" pintype="passive"/>
+    </net>
+    <net code="40" name="Net-(JP4-A)" class="Default">
+      <node ref="JP4" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="R55" pin="2" pintype="passive"/>
+    </net>
+    <net code="41" name="Net-(JP4-B)" class="Default">
+      <node ref="JP4" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="R52" pin="1" pintype="passive"/>
+    </net>
+    <net code="42" name="Net-(JP5-B)" class="Default">
+      <node ref="JP5" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="PB14_27" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="Net-(JP6-B)" class="Default">
+      <node ref="JP6" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="PB15_28" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="Net-(U1-BOOT0)" class="Default">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="44" pinfunction="BOOT0_44" pintype="input"/>
+    </net>
+    <net code="45" name="Net-(U1-PD0)" class="Default">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="PD0_5" pintype="bidirectional"/>
+      <node ref="ye1" pin="2" pintype="passive"/>
+    </net>
+    <net code="46" name="Net-(U1-PD1)" class="Default">
+      <node ref="C29" pin="2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="PD1_6" pintype="bidirectional"/>
+      <node ref="ye1" pin="1" pintype="passive"/>
+    </net>
+    <net code="47" name="Net-(U5-5VOUT)" class="Default">
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="U5" pin="8" pinfunction="5VOUT_8" pintype="power_out"/>
+    </net>
+    <net code="48" name="Net-(U5-BRA)" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U5" pin="23" pinfunction="BRA_23" pintype="input"/>
+    </net>
+    <net code="49" name="Net-(U5-BRB)" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U5" pin="27" pinfunction="BRB_27" pintype="input"/>
+    </net>
+    <net code="50" name="Net-(U5-CPI)" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="U5" pin="5" pinfunction="CPI_5" pintype="input"/>
+    </net>
+    <net code="51" name="Net-(U5-CPO)" class="Default">
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="U5" pin="4" pinfunction="CPO_4" pintype="input"/>
+    </net>
+    <net code="52" name="Net-(U5-VCP)" class="Default">
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="U5" pin="6" pinfunction="VCP_6" pintype="output"/>
+    </net>
+    <net code="53" name="unconnected-(J1-KEY-Pad7)" class="Default">
+      <node ref="J1" pin="7" pinfunction="KEY_7" pintype="no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(J1-NC/TDI-Pad8)" class="Default">
+      <node ref="J1" pin="8" pinfunction="NC/TDI_8" pintype="output+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(J3-Pad5)" class="Default">
+      <node ref="J3" pin="5" pinfunction="5_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(J3-Pad7)" class="Default">
+      <node ref="J3" pin="7" pinfunction="7_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(J3-Pad8)" class="Default">
+      <node ref="J3" pin="8" pinfunction="8_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(U1-PA1-Pad11)" class="Default">
+      <node ref="U1" pin="11" pinfunction="PA1_11" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(U1-PA2-Pad12)" class="Default">
+      <node ref="U1" pin="12" pinfunction="PA2_12" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U1-PA3-Pad13)" class="Default">
+      <node ref="U1" pin="13" pinfunction="PA3_13" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U1-PA4-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="PA4_14" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U1-PA5-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="PA5_15" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U1-PA10-Pad31)" class="Default">
+      <node ref="U1" pin="31" pinfunction="PA10_31" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U1-PA15-Pad38)" class="Default">
+      <node ref="U1" pin="38" pinfunction="PA15_38" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U1-PB0-Pad18)" class="Default">
+      <node ref="U1" pin="18" pinfunction="PB0_18" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U1-PB2-Pad20)" class="Default">
+      <node ref="U1" pin="20" pinfunction="PB2_20" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U1-PB4-Pad40)" class="Default">
+      <node ref="U1" pin="40" pinfunction="PB4_40" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(U1-PB5-Pad41)" class="Default">
+      <node ref="U1" pin="41" pinfunction="PB5_41" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(U1-PB10-Pad21)" class="Default">
+      <node ref="U1" pin="21" pinfunction="PB10_21" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U1-PB12-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="PB12_25" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U1-PC13-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="PC13_2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U1-PC15-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="PC15_4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U5-VREF-Pad17)" class="Default">
+      <node ref="U5" pin="17" pinfunction="VREF_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U7-NC-Pad10)" class="Default">
+      <node ref="U7" pin="10" pinfunction="NC_10" pintype="no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U7-NC-Pad11)" class="Default">
+      <node ref="U7" pin="11" pinfunction="NC_11" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

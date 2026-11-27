@@ -1312,16 +1312,16 @@
 		(uuid "0c43e86e-482c-4980-992f-ece64dda6d33")
 	)
 	(junction
+		(at 166.37 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1aff48b6-6736-460d-a0ff-5e07ddc510c0")
+	)
+	(junction
 		(at 154.94 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "408e17d8-2583-4279-86c3-c3bb0c309088")
-	)
-	(junction
-		(at 143.51 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "460c8c15-0600-43d1-997f-e6a1d2290315")
 	)
 	(junction
 		(at 160.02 62.23)
@@ -1382,12 +1382,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "efc5a773-a09f-4467-b191-dc72fd4fcd3a")
-	)
-	(junction
-		(at 143.51 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "feadc5db-3e4c-464e-9bb8-5f997b6c649a")
 	)
 	(wire
 		(pts
@@ -1461,7 +1455,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 83.82) (xy 147.32 83.82)
+			(xy 138.43 83.82) (xy 147.32 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1511,7 +1505,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 96.52) (xy 147.32 96.52)
+			(xy 138.43 96.52) (xy 147.32 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1581,16 +1575,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 83.82) (xy 143.51 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f3f1d19-a9df-43fc-b229-bbb1966aacab")
-	)
-	(wire
-		(pts
 			(xy 158.75 96.52) (xy 154.94 96.52)
 		)
 		(stroke
@@ -1611,6 +1595,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 87.63) (xy 166.37 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75f22c65-cd5b-47dd-88d5-77c77bed3348")
+	)
+	(wire
+		(pts
 			(xy 151.13 83.82) (xy 154.94 83.82)
 		)
 		(stroke
@@ -1618,16 +1612,6 @@
 			(type default)
 		)
 		(uuid "789afd52-c341-401b-9163-4611893ae5cc")
-	)
-	(wire
-		(pts
-			(xy 138.43 83.82) (xy 143.51 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86d9ee96-94cb-4441-b5e5-6e19d8400e03")
 	)
 	(wire
 		(pts
@@ -1651,6 +1635,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 96.52) (xy 158.75 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b726d54-d98e-4059-873a-a493ced8d01b")
+	)
+	(wire
+		(pts
 			(xy 163.83 62.23) (xy 160.02 62.23)
 		)
 		(stroke
@@ -1661,6 +1655,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 92.71) (xy 166.37 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99b28851-346e-4066-bb71-0ac58561a84e")
+	)
+	(wire
+		(pts
 			(xy 134.62 74.93) (xy 129.54 74.93)
 		)
 		(stroke
@@ -1668,26 +1672,6 @@
 			(type default)
 		)
 		(uuid "9fb57971-9a56-4f05-9d91-44451659c6a7")
-	)
-	(wire
-		(pts
-			(xy 138.43 96.52) (xy 143.51 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4b0df18-9763-4489-8fae-a999297b7756")
-	)
-	(wire
-		(pts
-			(xy 143.51 92.71) (xy 143.51 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6bb1698-544f-40b6-87ee-02b9b228d620")
 	)
 	(wire
 		(pts
@@ -1880,7 +1864,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " CL05A106MP5NUNC"
+		(property "Manufacturer_Part_Number" "CL10A226MQ8NRNC"
 			(at 173.99 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2001,7 +1985,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
 			(at 173.99 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -2067,7 +2051,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21122"
+		(property "LCSC" "C59461"
 			(at 172.72 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2306,7 +2290,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT95P280X145-6N"
+		(property "Footprint" "SamacSys_Parts:SOT95P280X145-6N"
 			(at 156.21 157.15 0)
 			(hide yes)
 			(show_name no)
@@ -2338,6 +2322,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C41707191"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -2450,7 +2445,7 @@
 				)
 			)
 		)
-		(property "Value" "22.1k"
+		(property "Value" "24k"
 			(at 127.254 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2516,7 +2511,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
+		(property "Manufacturer_Part_Number" "0603WAF2402T5E"
 			(at 129.54 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2549,7 +2544,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "UNI-ROYAL(Uniroyal Elec)"
 			(at 129.54 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -2615,7 +2610,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23186"
+		(property "LCSC" "C23352"
 			(at 123.19 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2664,7 +2659,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 131.572 54.356 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2730,7 +2725,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " CL05A106MP5NUNC"
+		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
 			(at 134.62 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2851,7 +2846,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 134.62 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -2917,7 +2912,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21122"
+		(property "LCSC" "C14663"
 			(at 133.35 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2965,7 +2960,7 @@
 				)
 			)
 		)
-		(property "Value" "69.8k"
+		(property "Value" "75k"
 			(at 127.254 68.326 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3031,7 +3026,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
+		(property "Manufacturer_Part_Number" "0603WAF7502T5E"
 			(at 129.54 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3064,7 +3059,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "UNI-ROYAL(Uniroyal Elec)"
 			(at 129.54 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -3130,7 +3125,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23186"
+		(property "LCSC" "C23242"
 			(at 123.19 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3218,6 +3213,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "B5819W SL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -3309,7 +3315,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Changjiang Electronics Tech (CJ)"
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
 			(at 162.56 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3402,7 +3408,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22nF"
+		(property "Value" "100nF"
 			(at 157.48 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3468,7 +3474,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " CL05A106MP5NUNC"
+		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
 			(at 158.75 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3589,7 +3595,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 158.75 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -3655,7 +3661,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21122"
+		(property "LCSC" "C14663"
 			(at 157.48 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3782,7 +3788,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22nF"
+		(property "Value" "100nF"
 			(at 149.86 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3848,7 +3854,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " CL05A106MP5NUNC"
+		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
 			(at 151.13 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3969,7 +3975,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 151.13 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -4035,7 +4041,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21122"
+		(property "LCSC" "C14663"
 			(at 149.86 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4084,7 +4090,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22nF"
+		(property "Value" "100nF"
 			(at 153.67 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4150,7 +4156,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " CL05A106MP5NUNC"
+		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
 			(at 154.94 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -4271,7 +4277,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 154.94 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -4337,7 +4343,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21122"
+		(property "LCSC" "C14663"
 			(at 153.67 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4365,7 +4371,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 143.51 90.17 180)
+		(at 166.37 90.17 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4375,7 +4381,7 @@
 		(dnp no)
 		(uuid "99b07a33-bada-4579-9a9d-4c5b57dfe85a")
 		(property "Reference" "C23"
-			(at 142.24 85.09 90)
+			(at 165.1 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4386,8 +4392,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22nF"
-			(at 142.24 91.44 90)
+		(property "Value" "2.2uF"
+			(at 165.1 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4398,7 +4404,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Capacitor_SMD_AKL:C_0603_1608Metric"
-			(at 143.51 90.17 0)
+			(at 166.37 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4409,7 +4415,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 90.17 0)
+			(at 166.37 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4420,7 +4426,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 143.51 90.17 0)
+			(at 166.37 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4431,7 +4437,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 143.51 90.17 0)
+			(at 166.37 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4442,7 +4448,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 143.51 90.17 0)
+			(at 166.37 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4452,8 +4458,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " CL05A106MP5NUNC"
-			(at 143.51 90.17 0)
+		(property "Manufacturer_Part_Number" "CL10A225KB8NNNC"
+			(at 166.37 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4464,7 +4470,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4475,7 +4481,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4486,7 +4492,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4497,7 +4503,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4508,7 +4514,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4519,7 +4525,7 @@
 			)
 		)
 		(property "M_PART_NUMBER" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4530,7 +4536,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4541,7 +4547,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4552,7 +4558,7 @@
 			)
 		)
 		(property "Current - Rectified" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4563,7 +4569,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4573,8 +4579,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
-			(at 143.51 90.17 90)
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4585,7 +4591,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4596,7 +4602,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4607,7 +4613,7 @@
 			)
 		)
 		(property "Quiescent Current (Iq)" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4618,7 +4624,7 @@
 			)
 		)
 		(property "Voltage - DC Reverse(Vr)" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4629,7 +4635,7 @@
 			)
 		)
 		(property "Voltage - Forward(Vf@If)" ""
-			(at 143.51 90.17 90)
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4639,8 +4645,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C21122"
-			(at 142.24 85.09 0)
+		(property "LCSC" "C913904"
+			(at 165.1 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4833,6 +4839,9 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9c0d97a-0dc9-4593-888a-d7a7a5bdfe4e")
+		(property "LCSC" "C22464397" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer_Part_Number" "SFEK4020A-220M-HF" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer_Name" "DDY" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Reference" "L2"
 			(at 167.64 57.15 90)
 			(show_name no)
@@ -4864,7 +4873,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8f4080b47e53018e91d0f2c0edd65292.pdf?productCode=C22464389"
 			(at 167.64 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4875,7 +4884,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "22uH 20%, Isat 2.5A typical / 2.1A lower figure; 1.5A typical thermal current, 4x4x2mm"
 			(at 167.64 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4924,7 +4933,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22nF"
+		(property "Value" "100nF"
 			(at 146.05 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4990,7 +4999,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " CL05A106MP5NUNC"
+		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
 			(at 147.32 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5111,7 +5120,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 147.32 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -5177,7 +5186,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21122"
+		(property "LCSC" "C14663"
 			(at 146.05 85.09 0)
 			(hide yes)
 			(show_name no)
