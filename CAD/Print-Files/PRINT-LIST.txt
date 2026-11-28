@@ -31,3 +31,6 @@ EVC lid gasket: 1
 ADCU-S motor gasket: 4
 
 These are slicer-ready geometry files, not G-code. Slice for your actual X1C and materials. The AMS lid files are native 3MF slicer models; there are no ZIP archives in this folder. Printed sealing and actual purchased hardware still need a physical fit check.
+
+ACCESSORY - BLACK ONLY
+21mm Socket protector: 1. Fits a nominal 28mm OD socket, 58mm long. Sleeve ID28.4mm / OD30.4mm / length58mm, both ends open. Print upright; no supports. This is a PETG slip-fit cover, not a structural part. Dry-fit to your actual socket.

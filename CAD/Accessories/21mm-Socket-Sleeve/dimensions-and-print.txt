@@ -1,0 +1,4 @@
+21mm impact socket protective sleeve
+Socket body: 28mm OD, 58mm long.
+Sleeve bore: 28.4mm (0.2mm radial clearance). Outside: 30.4mm. Wall: 1mm. Length: 58mm. Both ends open; 0.2mm chamfers on all four rim edges.
+Black PETG slip-fit prototype. Print upright as supplied; no supports. Add a brim if needed. Fit depends on actual socket coating and printer calibration. No retention lip is included, so it can slide off for cleaning/replacement. This is a protective cover, not a load-bearing socket component.

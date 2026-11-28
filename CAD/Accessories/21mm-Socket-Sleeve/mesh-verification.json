@@ -1,0 +1,11 @@
+{
+  "units": "mm",
+  "ID_mm": 28.4,
+  "OD_mm": 30.4,
+  "length_mm": 58,
+  "wall_mm": 1,
+  "closed_mesh": true,
+  "volume_mm3": 5321.97711200418,
+  "triangles": 480,
+  "print_file": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\CAD\\Print-Files\\Black only\\21mm_Socket-protector_ID28p4_OD30p4_L58_x1.stl"
+}

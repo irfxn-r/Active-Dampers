@@ -106,5 +106,11 @@
     "copies_to_print": 16,
     "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Slave\\CAD\\Motor-v1\\Print\\05-Motor-compression-spacer-PRINT-4.stl",
     "sha256": "1b5c32c2d5471032a803d2c9d07faa2f8803d665d6f0092b28aa05b40be45363"
+  },
+  {
+    "file": "Black only\\21mm_Socket-protector_ID28p4_OD30p4_L58_x1.stl",
+    "copies_to_print": 1,
+    "source": "CAD/Accessories/21mm-Socket-Sleeve",
+    "sha256": "985d18327d8b29e085d0a188754a550769aa97d6572d4c78dbe0c5342c393220"
   }
 ]
