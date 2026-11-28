@@ -1,0 +1,33 @@
+PRINT FILES - CURRENT REVISION
+
+Each file contains ONE part or one assembled lid. The x-number in its filename tells you how many copies to print for the full vehicle.
+
+BLACK ONLY
+ADCU-D Base: 4
+ADCU-M Base: 1
+ADCU-S Base: 4 - sealed USB wall, current revision
+EVC Base: 1
+ADCU-S Motor spacer: OPTIONAL, 16 individual rings (4 per motor). Use these only if not using equivalent 0.8mm metal compression-stop shims.
+
+BLACK AND TRANSLUCENT
+ADCU-D Lid: 4
+ADCU-M Lid: 1
+ADCU-S Lid: 4
+EVC Lid: 1
+Open each 3MF as one multipart object. Assign black PETG to the lid and translucent/clear PETG to the TRIAC logo. Keep the two material parts aligned. Print orientation is supplied.
+
+TRANSLUCENT ONLY
+ADCU-D rear name: 4
+ADCU-M rear name: 1
+ADCU-S rear name: 4
+EVC rear name: 1
+Print with flat backing on the bed, lettering up. Glue into the case from inside before installing the PCB. Allowances: 0.12mm around letters, 0.2mm around flange edges and a 0.2mm adhesive bed. Dry-fit before gluing.
+
+TPU GASKETS
+ADCU-D lid gasket: 4
+ADCU-M lid gasket: 1
+ADCU-S lid gasket: 4
+EVC lid gasket: 1
+ADCU-S motor gasket: 4
+
+These are slicer-ready geometry files, not G-code. Slice for your actual X1C and materials. The AMS lid files are native 3MF slicer models; there are no ZIP archives in this folder. Printed sealing and actual purchased hardware still need a physical fit check.

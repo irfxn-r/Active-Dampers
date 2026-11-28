@@ -1,0 +1,110 @@
+[
+  {
+    "file": "Black only\\ADCU-D_Base_x4.stl",
+    "copies_to_print": 4,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Daughter\\CAD\\Potted-v2\\Print\\01-Base-PETG.stl",
+    "sha256": "b188ff4c93b80a04d6b940763505a6d9f75f0754d0813ad8c6ee0ffec89043e8"
+  },
+  {
+    "file": "Black and translucent\\ADCU-D_Lid_AMS_x4.3mf",
+    "copies_to_print": 4,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Daughter\\CAD\\Potted-v2\\Print\\02-Lid-black-clear-ALIGNED.3mf",
+    "sha256": "661730905a0b44fb7096c6bf4a03588ed20b8befe6bdfc3339253a89d4454870"
+  },
+  {
+    "file": "Translucent only\\ADCU-D_Rear-name_x4.stl",
+    "copies_to_print": 4,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Daughter\\CAD\\Potted-v2\\Print\\04-Rear-name-CLEAR-PETG-GLUE.stl",
+    "sha256": "f8c8185fff00a1f0a9cd8e8a09d7a8a6df3cbc4d1fdc83550ff6d61538e6403a"
+  },
+  {
+    "file": "TPU gaskets\\ADCU-D_Lid-gasket_x4.stl",
+    "copies_to_print": 4,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Daughter\\CAD\\Potted-v2\\Print\\03-Gasket-TPU.stl",
+    "sha256": "0d3b4c259c73c6be1afa811343308537eecafe23d87d7333e389f93bb75d2f7b"
+  },
+  {
+    "file": "Black only\\ADCU-M_Base_x1.stl",
+    "copies_to_print": 1,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Master\\CAD\\Compact-v2\\Print\\01-Base-PETG.stl",
+    "sha256": "fda9ac854f52f6acf1573472ea816f91001d690060069fd3b50dbe3327621aa8"
+  },
+  {
+    "file": "Black and translucent\\ADCU-M_Lid_AMS_x1.3mf",
+    "copies_to_print": 1,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Master\\CAD\\Compact-v2\\Print\\02-Lid-black-clear-ALIGNED.3mf",
+    "sha256": "03b7f2d0cd3d5f1912a8013a5bb6351cc0ecf6e86338713f0861b6ee5e63bf2d"
+  },
+  {
+    "file": "Translucent only\\ADCU-M_Rear-name_x1.stl",
+    "copies_to_print": 1,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Master\\CAD\\Compact-v2\\Print\\04-Rear-name-CLEAR-PETG-GLUE.stl",
+    "sha256": "9b3cd17652d1a27bfad0f2ce224cfdfd9f3841169b5decaa9d929a95b97e57a4"
+  },
+  {
+    "file": "TPU gaskets\\ADCU-M_Lid-gasket_x1.stl",
+    "copies_to_print": 1,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Master\\CAD\\Compact-v2\\Print\\03-Gasket-TPU.stl",
+    "sha256": "df7c7800eef0046f2f988ec564dc171dc8af52ea12daf15a371d90ef54d1aea2"
+  },
+  {
+    "file": "Black only\\ADCU-S_Base_x4.stl",
+    "copies_to_print": 4,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Slave\\CAD\\Motor-v1\\Print\\01-Base-PETG.stl",
+    "sha256": "f4533688e109ed4c3ad223c98379557be18bc27fedb969d5bcfcf03a5d94e0f1"
+  },
+  {
+    "file": "Black and translucent\\ADCU-S_Lid_AMS_x4.3mf",
+    "copies_to_print": 4,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Slave\\CAD\\Motor-v1\\Print\\02-Lid-black-clear-ALIGNED.3mf",
+    "sha256": "6013fa088dcfb2e83949b879307b333ddfde277472414af14e59910d41016ed6"
+  },
+  {
+    "file": "Translucent only\\ADCU-S_Rear-name_x4.stl",
+    "copies_to_print": 4,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Slave\\CAD\\Motor-v1\\Print\\04-Rear-name-CLEAR-PETG-GLUE.stl",
+    "sha256": "bd40e70e6d262cc4961b675a5d9222a674450be2c3596b75376cac0cd4e9d1a2"
+  },
+  {
+    "file": "TPU gaskets\\ADCU-S_Lid-gasket_x4.stl",
+    "copies_to_print": 4,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Slave\\CAD\\Motor-v1\\Print\\03-Gasket-TPU.stl",
+    "sha256": "a7feccf611a06204348375f262c2a22c7178c8a76595afa382aca3a78663c092"
+  },
+  {
+    "file": "Black only\\EVC_Base_x1.stl",
+    "copies_to_print": 1,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Exhaust-Valve-System\\Exhaust-Valve-Controller\\CAD\\Gasket-v6\\Print\\01-Base-PETG.stl",
+    "sha256": "12d4e23f64dff81e8ecaddb74e1468efcf40ccf5568eef6eb998b8755785b496"
+  },
+  {
+    "file": "Black and translucent\\EVC_Lid_AMS_x1.3mf",
+    "copies_to_print": 1,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Exhaust-Valve-System\\Exhaust-Valve-Controller\\CAD\\Gasket-v6\\Print\\02-Lid-black-clear-ALIGNED.3mf",
+    "sha256": "444d680b1a4b0a93e784ea6ab6a63a418b7f456c5bbb81116797c89c0b45b46e"
+  },
+  {
+    "file": "Translucent only\\EVC_Rear-name_x1.stl",
+    "copies_to_print": 1,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Exhaust-Valve-System\\Exhaust-Valve-Controller\\CAD\\Gasket-v6\\Print\\04-Rear-name-CLEAR-PETG-GLUE.stl",
+    "sha256": "f18bfcfe1479e7d811595c2c9e284a77cb559a9e26295b632c1db35fe74c54e9"
+  },
+  {
+    "file": "TPU gaskets\\EVC_Lid-gasket_x1.stl",
+    "copies_to_print": 1,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Exhaust-Valve-System\\Exhaust-Valve-Controller\\CAD\\Gasket-v6\\Print\\03-Gasket-TPU.stl",
+    "sha256": "0b3e443c15f31d5c75119e3834df618c66798fc09310ba78b4a7edf21369a2f4"
+  },
+  {
+    "file": "TPU gaskets\\ADCU-S_Motor-gasket_x4.stl",
+    "copies_to_print": 4,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Slave\\CAD\\Motor-v1\\Print\\04-Motor-interface-gasket-TPU.stl",
+    "sha256": "bdddefa4b36ebae878f5983dc0851d4301bc1c0c2ff0fb001292d59a57a14967"
+  },
+  {
+    "file": "Black only\\ADCU-S_Motor-spacer_OPTIONAL_x16.stl",
+    "copies_to_print": 16,
+    "source": "C:\\Users\\irfan\\Documents\\Projects\\Active-Dampers\\Slave\\CAD\\Motor-v1\\Print\\05-Motor-compression-spacer-PRINT-4.stl",
+    "sha256": "1b5c32c2d5471032a803d2c9d07faa2f8803d665d6f0092b28aa05b40be45363"
+  }
+]
