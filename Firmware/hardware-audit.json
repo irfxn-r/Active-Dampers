@@ -1,0 +1,290 @@
+{
+  "Slave": {
+    "pcb": "Slave/Active-Damper-Slave.kicad_pcb",
+    "sha256": "11ea194b00a34d35418a866a0b7112a59ea23858d834f4e846f7141371287e2c",
+    "parts": {
+      "J5": {
+        "value": "FL",
+        "footprint": "Connector_Wire:SolderWire-0.5sqmm_1x04_P4.6mm_D0.9mm_OD2.1mm",
+        "pads": {
+          "1": "/CANH_1",
+          "2": "/CANL_1",
+          "3": "GND",
+          "4": "+12V"
+        }
+      },
+      "U5": {
+        "value": "TMC2209-LA",
+        "footprint": "Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.7x3.7mm_ThermalVias",
+        "pads": {
+          "1": "/BOUT2",
+          "2": "/~{EN}_DRV",
+          "3": "GND",
+          "4": "Net-(U5-CPO)",
+          "5": "Net-(U5-CPI)",
+          "6": "Net-(U5-VCP)",
+          "7": "GND",
+          "8": "Net-(U5-5VOUT)",
+          "9": "GND",
+          "10": "GND",
+          "11": "/DIAG",
+          "12": "/INDEX",
+          "13": "GND",
+          "14": "/~{PD}{slash}UART",
+          "15": "+3.3V",
+          "16": "/STEP",
+          "17": "unconnected-(U5-VREF-Pad17)",
+          "18": "GND",
+          "19": "/DIR",
+          "20": "/STDBY_DRV",
+          "21": "/AOUT2",
+          "22": "+12V",
+          "23": "Net-(U5-BRA)",
+          "24": "/AOUT1",
+          "25": "GND",
+          "26": "/BOUT1",
+          "27": "Net-(U5-BRB)",
+          "28": "+12V",
+          "29": "GND"
+        }
+      },
+      "U7": {
+        "value": "LSM6DSVQTR",
+        "footprint": "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",
+        "pads": {
+          "1": "GND",
+          "2": "GND",
+          "3": "GND",
+          "4": "/INT1",
+          "5": "+3.3V",
+          "6": "GND",
+          "7": "GND",
+          "8": "+3.3V",
+          "9": "/INT2",
+          "10": "unconnected-(U7-OCS_Aux-Pad10)",
+          "11": "unconnected-(U7-SDO_Aux-Pad11)",
+          "12": "+3.3V",
+          "13": "/SCL",
+          "14": "/SDA"
+        }
+      },
+      "ye1": {
+        "value": "X50328MSB2GI",
+        "footprint": "PCM_JLCPCB:CRYSTAL-SMD_L5.0-W3.2",
+        "pads": {
+          "1": "Net-(U1-PD1)",
+          "2": "Net-(U1-PD0)"
+        }
+      },
+      "IC3": {
+        "value": "TCAN3413DRBR",
+        "footprint": "SamacSys_Parts:SON65P300X300X100-9N-D",
+        "pads": {
+          "1": "/TXD_1",
+          "2": "GND",
+          "3": "+3.3V",
+          "4": "/RXD_1",
+          "5": "+3.3V",
+          "6": "/CANL_1",
+          "7": "/CANH_1",
+          "8": "/STBY_1",
+          "9": "GND"
+        }
+      },
+      "U1": {
+        "value": "STM32F103C8T6",
+        "footprint": "PCM_JLCPCB:LQFP-48_7x7mm_P0.5mm",
+        "pads": {
+          "1": "+3.3V",
+          "2": "unconnected-(U1-PC13-Pad2)",
+          "3": "/DIR_ENC",
+          "4": "unconnected-(U1-PC15-Pad4)",
+          "5": "Net-(U1-PD0)",
+          "6": "Net-(U1-PD1)",
+          "7": "/~{RESET}",
+          "8": "GND",
+          "9": "+3.3V",
+          "10": "/OUT",
+          "11": "unconnected-(U1-PA1-Pad11)",
+          "12": "unconnected-(U1-PA2-Pad12)",
+          "13": "unconnected-(U1-PA3-Pad13)",
+          "14": "unconnected-(U1-PA4-Pad14)",
+          "15": "unconnected-(U1-PA5-Pad15)",
+          "16": "/STDBY_DRV",
+          "17": "/DIR",
+          "18": "unconnected-(U1-PB0-Pad18)",
+          "19": "/STEP",
+          "20": "/INDEX",
+          "21": "/DIAG",
+          "22": "/~{EN}_DRV",
+          "23": "GND",
+          "24": "+3.3V",
+          "25": "unconnected-(U1-PB12-Pad25)",
+          "26": "Net-(JP1-B)",
+          "27": "Net-(JP5-B)",
+          "28": "Net-(JP6-B)",
+          "29": "/STBY_1",
+          "30": "/~{PD}{slash}UART",
+          "31": "unconnected-(U1-PA10-Pad31)",
+          "32": "/USB-",
+          "33": "/USB+",
+          "34": "/SWDIO{slash}TMS",
+          "35": "GND",
+          "36": "+3.3V",
+          "37": "/SWCLK{slash}TCK",
+          "38": "unconnected-(U1-PA15-Pad38)",
+          "39": "/SWO{slash}TDO",
+          "40": "unconnected-(U1-PB4-Pad40)",
+          "41": "unconnected-(U1-PB5-Pad41)",
+          "42": "/SCL",
+          "43": "/SDA",
+          "44": "Net-(U1-BOOT0)",
+          "45": "/RXD_1",
+          "46": "/TXD_1",
+          "47": "GND",
+          "48": "+3.3V"
+        }
+      },
+      "J4": {
+        "value": "FL",
+        "footprint": "Connector_Wire:SolderWire-0.5sqmm_1x04_P4.6mm_D0.9mm_OD2.1mm",
+        "pads": {
+          "1": "/CANH_1",
+          "2": "/CANL_1",
+          "3": "GND",
+          "4": "+12V"
+        }
+      },
+      "IC2": {
+        "value": "AS5600-ASOM",
+        "footprint": "SamacSys_Parts:SOIC127P600X175-8N",
+        "pads": {
+          "1": "+3.3V",
+          "2": "+3.3V",
+          "3": "/OUT",
+          "4": "GND",
+          "5": "Net-(IC2-PGO)",
+          "6": "/SDA",
+          "7": "/SCL",
+          "8": "/DIR_ENC"
+        }
+      }
+    }
+  },
+  "Daughter": {
+    "pcb": "Daughter/imu_daughter_board/imu_daughter_board.kicad_pcb",
+    "sha256": "40aa3e67f62f2edd5e9541dac77300d84586aabd611a694e199ba1d9ade44a52",
+    "parts": {
+      "J1": {
+        "value": "Conn_01x04",
+        "footprint": "Connector_Wire:SolderWire-0.5sqmm_1x04_P4.6mm_D0.9mm_OD2.1mm",
+        "pads": {
+          "1": "VIN",
+          "2": "/CANP",
+          "3": "/CANN",
+          "4": "GND"
+        }
+      },
+      "U2": {
+        "value": "LSM6DSL",
+        "footprint": "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",
+        "pads": {
+          "1": "Net-(U2-SDO{slash}SA0)",
+          "2": "GND",
+          "3": "GND",
+          "4": "/INT1",
+          "5": "3.3V",
+          "6": "GND",
+          "7": "GND",
+          "8": "3.3V",
+          "9": "/INT2",
+          "10": "unconnected-(U2-NC-Pad10)",
+          "11": "unconnected-(U2-NC-Pad11)",
+          "12": "3.3V",
+          "13": "/SCL",
+          "14": "/SDA"
+        }
+      },
+      "U1": {
+        "value": "STM32F103C8Tx",
+        "footprint": "Package_QFP:LQFP-48_7x7mm_P0.5mm",
+        "pads": {
+          "1": "unconnected-(U1-VBAT-Pad1)",
+          "2": "unconnected-(U1-PC13-Pad2)",
+          "3": "unconnected-(U1-PC14-Pad3)",
+          "4": "unconnected-(U1-PC15-Pad4)",
+          "5": "/RCC_H",
+          "6": "/RCC_L",
+          "7": "/RST",
+          "8": "GND",
+          "9": "3.3V",
+          "10": "unconnected-(U1-PA0-Pad10)",
+          "11": "unconnected-(U1-PA1-Pad11)",
+          "12": "unconnected-(U1-PA2-Pad12)",
+          "13": "Net-(JP4-B)",
+          "14": "Net-(JP3-B)",
+          "15": "Net-(JP2-B)",
+          "16": "unconnected-(U1-PA6-Pad16)",
+          "17": "unconnected-(U1-PA7-Pad17)",
+          "18": "unconnected-(U1-PB0-Pad18)",
+          "19": "unconnected-(U1-PB1-Pad19)",
+          "20": "unconnected-(U1-PB2-Pad20)",
+          "21": "unconnected-(U1-PB10-Pad21)",
+          "22": "unconnected-(U1-PB11-Pad22)",
+          "23": "GND",
+          "24": "3.3V",
+          "25": "unconnected-(U1-PB12-Pad25)",
+          "26": "unconnected-(U1-PB13-Pad26)",
+          "27": "unconnected-(U1-PB14-Pad27)",
+          "28": "unconnected-(U1-PB15-Pad28)",
+          "29": "unconnected-(U1-PA8-Pad29)",
+          "30": "/SHDNVIO",
+          "31": "/STB",
+          "32": "/RXD",
+          "33": "/TXD",
+          "34": "/SWDIO",
+          "35": "GND",
+          "36": "3.3V",
+          "37": "/SWCLK",
+          "38": "unconnected-(U1-PA15-Pad38)",
+          "39": "/SWO",
+          "40": "/INT1",
+          "41": "/INT2",
+          "42": "/SCL",
+          "43": "/SDA",
+          "44": "Net-(U1-BOOT0)",
+          "45": "unconnected-(U1-PB8-Pad45)",
+          "46": "unconnected-(U1-PB9-Pad46)",
+          "47": "GND",
+          "48": "3.3V"
+        }
+      },
+      "IC1": {
+        "value": "TCAN3413DRBR",
+        "footprint": "SamacSys_Parts:SON65P300X300X100-9N-D",
+        "pads": {
+          "1": "/TXD",
+          "2": "GND",
+          "3": "3.3V",
+          "4": "/RXD",
+          "5": "/SHDNVIO",
+          "6": "/CANN",
+          "7": "/CANP",
+          "8": "/STB",
+          "9": "GND"
+        }
+      },
+      "X1": {
+        "value": "SMD3225-4",
+        "footprint": "PCM_Crystal_AKL:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+        "pads": {
+          "1": "/RCC_H",
+          "2": "GND",
+          "3": "/RCC_L",
+          "4": "GND"
+        }
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,30 @@
+{
+  "protocol": 1,
+  "can_bitrate": 250000,
+  "source_sha256": "6ff1821ba49207fd6fe4a9a414376f5171581c7d4d5f5ef9933e28dca31df9b0",
+  "compiler": "arm-none-eabi-gcc.EXE (GNU Tools for STM32 13.3.rel1.20240926-1715) 13.3.1 20240614",
+  "targets": {
+    "slave": {
+      "board": 1,
+      "hse_hz": 8000000,
+      "length": 7368,
+      "crc32": 3584899070,
+      "sha256": "6ad2b6c1c15333f520987c1b9d2a6c137623af1cec72b21afe812d4301be90cd",
+      "factory_address": "0x08000000",
+      "factory_sha256": "28bc5d8d9ddc39912e54ea9c5886ea3903e6e61ad2a8a568e59647c40ff53fd4",
+      "app_address": "0x08002000",
+      "boot_bytes": 3384
+    },
+    "daughter": {
+      "board": 2,
+      "hse_hz": 12000000,
+      "length": 3660,
+      "crc32": 3316606680,
+      "sha256": "2ac78fdb46462e13f77bf56aeddac939810f19c81fc001367b6a0840269bce5d",
+      "factory_address": "0x08000000",
+      "factory_sha256": "f945ce93ab7421e596020dea23214aba67fae3755e22567b07dc84e949730287",
+      "app_address": "0x08002000",
+      "boot_bytes": 3268
+    }
+  }
+}

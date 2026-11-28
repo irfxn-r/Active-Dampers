@@ -1,10 +1,12 @@
-# Slave firmware service plan
+# Slave firmware
+
+The implementation is now in [`../../Firmware`](../../Firmware/README.md): Slave click control/EOL calibration, Daughter IMU telemetry, shared CAN protocol, resident bootloaders, updater, builds and desktop tests. The section below preserves the original service requirements. Hardware validation remains outstanding; see the main firmware README for exact limits and bench procedure.
 
 The installed Slave enclosure now has a continuous wall over USB. The USB connector stays on the PCB for bench access with the lid removed. Normal installed firmware updates are intended to use the private damper CAN network.
 
 ## Current implementation status
 
-This folder records the agreed service architecture; a CAN bootloader and updater have not yet been implemented or hardware-tested. The Slave is STM32F103C8T6. Its factory system-memory bootloader does not provide CAN programming, so CAN updates need a custom flash-resident bootloader. Initial installation and recovery use the existing SWD header with the enclosure open. Keep SWD available; do not seal or pot its contacts.
+The Slave is STM32F103C8T6. Its factory system-memory bootloader does not provide CAN programming, so the implementation uses a custom flash-resident CAN bootloader. Initial installation and recovery use the existing SWD header with the enclosure open. Keep SWD available; do not seal or pot its contacts. Firmware builds and desktop tests do not replace a hardware update/recovery test.
 
 ## Required update behaviour
 
