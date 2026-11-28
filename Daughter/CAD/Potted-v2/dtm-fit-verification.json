@@ -1,0 +1,37 @@
+{
+  "interferences": [
+    {
+      "components": [
+        "ADD2-Base-1",
+        "ADD2-Insert-4"
+      ],
+      "volume_mm3": 5.654866776461668,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADD2-Base-1",
+        "ADD2-Insert-3"
+      ],
+      "volume_mm3": 5.654866776461668,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADD2-Base-1",
+        "ADD2-Insert-1"
+      ],
+      "volume_mm3": 5.654866776461623,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADD2-Base-1",
+        "ADD2-Insert-2"
+      ],
+      "volume_mm3": 5.654866776461623,
+      "expected": true
+    }
+  ],
+  "unexpected": []
+}

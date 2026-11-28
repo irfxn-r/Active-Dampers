@@ -1,0 +1,7 @@
+DAUGHTER HEIGHT CHECK
+
+Current overall case height: 18.4mm (16mm base wall +2.4mm lid).
+Floor: 2.4mm. PCB underside: 4.8mm above the case bottom; board top: 6.4mm.
+J2 programming-header envelope: 6mm above board, to Z12.4mm. User confirmed the header stays fitted. This is a clearance envelope, not a verified manufacturer model of the selected header.
+Clear logo backing extends 0.8mm below the lid, leaving its lowest plane at Z15.2mm and 2.8mm over the header envelope.
+Round potting cup: 11mm outside diameter centred at Z10.5mm, so it reaches the 16mm wall height. The fitted header and this exit geometry set the current package height; shortening it would also require changing the cable exit and confirming the actual header height.

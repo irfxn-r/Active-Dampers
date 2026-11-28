@@ -1,19 +1,19 @@
-CURRENT ENCLOSURES - SEPARATE GLUED MICHROMA REAR NAMES
-
-Combined print bundle: C:\Users\irfan\Documents\Projects\Active-Dampers\CAD\ADCU-EVC-Print-Files.zip
+CURRENT ENCLOSURES WITH ACTUAL DTM HOUSINGS
 
 ADCU-D: C:\Users\irfan\Documents\Projects\Active-Dampers\Daughter\CAD\Potted-v2\Daughter-Final.SLDASM
-Print package: C:\Users\irfan\Documents\Projects\Active-Dampers\Daughter\CAD\Potted-v2\Daughter-Print-files.zip
+STEP: C:\Users\irfan\Documents\Projects\Active-Dampers\Daughter\CAD\Potted-v2\Daughter-Final.STEP
 
 ADCU-M: C:\Users\irfan\Documents\Projects\Active-Dampers\Master\CAD\Compact-v2\AD-Master-Small-Complete.SLDASM
-Print package: C:\Users\irfan\Documents\Projects\Active-Dampers\Master\CAD\Compact-v2\Master-Print-files.zip
+STEP: C:\Users\irfan\Documents\Projects\Active-Dampers\Master\CAD\Compact-v2\AD-Master-Small-Complete.STEP
 
 ADCU-S: C:\Users\irfan\Documents\Projects\Active-Dampers\Slave\CAD\Motor-v1\Slave-Final-v2.SLDASM
-Print package: C:\Users\irfan\Documents\Projects\Active-Dampers\Slave\CAD\Motor-v1\Slave-Print-files.zip
+STEP: C:\Users\irfan\Documents\Projects\Active-Dampers\Slave\CAD\Motor-v1\Slave-Final-v2.STEP
 
 EVC: C:\Users\irfan\Documents\Projects\Exhaust-Valve-System\Exhaust-Valve-Controller\CAD\Gasket-v6\EVC-Final.SLDASM
-Print package: C:\Users\irfan\Documents\Projects\Exhaust-Valve-System\Exhaust-Valve-Controller\CAD\Gasket-v6\EVC-Labelled-Print-files.zip
+STEP: C:\Users\irfan\Documents\Projects\Exhaust-Valve-System\Exhaust-Valve-Controller\CAD\Gasket-v6\EVC-Final.STEP
 
-Lid logos: AMS black + clear PETG. Rear names: separate clear PETG inserts, glued from inside. Gaskets: TPU.
-Letter clearance: 0.12mm per side. Backing edge clearance and adhesive bed: 0.2mm. Tiny stencil bridges retain black letter centres.
-NEMA17 rear drilling and gland dimensions are provisional; verify actual purchased hardware. Daughter 3D reference H4 drill was corrected to match the existing 2.2mm KiCad hole; the actual PCB was not changed.
+Print bundle: C:\Users\irfan\Documents\Projects\Active-Dampers\CAD\ADCU-EVC-Print-Files.zip
+Preview: C:\Users\irfan\Documents\Projects\Active-Dampers\CAD\ADCU-EVC-DTM-Assemblies.png
+
+Master 8-pin; EVC 12-pin with cavity 12 sealed; Slave two 4-pin; Daughter one 4-pin. Harness-DTM/harness-map.json in each case folder records pad mapping and illustrative routes.
+Daughter case remains 18.4mm overall with fitted programming header allowance; see its height-explanation.txt.

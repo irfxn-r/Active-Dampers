@@ -1,0 +1,177 @@
+[
+  {
+    "name": "ADD2-J2-ENVELOPE-1",
+    "min_z_mm": 6.4,
+    "max_z_mm": 12.400000000000002
+  },
+  {
+    "name": "ADD2-L1-ENVELOPE-1",
+    "min_z_mm": 6.400000000000001,
+    "max_z_mm": 10.400000000000002
+  },
+  {
+    "name": "ADD2-C16-ENVELOPE-1",
+    "min_z_mm": 6.400000000000001,
+    "max_z_mm": 9.400000000000002
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/LQFP-48_7x7mm_P0.5mm.step-1",
+    "min_z_mm": 6.395,
+    "max_z_mm": 7.895
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/Q_SOT-23.step-1",
+    "min_z_mm": 6.395,
+    "max_z_mm": 7.595
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/D_SOD-323_1.step-1",
+    "min_z_mm": 6.395,
+    "max_z_mm": 7.505
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0603_1608Metric_1.step-1",
+    "min_z_mm": 6.395,
+    "max_z_mm": 7.195
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0603_1608Metric_1.step-2",
+    "min_z_mm": 6.395,
+    "max_z_mm": 7.195
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y_1.step-1",
+    "min_z_mm": 6.395,
+    "max_z_mm": 7.175
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/Crystal_SMD_3225-4Pin_3.2x2.5mm.step-1",
+    "min_z_mm": 6.395,
+    "max_z_mm": 7.034999999999999
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-2",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-3",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-9",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-4",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-1",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-10",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-12",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-5",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-7",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-8",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-6",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-11",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-17",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-19",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-13",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-18",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-15",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-16",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/C_0402_1005Metric.step-14",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.8950000000000005
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/R_0603_1608Metric_1.step-4",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.845
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/R_0603_1608Metric_1.step-5",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.845
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/R_0603_1608Metric_1.step-3",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.845
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/R_0402_1005Metric_1.step-3",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.744999999999999
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/R_0402_1005Metric_1.step-2",
+    "min_z_mm": 6.395,
+    "max_z_mm": 6.744999999999999
+  },
+  {
+    "name": "ADD2-PCB-1/ADD2-PCB.step-1/Daughter-PCB-reference-1",
+    "min_z_mm": 4.8,
+    "max_z_mm": 6.31
+  }
+]
