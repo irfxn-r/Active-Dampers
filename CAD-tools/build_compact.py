@@ -33,8 +33,8 @@ if SLAVE:
  face(d,W/2,D/2,-.001,0,0,1)
  for x,y in motorxy:local_circle(d,[x,y,0],.0011)
  cut(d,B+.0001,'Four downward potted motor lead passages')
- # USB opening is on the +Y edge. Available model is checked after import.
- face(d,.02855,D+.001,.0095,0,-1,0);rounded(d,[.02855,D,.0095],[1,0,0],[0,0,1],.014,.009,.001);cut(d,.0021,'USB plug step');face(d,.02855,D+.001,.0095,0,-1,0);rounded(d,[.02855,D-.0021,.0095],[1,0,0],[0,0,1],.0104,.0044,.001);cut(d,.0025,'USB throat')
+ # USB remains internal behind a continuous sealed sidewall; service with lid removed.
+
 done(d,'Base')
 # Lid uses the same existing PCB holes, without added edge clamps.
 d=doc();plane(d);rect(d,0,0,W,D);boss(d,T,name='Lid plate');plane(d)

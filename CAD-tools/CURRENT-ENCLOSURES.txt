@@ -17,3 +17,5 @@ Preview: C:\Users\irfan\Documents\Projects\Active-Dampers\CAD\ADCU-EVC-DTM-Assem
 
 Master 8-pin; EVC 12-pin with cavity 12 sealed; Slave two 4-pin; Daughter one 4-pin. Harness-DTM/harness-map.json in each case folder records pad mapping and illustrative routes.
 Daughter case remains 18.4mm overall with fitted programming header allowance; see its height-explanation.txt.
+
+Slave USB opening removed: use the current sealed base in the print bundle. The connector remains internal. Custom CAN updating is planned; firmware is not implemented. See Slave/Firmware/README.md.

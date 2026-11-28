@@ -18,7 +18,7 @@
     },
     {
       "components": [
-        "ADS1-Bolt-4",
+        "ADS1-Bolt-3",
         "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
       ],
       "volume_mm3": 6.263550353094618,
@@ -26,12 +26,22 @@
     },
     {
       "components": [
-        "ADS1-Bolt-3",
+        "ADS1-Bolt-4",
         "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
       ],
       "volume_mm3": 6.263550353094618,
       "expected": true
     }
   ],
-  "unexpected": []
+  "unexpected": [],
+  "USB_external_access": "Removed; continuous 2.4mm sidewall",
+  "PCB_USB_model_max_Y_mm": 38.44,
+  "inner_wall_Y_mm": 39.9,
+  "USB_to_inner_wall_gap_mm": 1.46,
+  "suppressed_features": [
+    "Raised PCB USB throat relief",
+    "Raised PCB USB plug recess relief",
+    "USB throat",
+    "USB plug step"
+  ]
 }
