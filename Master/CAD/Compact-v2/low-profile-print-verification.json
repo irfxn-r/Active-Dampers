@@ -1,0 +1,56 @@
+[
+  {
+    "file": "01-Base-PETG.stl",
+    "triangles": 1824,
+    "nonmanifold_edges": 0,
+    "volume_mm3": 21726.202144796698,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        80.0,
+        56.5,
+        28.5
+      ]
+    ]
+  },
+  {
+    "file": "02-Lid-black-PETG.stl",
+    "triangles": 1890,
+    "nonmanifold_edges": 0,
+    "volume_mm3": 8637.89342509512,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        7.629394551678104e-07
+      ],
+      [
+        56.0,
+        56.5,
+        23.3
+      ]
+    ]
+  },
+  {
+    "file": "02-Logo-clear-PETG.stl",
+    "triangles": 340,
+    "nonmanifold_edges": 0,
+    "volume_mm3": 1939.3587900820628,
+    "bounds_mm": [
+      [
+        10.0,
+        8.499999749694908,
+        -6.86645505343364e-07
+      ],
+      [
+        46.0,
+        47.97249387506112,
+        21.405
+      ]
+    ]
+  }
+]

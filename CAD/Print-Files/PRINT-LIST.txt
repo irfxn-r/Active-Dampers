@@ -34,3 +34,11 @@ These are slicer-ready geometry files, not G-code. Slice for your actual X1C and
 
 ACCESSORY - BLACK ONLY
 21mm Socket protector: 1. Fits a nominal 28mm OD socket, 58mm long. Sleeve ID28.4mm / OD30.4mm / length58mm, both ends open. Print upright; no supports. This is a PETG slip-fit cover, not a structural part. Dry-fit to your actual socket.
+
+
+LOW PROFILE REVISION - UPDATED BASES AND AMS LIDS
+Daughter: 16.1mm body height (was 18.4mm); lid screw shaft 12.0mm.
+Master: 30.9mm body height (was 32.9mm); lid screw shaft 25.0mm.
+Slave: 22.3mm body height (was 24.4mm); lid screw shaft 23.0mm.
+EVC: 34.0mm body height (was 36.4mm); lid screw shaft 27.6mm.
+All quantities and material groups above remain valid. Mounting-ear roots have tapered gussets; Slave motor-mount columns have local screw reinforcement. Re-slice both the base and AMS lid for each enclosure. Gaskets are unchanged. Read each current assembly note for screw trimming/engagement and modelled clearance limits.

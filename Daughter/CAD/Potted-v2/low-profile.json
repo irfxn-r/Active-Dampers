@@ -1,0 +1,73 @@
+{
+  "name": "Daughter",
+  "old_body_height_mm": 18.4,
+  "body_height_mm": 16.1,
+  "seam_height_mm": 13.700000000000001,
+  "lid_plate_mm": 2.4,
+  "gussets": 8,
+  "screw_shaft_mm": 12.0,
+  "shifted_components": [
+    [
+      "ADCU-D-Lid-Screw-12p0mm-2",
+      -2.3
+    ],
+    [
+      "ADD2-Lid-1",
+      -2.3
+    ],
+    [
+      "ADD2-Clear-1",
+      -2.3
+    ],
+    [
+      "ADD2-Gasket-COMPRESSED-1",
+      -2.3
+    ],
+    [
+      "ADCU-D-Lid-Screw-12p0mm-1",
+      -2.3
+    ],
+    [
+      "ADD2-Cable-1",
+      -2.3
+    ],
+    [
+      "ADCU-D-Lid-Screw-12p0mm-3",
+      -2.3
+    ],
+    [
+      "ADCU-D-Lid-Screw-12p0mm-4",
+      -2.3
+    ],
+    [
+      "ADD2-Potting-1",
+      -2.3
+    ],
+    [
+      "DTM2-Daughter-Daughter-01-CANH-1",
+      -2.3
+    ],
+    [
+      "DTM04-4P-1",
+      -2.3
+    ],
+    [
+      "DTM2-Daughter-Daughter-02-CANL-1",
+      -2.3
+    ],
+    [
+      "DTM2-Daughter-Daughter-03-GND-1",
+      -2.3
+    ],
+    [
+      "DTM2-Daughter-Daughter-04-+12V-1",
+      -2.3
+    ],
+    [
+      "DTM04-4P-2",
+      -2.3
+    ]
+  ],
+  "bounds_and_fit": "No unexpected solid interferences",
+  "limiting_clearance_mm": 0.5
+}

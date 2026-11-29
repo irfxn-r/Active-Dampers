@@ -1,0 +1,82 @@
+{
+  "name": "Slave",
+  "old_body_height_mm": 24.400000000000002,
+  "body_height_mm": 22.3,
+  "seam_height_mm": 19.900000000000002,
+  "lid_plate_mm": 2.4,
+  "gussets": 0,
+  "screw_shaft_mm": 23.0,
+  "shifted_components": [
+    [
+      "ADS1-Clear-1",
+      -0.0999999999999994
+    ],
+    [
+      "ADS1-PCB-1",
+      -1.5
+    ],
+    [
+      "ADS1-Lid-1",
+      -0.0999999999999994
+    ],
+    [
+      "ADS1-Gasket-COMPRESSED-1",
+      -0.0999999999999994
+    ],
+    [
+      "ADCU-S-Lid-Screw-23p0mm-1",
+      -2.1
+    ],
+    [
+      "ADS1-Washer-1",
+      -2.1
+    ],
+    [
+      "ADS1-Washer-2",
+      -2.1
+    ],
+    [
+      "ADCU-S-Lid-Screw-23p0mm-2",
+      -2.1
+    ],
+    [
+      "ADCU-S-Lid-Screw-23p0mm-3",
+      -2.1
+    ],
+    [
+      "ADS1-Washer-3",
+      -2.1
+    ],
+    [
+      "ADCU-S-Lid-Screw-23p0mm-4",
+      -2.1
+    ],
+    [
+      "ADS1-Washer-4",
+      -2.1
+    ],
+    [
+      "ADS1-Motor-lead-3",
+      0.0
+    ],
+    [
+      "ADS1-Motor-lead-1",
+      0.0
+    ],
+    [
+      "ADS1-Motor-lead-2",
+      0.0
+    ],
+    [
+      "ADS1-Motor-lead-4",
+      0.0
+    ]
+  ],
+  "bounds_and_fit": "No unexpected solid interferences",
+  "limiting_clearance_mm": 0.5,
+  "capacitor_envelope_height_mm": 12,
+  "pcb_underside_z_mm": 5,
+  "programming_pin_pocket_floor_mm": 1,
+  "programming_pin_floor_gap_mm": 0.59,
+  "encoder_body_floor_gap_mm": 0.765
+}

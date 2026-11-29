@@ -1,0 +1,259 @@
+[
+  {
+    "name": "Daughter",
+    "old_body_height_mm": 18.4,
+    "body_height_mm": 16.1,
+    "seam_height_mm": 13.700000000000001,
+    "lid_plate_mm": 2.4,
+    "gussets": 8,
+    "screw_shaft_mm": 12.0,
+    "shifted_components": [
+      [
+        "ADCU-D-Lid-Screw-12p0mm-2",
+        -2.3
+      ],
+      [
+        "ADD2-Lid-1",
+        -2.3
+      ],
+      [
+        "ADD2-Clear-1",
+        -2.3
+      ],
+      [
+        "ADD2-Gasket-COMPRESSED-1",
+        -2.3
+      ],
+      [
+        "ADCU-D-Lid-Screw-12p0mm-1",
+        -2.3
+      ],
+      [
+        "ADD2-Cable-1",
+        -2.3
+      ],
+      [
+        "ADCU-D-Lid-Screw-12p0mm-3",
+        -2.3
+      ],
+      [
+        "ADCU-D-Lid-Screw-12p0mm-4",
+        -2.3
+      ],
+      [
+        "ADD2-Potting-1",
+        -2.3
+      ],
+      [
+        "DTM2-Daughter-Daughter-01-CANH-1",
+        -2.3
+      ],
+      [
+        "DTM04-4P-1",
+        -2.3
+      ],
+      [
+        "DTM2-Daughter-Daughter-02-CANL-1",
+        -2.3
+      ],
+      [
+        "DTM2-Daughter-Daughter-03-GND-1",
+        -2.3
+      ],
+      [
+        "DTM2-Daughter-Daughter-04-+12V-1",
+        -2.3
+      ],
+      [
+        "DTM04-4P-2",
+        -2.3
+      ]
+    ],
+    "bounds_and_fit": "No unexpected solid interferences",
+    "limiting_clearance_mm": 0.5
+  },
+  {
+    "name": "Master",
+    "old_body_height_mm": 32.9,
+    "body_height_mm": 30.900000000000002,
+    "seam_height_mm": 28.5,
+    "lid_plate_mm": 2.4,
+    "gussets": 4,
+    "screw_shaft_mm": 25.0,
+    "shifted_components": [
+      [
+        "AD-Master-Small-Washer-4",
+        -2.0000000000000004
+      ],
+      [
+        "ADCU-M-Lid-Screw-25p0mm-3",
+        -2.0000000000000004
+      ],
+      [
+        "ADCU-M-Lid-Screw-25p0mm-1",
+        -2.0000000000000004
+      ],
+      [
+        "AD-Master-Small-Washer-2",
+        -2.0000000000000004
+      ],
+      [
+        "AD-Master-Small-Washer-1",
+        -2.0000000000000004
+      ],
+      [
+        "ADCU-M-Lid-Screw-25p0mm-2",
+        -2.0000000000000004
+      ],
+      [
+        "AD-Master-Small-Washer-3",
+        -2.0000000000000004
+      ],
+      [
+        "ADCU-M-Lid-Screw-25p0mm-4",
+        -2.0000000000000004
+      ]
+    ],
+    "bounds_and_fit": "No unexpected solid interferences",
+    "limiting_clearance_mm": 0.2
+  },
+  {
+    "name": "Slave",
+    "old_body_height_mm": 24.400000000000002,
+    "body_height_mm": 22.3,
+    "seam_height_mm": 19.900000000000002,
+    "lid_plate_mm": 2.4,
+    "gussets": 0,
+    "screw_shaft_mm": 23.0,
+    "shifted_components": [
+      [
+        "ADS1-Clear-1",
+        -0.0999999999999994
+      ],
+      [
+        "ADS1-PCB-1",
+        -1.5
+      ],
+      [
+        "ADS1-Lid-1",
+        -0.0999999999999994
+      ],
+      [
+        "ADS1-Gasket-COMPRESSED-1",
+        -0.0999999999999994
+      ],
+      [
+        "ADCU-S-Lid-Screw-23p0mm-1",
+        -2.1
+      ],
+      [
+        "ADS1-Washer-1",
+        -2.1
+      ],
+      [
+        "ADS1-Washer-2",
+        -2.1
+      ],
+      [
+        "ADCU-S-Lid-Screw-23p0mm-2",
+        -2.1
+      ],
+      [
+        "ADCU-S-Lid-Screw-23p0mm-3",
+        -2.1
+      ],
+      [
+        "ADS1-Washer-3",
+        -2.1
+      ],
+      [
+        "ADCU-S-Lid-Screw-23p0mm-4",
+        -2.1
+      ],
+      [
+        "ADS1-Washer-4",
+        -2.1
+      ],
+      [
+        "ADS1-Motor-lead-3",
+        0.0
+      ],
+      [
+        "ADS1-Motor-lead-1",
+        0.0
+      ],
+      [
+        "ADS1-Motor-lead-2",
+        0.0
+      ],
+      [
+        "ADS1-Motor-lead-4",
+        0.0
+      ]
+    ],
+    "bounds_and_fit": "No unexpected solid interferences",
+    "limiting_clearance_mm": 0.5,
+    "capacitor_envelope_height_mm": 12,
+    "pcb_underside_z_mm": 5,
+    "programming_pin_pocket_floor_mm": 1,
+    "programming_pin_floor_gap_mm": 0.59,
+    "encoder_body_floor_gap_mm": 0.765
+  },
+  {
+    "name": "EVC",
+    "old_body_height_mm": 36.4,
+    "body_height_mm": 34.0,
+    "seam_height_mm": 31.6,
+    "lid_plate_mm": 2.4,
+    "gussets": 3,
+    "screw_shaft_mm": 27.599999999999998,
+    "shifted_components": [
+      [
+        "EVC-Lid-Screw-27p6mm-2",
+        -2.3999999999999995
+      ],
+      [
+        "EVC-Lid-Screw-27p6mm-1",
+        -2.3999999999999995
+      ],
+      [
+        "M3-flat-washer-2",
+        -2.3999999999999995
+      ],
+      [
+        "M3-flat-washer-1",
+        -2.3999999999999995
+      ],
+      [
+        "M3-flat-washer-4",
+        -2.3999999999999995
+      ],
+      [
+        "M3-flat-washer-3",
+        -2.3999999999999995
+      ],
+      [
+        "TRIAC-square-clear-1",
+        -2.3999999999999995
+      ],
+      [
+        "TRIAC-v6-grooved-lid-1",
+        -2.3999999999999995
+      ],
+      [
+        "EVC-Lid-Screw-27p6mm-3",
+        -2.3999999999999995
+      ],
+      [
+        "TRIAC-v6-TPU-gasket-COMPRESSED-1",
+        -2.3999999999999995
+      ],
+      [
+        "EVC-Lid-Screw-27p6mm-4",
+        -2.3999999999999995
+      ]
+    ],
+    "bounds_and_fit": "No unexpected solid interferences",
+    "limiting_clearance_mm": 0.5
+  }
+]
