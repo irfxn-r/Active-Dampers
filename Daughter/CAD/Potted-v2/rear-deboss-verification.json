@@ -1,0 +1,26 @@
+{
+  "label": "ADCU-D",
+  "font": "Michroma Regular",
+  "name_style": "integral deboss, no clear insert",
+  "depth_mm": 0.6,
+  "wall_remaining_mm": 1.8,
+  "outline_growth_per_side_mm": 0.15,
+  "suppressed_features": [
+    "Rear identifier backing pocket",
+    "Michroma rear ADCU-D aperture",
+    "Glue fit Michroma rear ADCU-D",
+    "Glue recess - 0.2mm adhesive bed and edge clearance"
+  ],
+  "suppressed_components": [
+    "Daughter-Michroma-Rear-Clear-1",
+    "Daughter-Michroma-Rear-Glue-1"
+  ],
+  "solid_bodies": 1,
+  "nonmanifold_edges": 0,
+  "volume_mm3": 10832.241102761545,
+  "bounds_mm": [
+    55.5,
+    53.84269613772631,
+    16.0
+  ]
+}

@@ -16,3 +16,5 @@ __pycache__/
 *.kicad_prl
 _norton_/
 Firmware/build/
+# Local recovery copies before converting clear rear names to debosses
+**/Before-debossed-names/

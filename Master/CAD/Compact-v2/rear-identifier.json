@@ -1,33 +1,28 @@
 {
   "label": "ADCU-M",
   "font": "Michroma Regular",
-  "width_mm": 40,
-  "height_mm": 5.2372473028176385,
-  "insert_part": "Master-Michroma-Rear-Glue",
-  "transform": [
-    -1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    1.0,
-    0.0,
-    0.028,
-    0.0541,
-    0.018,
-    1.0,
-    0.0,
-    0.0,
-    0.0
+  "name_style": "integral deboss, no clear insert",
+  "depth_mm": 0.6,
+  "wall_remaining_mm": 1.8,
+  "outline_growth_per_side_mm": 0.15,
+  "suppressed_features": [
+    "Rear identifier backing pocket",
+    "Michroma rear ADCU-M aperture",
+    "Glue fit Michroma rear ADCU-M",
+    "Glue recess - 0.2mm adhesive bed and edge clearance"
   ],
-  "wall_mm": 2.4,
-  "backing_mm": 0.6,
+  "suppressed_components": [
+    "Master-Michroma-Rear-Glue-1",
+    "Master-Michroma-Rear-Clear-1"
+  ],
+  "solid_bodies": 1,
+  "nonmanifold_edges": 0,
+  "volume_mm3": 21654.014705087506,
+  "bounds_mm": [
+    80.0,
+    56.5,
+    28.5
+  ],
   "side": "+Y",
-  "assembly_method": "Separate clear insert glued from inside",
-  "letter_clearance_per_side_mm": 0.12,
-  "plate_edge_clearance_mm": 0.2,
-  "adhesive_bed_mm": 0.2,
-  "stencil_bridges": 2
+  "assembly_method": "Integral deboss in black base; no insert"
 }

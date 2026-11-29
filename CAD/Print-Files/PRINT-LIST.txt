@@ -16,12 +16,12 @@ ADCU-S Lid: 4
 EVC Lid: 1
 Open each 3MF as one multipart object. Assign black PETG to the lid and translucent/clear PETG to the TRIAC logo. Keep the two material parts aligned. Print orientation is supplied.
 
-TRANSLUCENT ONLY
-ADCU-D rear name: 4
-ADCU-M rear name: 1
-ADCU-S rear name: 4
-EVC rear name: 1
-Print with flat backing on the bed, lettering up. Glue into the case from inside before installing the PCB. Allowances: 0.12mm around letters, 0.2mm around flange edges and a 0.2mm adhesive bed. Dry-fit before gluing.
+SIDE / REAR NAMES
+ADCU-M, ADCU-D, ADCU-S and EVC names are now integral debosses in the black bases.
+No separate translucent name inserts or glue are needed. Names are recessed 0.6mm;
+the 2.4mm wall retains 1.8mm beneath the lettering. Michroma strokes are widened
+0.15mm per side, and no stencil bridges/through-wall letter gaps remain.
+Use the updated Black only base STL files. Clear lid TRIAC logos remain unchanged.
 
 TPU GASKETS
 ADCU-D lid gasket: 4
