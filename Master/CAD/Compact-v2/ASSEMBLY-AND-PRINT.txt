@@ -10,10 +10,11 @@ CURRENT LETTERING REVISION - INTEGRAL DEBOSSED REAR NAME
 Base: use 01-Base-PETG.stl in black PETG, floor on bed. Rear Michroma names are recessed 0.6mm into the 2.4mm wall; 1.8mm wall remains. Original closed letters are restored without stencil gaps, and outlines are widened 0.15mm per side. No through-wall lettering, backing recess or separate name insert is needed. No glue is needed for the names. Lid logos remain AMS black/clear using the existing aligned lid 3MF. Other hardware, gaskets and fit requirements remain as described above.
 
 
+
 LOW PROFILE REVISION - CURRENT GEOMETRY
 Body height: 30.9mm, previously 32.9mm (excluding motor/harness).
 Lid plate: 2.4mm. Existing gasket footprint/groove is retained.
-Lid screw shaft: 25.0mm, as modelled in the current assembly. This replaces the earlier lid screw length in the notes above. Confirm engagement on actual hardware before assembly.
+Lid screws: four stock M3x25 socket-cap screws per enclosure. No screw cutting or custom screw spacers are required. This replaces earlier lid screw lengths. Confirm engagement on actual hardware before assembly.
 Use updated 01-Base-PETG.stl in black PETG and 02-Lid-black-clear-ALIGNED.3mf for the AMS lid. Clear TRIAC logo and debossed rear name are retained. Keep the two lid parts aligned. Gaskets are unchanged and printed separately in TPU.
 Four tapered ear-root gussets retain flat M4 washer seats. Lid is thinner with local 4mm-deep screw reinforcement. M16 gland and its local ceiling pocket remain; this sets the minimum height. Use M3x25 lid screws, with 3.2mm modelled insert engagement.
 All clearances are to current CAD models/envelopes. Verify real capacitors, fitted header, gland and printed fit before installation; no strength or sealing rating is inferred from the geometry check.

@@ -41,5 +41,8 @@
     ]
   ],
   "bounds_and_fit": "No unexpected solid interferences",
-  "limiting_clearance_mm": 0.2
+  "limiting_clearance_mm": 0.2,
+  "standard_screws": true,
+  "screw_spec": "M3x25",
+  "screw_cutting_required": false
 }

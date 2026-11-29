@@ -3,7 +3,7 @@
     "file": "01-Base-PETG.stl",
     "triangles": 2400,
     "nonmanifold_edges": 0,
-    "volume_mm3": 10938.825955633372,
+    "volume_mm3": 10916.028591704702,
     "bounds_mm": [
       [
         0.0,
@@ -21,7 +21,7 @@
     "file": "02-Lid-black-PETG.stl",
     "triangles": 1788,
     "nonmanifold_edges": 0,
-    "volume_mm3": 4317.379612489408,
+    "volume_mm3": 4310.878250585253,
     "bounds_mm": [
       [
         0.0,

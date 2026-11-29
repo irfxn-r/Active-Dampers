@@ -10,6 +10,8 @@ TOOLS=Path(__file__).resolve().parent;projects=TOOLS.parents[1];NAME=sys.argv[1]
 tree=ast.parse((TOOLS/'glue_rear.py').read_text())
 cases=next(ast.literal_eval(n.value) for n in tree.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='cases' for t in n.targets))
 cfg=cases[NAME];R=projects/cfg[0]
+if (R/'standard-screws.json').exists():
+    raise SystemExit('Stock screw conversion is already applied. Do not rerun the earlier height migration: edit the current native model while retaining the standard screw seats.')
 helper=projects/'Exhaust-Valve-System/Exhaust-Valve-Controller/CAD/Square-v4/build_square.py'
 __file__=str(helper);exec(helper.read_text().split('for name in [')[0],globals());ROOT=R
 folder,bn,ln,cn,an,label,W,D,oldH,side,Z=cfg

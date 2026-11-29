@@ -10,7 +10,7 @@
     },
     {
       "components": [
-        "ADCU-S-Lid-Screw-23p0mm-1",
+        "ADCU-S-Lid-Screw-20mm-STOCK-1",
         "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
       ],
       "volume_mm3": 6.479534848028933,
@@ -18,7 +18,7 @@
     },
     {
       "components": [
-        "ADCU-S-Lid-Screw-23p0mm-2",
+        "ADCU-S-Lid-Screw-20mm-STOCK-2",
         "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
       ],
       "volume_mm3": 6.479534848028933,
@@ -26,7 +26,7 @@
     },
     {
       "components": [
-        "ADCU-S-Lid-Screw-23p0mm-3",
+        "ADCU-S-Lid-Screw-20mm-STOCK-4",
         "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
       ],
       "volume_mm3": 6.479534848028914,
@@ -34,7 +34,7 @@
     },
     {
       "components": [
-        "ADCU-S-Lid-Screw-23p0mm-4",
+        "ADCU-S-Lid-Screw-20mm-STOCK-3",
         "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
       ],
       "volume_mm3": 6.479534848028914,

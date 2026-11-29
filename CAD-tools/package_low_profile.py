@@ -32,6 +32,10 @@ summaries=[]
 for idx,name in enumerate(['Daughter','Master','Slave','EVC']):
     cfg=cases[name];R=projects/cfg[0];label=cfg[5];P=R/'Print'
     q=json.loads((R/'low-profile.json').read_text());fit=json.loads((R/'low-profile-fit.json').read_text());assert not fit['unexpected'],(name,fit['unexpected'])
+    assert q['screw_shaft_mm']=={'Daughter':12,'Master':25,'Slave':20,'EVC':25}[name],(name,'stock screw conversion incomplete')
+    q['standard_screws']=True
+    q['screw_spec']=('M2' if name=='Daughter' else 'M3')+'x'+str(int(q['screw_shaft_mm']))
+    q['screw_cutting_required']=False
     q['bounds_and_fit']='No unexpected solid interferences'
     q['limiting_clearance_mm']={'Daughter':.5,'Master':.2,'Slave':.5,'EVC':.5}[name]
     parts=[];bounds={}
@@ -74,17 +78,17 @@ for idx,name in enumerate(['Daughter','Master','Slave','EVC']):
     if name=='Master':
         text=text.replace('56 x56.5 x32.9mm','56 x56.5 x30.9mm').replace('four M3x28 socket screws','four M3x25 socket screws').replace('Trim M3x30 screws to 28mm if suitable 28mm screws are unavailable; deburr and check engagement before installing.','Use M3x25 lid screws and check actual engagement before installing.')
     if name=='Slave':
-        text=text.replace('42.3 x42.3 x24.4mm','42.3 x42.3 x22.3mm').replace('PCB underside height is 6.5mm','PCB underside height is 5mm').replace('Four M3x25 screws and','Four M3 lid screws with 23mm shafts and')
+        text=text.replace('42.3 x42.3 x24.4mm','42.3 x42.3 x22.3mm').replace('PCB underside height is 6.5mm','PCB underside height is 5mm').replace('Four M3x25 screws and','Four M3x20 socket screws and').replace('Four M3 lid screws with 23mm shafts and','Four M3x20 socket screws and')
     text+=f'''\nLOW PROFILE REVISION - CURRENT GEOMETRY
 Body height: {q['body_height_mm']:.1f}mm, previously {q['old_body_height_mm']:.1f}mm (excluding motor/harness).
 Lid plate: {q['lid_plate_mm']:.1f}mm. Existing gasket footprint/groove is retained.
-Lid screw shaft: {q['screw_shaft_mm']:.1f}mm, as modelled in the current assembly. This replaces the earlier lid screw length in the notes above. Confirm engagement on actual hardware before assembly.
+Lid screws: four stock {q['screw_spec']} socket-cap screws per enclosure. No screw cutting or custom screw spacers are required. This replaces earlier lid screw lengths. Confirm engagement on actual hardware before assembly.
 Use updated 01-Base-PETG.stl in black PETG and 02-Lid-black-clear-ALIGNED.3mf for the AMS lid. Clear TRIAC logo and debossed rear name are retained. Keep the two lid parts aligned. Gaskets are unchanged and printed separately in TPU.
 '''
     if name=='Daughter':text+='Eight tapered ear-root gussets and widened root feet keep the full M4 slot/washer travel clear. Fitted 6mm programming-header envelope retained, 0.5mm modelled clearance to clear backing. Potted cable exit and external harness lowered 2.3mm. Use M2x12 lid screws.\n'
     if name=='Master':text+='Four tapered ear-root gussets retain flat M4 washer seats. Lid is thinner with local 4mm-deep screw reinforcement. M16 gland and its local ceiling pocket remain; this sets the minimum height. Use M3x25 lid screws, with 3.2mm modelled insert engagement.\n'
-    if name=='Slave':text+='The Slave mounts through its four motor-pattern columns, without external ears. Local screw-seat bosses reinforce these columns; the 2.4mm lid saves height. Trim M3x25 screws to a 23mm shaft as modelled; actual rear-cover threading remains provisional. PCB underside is lowered to 5mm; a local programming-pin pocket retains 1mm of sealed floor, with 0.59mm pin-tail clearance and 0.765mm encoder-body clearance to the normal floor. Motor-wire reference tails move with the PCB. Sealed USB wall, two potted bus exits and motor gasket remain. C21 uses a 12mm-high clearance envelope from its footprint description rather than the shorter generic STEP body, giving 0.5mm clearance to the clear backing. Confirm actual capacitor height and motor-magnet/encoder gap before assembly. The amber clearance envelope is not a printed part.\n'
-    if name=='EVC':text+='Mounting-ear gussets retain flat seats for 12mm OD M4 washers and full slot travel. The USB-side ear uses one double-thickness web to keep the plug approach open. A local lid/clear-backing pocket gives 0.5mm gland-nut clearance and leaves 1mm black roof. LED guides were shortened to preserve their original 0.8mm LED gap. Trim M3x30 lid screws to 27.6mm shafts as modelled.\n'
+    if name=='Slave':text+='The Slave mounts through its four motor-pattern columns, without external ears. Use stock M3x20 lid screws and the existing flat washers. Screw seats are 3mm deeper with 7mm local reinforcement and 2.8mm retained seat floors, preserving motor-thread engagement without taller housing or custom spacers. Actual rear-cover threading remains provisional. PCB underside is lowered to 5mm; a local programming-pin pocket retains 1mm of sealed floor, with 0.59mm pin-tail clearance and 0.765mm encoder-body clearance to the normal floor. Sealed USB wall, two potted bus exits and motor gasket remain. C21 uses a 12mm-high clearance envelope from its footprint description rather than the shorter generic STEP body, giving 0.5mm clearance to the clear backing. Confirm actual capacitor height and motor-magnet/encoder gap before assembly. The amber clearance envelope is not a printed part.\n'
+    if name=='EVC':text+='Mounting-ear gussets retain flat seats for 12mm OD M4 washers and full slot travel. The USB-side ear uses one double-thickness web to keep the plug approach open. A local lid/clear-backing pocket gives 0.5mm gland-nut clearance and leaves 1mm black roof. LED guides retain their original 0.8mm LED gap. Use stock M3x25 lid screws and the existing flat washers. Seats are 2.6mm deeper with 6.6mm local reinforcement and 2.8mm retained seat floors; no screw trimming, extra spacers or taller enclosure is required.\n'
     text+='All clearances are to current CAD models/envelopes. Verify real capacitors, fitted header, gland and printed fit before installation; no strength or sealing rating is inferred from the geometry check.\n'
     note.write_text(text)
     archive=R/('EVC-Labelled-Print-files.zip' if name=='EVC' else name+'-Print-files.zip')
@@ -108,8 +112,29 @@ for row in manifest:
 (handoff/'file-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 notes=handoff/'PRINT-LIST.txt';s=notes.read_text().split('LOW PROFILE REVISION')[0]
 s+='\nLOW PROFILE REVISION - UPDATED BASES AND AMS LIDS\n'
-for q in summaries:s+=f"{q['name']}: {q['body_height_mm']:.1f}mm body height (was {q['old_body_height_mm']:.1f}mm); lid screw shaft {q['screw_shaft_mm']:.1f}mm.\n"
-s+='All quantities and material groups above remain valid. Mounting-ear roots have tapered gussets; Slave motor-mount columns have local screw reinforcement. Re-slice both the base and AMS lid for each enclosure. Gaskets are unchanged. Read each current assembly note for screw trimming/engagement and modelled clearance limits.\n';notes.write_text(s)
+for q in summaries:s+=f"{q['name']}: {q['body_height_mm']:.1f}mm body height (was {q['old_body_height_mm']:.1f}mm); four stock {q['screw_spec']} socket-cap lid screws per enclosure.\n"
+s+='No lid screws need cutting. Full-vehicle lid screw quantities: 16 M2x12, 16 M3x20, 8 M3x25. Use the existing 6mm OD M3 flat washers on Slaves and 7mm OD M3 flat washers on Master/EVC. Threaded inserts remain as specified. All print quantities and material groups above remain valid. Re-slice both base and AMS lid for the Slave and EVC because the local screw-seat geometry changed. Gaskets are unchanged. Read each current assembly note for engagement and modelled clearance limits.\n';notes.write_text(s)
+(handoff/'HARDWARE.txt').write_text('''STOCK LID HARDWARE - NO SCREW CUTTING
+
+Use metric socket-cap screws. Length is measured UNDER the head.
+
+ADCU-D Daughter: four M2x12 per enclosure; 16 for four Daughters.
+ADCU-S Slave: four M3x20 per enclosure; 16 for four Slaves.
+ADCU-M Master: four M3x25 for one Master.
+EVC: four M3x25 for one EVC.
+
+TOTAL: 16 M2x12, 16 M3x20, 8 M3x25 socket-cap screws.
+
+Slave lid washers: M3, 6mm outside diameter, existing 0.5mm modelled thickness; 16 total.
+Master/EVC lid washers: M3, 7mm outside diameter, existing 0.5mm modelled thickness; 8 total.
+Existing threaded inserts remain unchanged. No extra lid screw spacers are required.
+The Slave's existing motor-interface gasket compression stops remain separate parts.
+
+Use the UPDATED Slave and EVC bases and aligned AMS lid files; earlier prints had shallower screw seats.
+Housing heights and gasket geometry are unchanged by this screw-length revision.
+External M4 mounting screw lengths depend on the vehicle bracket/hub stack.
+The NEMA17 rear-cover thread pattern/depth remains provisional; confirm on the actual motor.
+''')
 sheet.save(projects/'Active-Dampers/CAD/ADCU-EVC-Low-Profile.png')
 (projects/'Active-Dampers/CAD/low-profile-summary.json').write_text(json.dumps(summaries,indent=2)+'\n')
 aggregate=projects/'Active-Dampers/CAD/ADCU-EVC-Print-Files.zip'

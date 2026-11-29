@@ -1,0 +1,45 @@
+{
+  "interferences": [
+    {
+      "components": [
+        "ADS1-C21-12mm-ENVELOPE-1",
+        "ADS1-PCB-1/ADS1-PCB.step-1/CP_Radial_D8.0mm_P3.50mm_1.step-1"
+      ],
+      "volume_mm3": 388.6636756727828,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADCU-S-Lid-Screw-20mm-STOCK-1",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.479534848028933,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADCU-S-Lid-Screw-20mm-STOCK-2",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.479534848028933,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADCU-S-Lid-Screw-20mm-STOCK-4",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.479534848028914,
+      "expected": true
+    },
+    {
+      "components": [
+        "ADCU-S-Lid-Screw-20mm-STOCK-3",
+        "ADS1-NEMA17-Model-1/ADS1-Motor-Rear-1"
+      ],
+      "volume_mm3": 6.479534848028914,
+      "expected": true
+    }
+  ],
+  "unexpected": []
+}

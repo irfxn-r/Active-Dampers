@@ -1,0 +1,12 @@
+{
+  "thread": "M3",
+  "length_mm": 20,
+  "quantity": 4,
+  "cutting_required": false,
+  "head": "socket cap",
+  "washer": "existing flat washer",
+  "housing_height_unchanged_mm": 22.3,
+  "seat_floor_mm": 2.8,
+  "head_recess_below_outer_face_mm": 3.1,
+  "unexpected_interferences": 0
+}

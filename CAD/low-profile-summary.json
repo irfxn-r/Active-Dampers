@@ -70,7 +70,10 @@
       ]
     ],
     "bounds_and_fit": "No unexpected solid interferences",
-    "limiting_clearance_mm": 0.5
+    "limiting_clearance_mm": 0.5,
+    "standard_screws": true,
+    "screw_spec": "M2x12",
+    "screw_cutting_required": false
   },
   {
     "name": "Master",
@@ -115,7 +118,10 @@
       ]
     ],
     "bounds_and_fit": "No unexpected solid interferences",
-    "limiting_clearance_mm": 0.2
+    "limiting_clearance_mm": 0.2,
+    "standard_screws": true,
+    "screw_spec": "M3x25",
+    "screw_cutting_required": false
   },
   {
     "name": "Slave",
@@ -124,7 +130,7 @@
     "seam_height_mm": 19.900000000000002,
     "lid_plate_mm": 2.4,
     "gussets": 0,
-    "screw_shaft_mm": 23.0,
+    "screw_shaft_mm": 20,
     "shifted_components": [
       [
         "ADS1-Clear-1",
@@ -197,7 +203,14 @@
     "pcb_underside_z_mm": 5,
     "programming_pin_pocket_floor_mm": 1,
     "programming_pin_floor_gap_mm": 0.59,
-    "encoder_body_floor_gap_mm": 0.765
+    "encoder_body_floor_gap_mm": 0.765,
+    "standard_screws": true,
+    "counterbore_depth_mm": 6.6,
+    "screw_reinforcement_depth_mm": 7.0,
+    "base_boss_pocket_depth_mm": 7.2,
+    "retained_seat_floor_mm": 2.8,
+    "screw_spec": "M3x20",
+    "screw_cutting_required": false
   },
   {
     "name": "EVC",
@@ -206,7 +219,7 @@
     "seam_height_mm": 31.6,
     "lid_plate_mm": 2.4,
     "gussets": 3,
-    "screw_shaft_mm": 27.599999999999998,
+    "screw_shaft_mm": 25,
     "shifted_components": [
       [
         "EVC-Lid-Screw-27p6mm-2",
@@ -254,6 +267,13 @@
       ]
     ],
     "bounds_and_fit": "No unexpected solid interferences",
-    "limiting_clearance_mm": 0.5
+    "limiting_clearance_mm": 0.5,
+    "standard_screws": true,
+    "counterbore_depth_mm": 6.1999999999999975,
+    "screw_reinforcement_depth_mm": 6.599999999999998,
+    "base_boss_pocket_depth_mm": 6.799999999999997,
+    "retained_seat_floor_mm": 2.8,
+    "screw_spec": "M3x25",
+    "screw_cutting_required": false
   }
 ]

@@ -36,9 +36,10 @@ ACCESSORY - BLACK ONLY
 21mm Socket protector: 1. Fits a nominal 28mm OD socket, 58mm long. Sleeve ID28.4mm / OD30.4mm / length58mm, both ends open. Print upright; no supports. This is a PETG slip-fit cover, not a structural part. Dry-fit to your actual socket.
 
 
+
 LOW PROFILE REVISION - UPDATED BASES AND AMS LIDS
-Daughter: 16.1mm body height (was 18.4mm); lid screw shaft 12.0mm.
-Master: 30.9mm body height (was 32.9mm); lid screw shaft 25.0mm.
-Slave: 22.3mm body height (was 24.4mm); lid screw shaft 23.0mm.
-EVC: 34.0mm body height (was 36.4mm); lid screw shaft 27.6mm.
-All quantities and material groups above remain valid. Mounting-ear roots have tapered gussets; Slave motor-mount columns have local screw reinforcement. Re-slice both the base and AMS lid for each enclosure. Gaskets are unchanged. Read each current assembly note for screw trimming/engagement and modelled clearance limits.
+Daughter: 16.1mm body height (was 18.4mm); four stock M2x12 socket-cap lid screws per enclosure.
+Master: 30.9mm body height (was 32.9mm); four stock M3x25 socket-cap lid screws per enclosure.
+Slave: 22.3mm body height (was 24.4mm); four stock M3x20 socket-cap lid screws per enclosure.
+EVC: 34.0mm body height (was 36.4mm); four stock M3x25 socket-cap lid screws per enclosure.
+No lid screws need cutting. Full-vehicle lid screw quantities: 16 M2x12, 16 M3x20, 8 M3x25. Use the existing 6mm OD M3 flat washers on Slaves and 7mm OD M3 flat washers on Master/EVC. Threaded inserts remain as specified. All print quantities and material groups above remain valid. Re-slice both base and AMS lid for the Slave and EVC because the local screw-seat geometry changed. Gaskets are unchanged. Read each current assembly note for engagement and modelled clearance limits.

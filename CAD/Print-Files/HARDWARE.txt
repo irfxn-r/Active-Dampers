@@ -1,0 +1,20 @@
+STOCK LID HARDWARE - NO SCREW CUTTING
+
+Use metric socket-cap screws. Length is measured UNDER the head.
+
+ADCU-D Daughter: four M2x12 per enclosure; 16 for four Daughters.
+ADCU-S Slave: four M3x20 per enclosure; 16 for four Slaves.
+ADCU-M Master: four M3x25 for one Master.
+EVC: four M3x25 for one EVC.
+
+TOTAL: 16 M2x12, 16 M3x20, 8 M3x25 socket-cap screws.
+
+Slave lid washers: M3, 6mm outside diameter, existing 0.5mm modelled thickness; 16 total.
+Master/EVC lid washers: M3, 7mm outside diameter, existing 0.5mm modelled thickness; 8 total.
+Existing threaded inserts remain unchanged. No extra lid screw spacers are required.
+The Slave's existing motor-interface gasket compression stops remain separate parts.
+
+Use the UPDATED Slave and EVC bases and aligned AMS lid files; earlier prints had shallower screw seats.
+Housing heights and gasket geometry are unchanged by this screw-length revision.
+External M4 mounting screw lengths depend on the vehicle bracket/hub stack.
+The NEMA17 rear-cover thread pattern/depth remains provisional; confirm on the actual motor.
